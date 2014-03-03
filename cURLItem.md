@@ -31,3 +31,13 @@
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOptiom)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
+
+##Properties
+* [LocalIP As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LocalIP)
+* [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LocalPort)
+* [Password As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Password)
+* [Port](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Port)
+* [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.RemoteIP)
+* [URL As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.URL)
+* [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserAgent)
+* [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
