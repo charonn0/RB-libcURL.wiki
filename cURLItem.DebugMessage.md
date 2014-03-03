@@ -4,7 +4,7 @@
     Event Sub DebugMessage(MessageType As libcURL.curl_infotype, data As String)
 
 ##Notes
-A libcURL debug message of type _[MessageType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype)_. *This event is only raised when running in the debugger.*
+A libcURL debug message of type [MessageType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype). **This event is only raised when running in the debugger.**
 
 ##See also
 * [cURLItem.curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
