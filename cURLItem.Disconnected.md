@@ -8,4 +8,4 @@ A socket created by libcURL has disconnected. For multi-connection protocols lik
 
 ##See also
 * [cURLItem.DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CloseCallback)
-* [cURLItem.curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
+* [cURLItem.curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlClose)
