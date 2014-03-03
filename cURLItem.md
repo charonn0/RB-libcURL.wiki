@@ -1,0 +1,1 @@
+# Class libcURL.cURLItem
