@@ -1,4 +1,4 @@
-# Function [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlSSLInit
+# Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlSSLInit
 
 ##Method Signature
     Private Function curlSSLInit(SSLCTX As Ptr) As Integer
