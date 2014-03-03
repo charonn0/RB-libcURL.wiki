@@ -10,3 +10,4 @@ only. Setting an option value to an unsupported type will raise a TypeMismatchEx
 
 ##See also
 * [cURLItem.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform)
+* [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
