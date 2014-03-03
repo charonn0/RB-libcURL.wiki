@@ -1,4 +1,4 @@
-# Module libcURL.Opts
+# Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Opts
 
 Contains option number constants for [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) and [cURLMulti.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.SetOption).
 
