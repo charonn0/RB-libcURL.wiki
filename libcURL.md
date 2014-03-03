@@ -16,6 +16,6 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 
 ## Modules
 * [Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
-* [Version](](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version)
+* [Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version)
 
 
