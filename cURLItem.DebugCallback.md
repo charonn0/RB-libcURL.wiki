@@ -7,4 +7,4 @@
 Called by libcURL. UserData is a key into cURLItem.Instances, which contains weak references to instances of cURLItem. This callback locates the specific instance in [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances) and calls [cURLItem.curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
 
 ##See also
-* [cURLItem.Disconntected](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugMessage)
+* [cURLItem.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugMessage)
