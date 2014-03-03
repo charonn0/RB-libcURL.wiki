@@ -1,6 +1,6 @@
-# Callback Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).CloseCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).CloseCallback
 
-##Method Signature
+##Callback Method Signature
     Private Shared Function CloseCallback(UserData As Integer, Socket As Integer) As Integer
 
 ##Notes
