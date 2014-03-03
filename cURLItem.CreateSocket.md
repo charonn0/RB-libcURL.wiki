@@ -1,4 +1,4 @@
-#Event libcURL.cURLItem.CreateSocket
+#Event [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).CreateSocket
 
 ##Event Signature
     Event Function CreateSocket(SocketType As Integer, Address As Ptr) As Ptr
