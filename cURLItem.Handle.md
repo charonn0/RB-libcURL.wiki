@@ -4,4 +4,4 @@
     Function Handle() As Integer
 
 ##Notes
-Returns the _curl_easy_ handle for the instance.
+Returns the curl handle for the instance.
