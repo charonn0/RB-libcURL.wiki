@@ -1,0 +1,1 @@
+# Function libcURL.FormatError(cURLErrorNumber As Integer) As String
