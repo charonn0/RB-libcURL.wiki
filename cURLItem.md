@@ -29,3 +29,5 @@
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform)
 * [Read](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Read)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
+* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOptiom)
+* [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
