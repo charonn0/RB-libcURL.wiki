@@ -1,4 +1,4 @@
-# Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlRead
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlRead
 
 ##Method Signature
     Private Function curlRead(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
