@@ -1,4 +1,4 @@
-#Event [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).HeaderReceived
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).HeaderReceived
 
 ##Event Signature
     Event Sub HeaderReceived(HeadersLine As String)
