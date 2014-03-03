@@ -1,4 +1,4 @@
-# Computed Property [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).RemoteIP
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).RemoteIP
 
 ##Property Declaration
     Dim RemoteIP As String
