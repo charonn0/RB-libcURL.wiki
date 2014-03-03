@@ -10,7 +10,7 @@ Create a new instance, then use the SetOption method to define what cURL will be
 
 For example, setting the user-agent string:
 
-    Dim mcURL As New libcURL.cURLItem
+    Dim mcURL As New cURLItem
     If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "Bob's download manager/5.1") Then
         MsgBox("cURL error: " + Str(mcURL.LastError))
     End If
