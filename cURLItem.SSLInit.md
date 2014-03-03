@@ -1,7 +1,7 @@
 #Event [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SSLInit
 
 ##Event Signature
-    Event Function SSLInit(dlTotal As UInt64, dlnow As UInt64, ultotal As UInt64, ulnow As UInt64) As Integer
+    Event Function SSLInit(SSLCTX As Ptr) As Integer
 
 ##Notes
 **This event has not been implemented and is not raised.**
