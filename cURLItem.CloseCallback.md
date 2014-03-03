@@ -1,0 +1,10 @@
+# Callback Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).CloseCallback
+
+##Method Signature
+    Private Shared Function CloseCallback(UserData As Integer, Socket As Integer) As Integer
+
+##Notes
+Called by libcURL. UserData is a key into cURLItem.Instances, which contains weak references to instances of cURLItem. This callback locates the specific instance in cURLItem.Instances and calls [cURLItem.curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlClose)
+
+##See also
+* [cURLItem.Disconntected](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconntected)
