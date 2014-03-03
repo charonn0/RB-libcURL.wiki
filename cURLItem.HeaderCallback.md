@@ -8,3 +8,4 @@ Called by libcURL. UserData is a key into cURLItem.Instances, which contains wea
 
 ##See also
 * [cURLItem.HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderReceived)
+* [cURLItem.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCallback)
