@@ -1,4 +1,4 @@
-# Delegate [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).cURLCloseCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).cURLCloseCallback
 
 ##Method Signature
     Private Delegate Function cURLCloseCallback(UserData As Integer, cURLSocket As Integer) As Integer
