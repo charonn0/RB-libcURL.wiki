@@ -1,7 +1,7 @@
 # Computed Property [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Port
 
 ##Property Declaration
-    Dim Port As String
+    Dim Port As Integer
 
 ##Notes
 Gets and sets the remote Port.
