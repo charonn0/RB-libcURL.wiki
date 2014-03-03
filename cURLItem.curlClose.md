@@ -1,7 +1,7 @@
 # Function [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlClose
 
 ##Method Signature
-    Sub curlClose()
+    Private Sub curlClose()
 
 ##Notes
 Do not call this method.
