@@ -9,3 +9,4 @@ Gets and sets the password.
 ##See also
 * [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
 * [cURLItem.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
+* [cURLItem.UserName](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
