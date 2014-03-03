@@ -1,0 +1,12 @@
+# Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SetOption
+
+##Method Signature
+    Function SetOption(OptionNumber As Integer, NewValue As Variant) As Boolean
+
+##Notes
+SetOption accepts a Variant as the option value, but only Integers, Strings, Ptrs and Booleans should be
+used. SetOption will also accept certain delegates as new values but that is intended for internal use
+only. Setting an option value to an unsupported type will raise a TypeMismatchException.
+
+##See also
+* [cURLItem.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform)
