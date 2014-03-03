@@ -1,4 +1,4 @@
-# Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlHeader
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlHeader
 
 ##Method Signature
     Private Function curlHeader(char As Ptr, size As Integer, nmemb As Integer) As Integer
