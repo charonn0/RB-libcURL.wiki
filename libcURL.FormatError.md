@@ -1,4 +1,4 @@
-# Function libcURL.FormatError
+# Function [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatError
 
 ##Method Signature
     Function FormatError(cURLErrorNumber As Integer) As String
