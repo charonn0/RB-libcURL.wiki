@@ -1,4 +1,4 @@
-# Shared Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).InitCallbacks
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).InitCallbacks
 
 ##Method Signature
     Protected Shared Sub InitCallbacks(Sender As libcURL.cURLItem)
