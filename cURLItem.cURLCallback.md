@@ -4,7 +4,7 @@
     Private Delegate Function cURLCallback(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
 
 ##Notes
-Used in [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) to set callback functions.
+Used in [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) to set callback functions.
 
 ##Implemented by
 * [cURLItem.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderCallback)
@@ -12,4 +12,4 @@ Used in [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOptio
 * [cURLItem.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
 
 ##See also
-[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
+[cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
