@@ -1,4 +1,4 @@
-# Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlWrite
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlWrite
 
 ##Method Signature
     Private Function curlWrite(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
