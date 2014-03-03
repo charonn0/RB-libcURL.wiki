@@ -1,4 +1,4 @@
-#Event [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).DebugMessage
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).DebugMessage
 
 ##Event Signature
     Event Sub DebugMessage(MessageType As libcURL.curl_infotype, data As String)
