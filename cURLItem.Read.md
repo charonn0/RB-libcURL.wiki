@@ -1,4 +1,4 @@
-# Method [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Read
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Read
 
 ##Method Signature
     Protected Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
