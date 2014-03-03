@@ -9,4 +9,3 @@ This event is raised in response to libcURL invoking [cURLItem.WriteCallback](ht
 ##See also
 * [cURLItem.curlWrite](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlWrite)
 * [cURLItem.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
-* [cURLItem.cURLWriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLWriteCallback)
