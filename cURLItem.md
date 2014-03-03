@@ -1,5 +1,19 @@
 # Class libcURL.cURLItem
 
+##Notes
+This class provides basic access to the curl_easy API.
+
+Create a new instance, then use the SetOption method to define what cURL will be doing.
+
+For example, setting the user-agent string:
+
+    Dim mcURL As New libcURL.cURLItem
+    If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "Bob's download manager/5.1") Then
+        MsgBox("cURL error: " + Str(mcURL.LastError))
+    End If
+
+[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) accepts a Variant as the option value, but only Integers, Strings, and Booleans should be used. SetOption will also accept the cURL delegates as new values but that is intended for internal use only. Setting an option value to an unsupported type will raise a TypeMismatchException.
+
 ##Event Definitions
 * [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CreateSocket)
 * [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataAvailable)
@@ -62,18 +76,3 @@
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLProgressCallback)
 * [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLSSLInitCallback)
 
-##Notes
-This class provides basic access to the curl_easy API.
-
-Create a new instance, then use the SetOption method to define what cURL will be doing.
-
-For example, setting the user-agent string:
-
-   Dim mcURL As New libcURL.cURLItem
-   If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "Bob's download manager/5.1") Then
-      MsgBox("cURL error: " + Str(mcURL.LastError))
-   End If
-
-SetOption accepts a Variant as the option value, but only Integers, Strings, and Booleans should be
-used. SetOption will also accept the cURL delegates as new values but that is intended for internal use
-only. Setting an option value to an unsupported type will raise a TypeMismatchException.
