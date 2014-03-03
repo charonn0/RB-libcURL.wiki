@@ -9,3 +9,4 @@
 ##See also
 * [cURLItem.curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlOpen)
 * [cURLItem.OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.OpenCallback)
+* [cURLItem.cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
