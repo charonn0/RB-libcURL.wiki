@@ -21,7 +21,7 @@
 * [curlRead](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlRead)
 * [curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSSLInit)
 * [curlWrite](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlWrite)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Destructor]
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Destructor)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LastError)
