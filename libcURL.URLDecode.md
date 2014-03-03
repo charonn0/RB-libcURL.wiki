@@ -1,4 +1,4 @@
-# Function [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLDecode
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLDecode
 
 ##Method Signature
     Protected Function URLDecode(Data As String) As String
