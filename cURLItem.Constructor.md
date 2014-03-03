@@ -2,7 +2,7 @@
 
 ##Method Signatures
     Sub Constructor()
-    Sub Constructor(CopyOpts As libcURL.cURLItem) ' Experimental
+    Protected Sub Constructor(CopyOpts As libcURL.cURLItem) ' Experimental
 
 ##Notes
 Creates a new instance of a cURLItem. 
