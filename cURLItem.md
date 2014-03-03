@@ -1,4 +1,4 @@
-# Class libcURL.cURLItem
+# Class [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLItem
 
 ##Notes
 This class provides basic access to the curl_easy API.
