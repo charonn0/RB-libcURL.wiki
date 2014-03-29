@@ -2,7 +2,7 @@
 
 ##Method Signatures
     Sub Constructor()
-    Sub Constructor(CopyOpts As libcURL.cURLItem) ' clones the curl handle
+    Sub Constructor(CopyOpts As libcURL.cURLItem) 
 
 ##Notes
 Creates a new instance of a cURLItem. Passing a cURLItem to the constructor will [clone the passed instance](http://curl.haxx.se/libcurl/c/curl_easy_duphandle.html).
