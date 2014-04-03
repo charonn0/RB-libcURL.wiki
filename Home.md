@@ -1,6 +1,6 @@
 RB-libcURL provides a RB-friendly interface to libcURL. RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries.
 
-The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to a curl_easy handle. After creating a new instance, you can set various options for the instance by calling the [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method with the desired cURL option number and its new value. The new value may be a string, memoryblock, ptr or integer. 
+The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to a curl_easy handle. After creating a new instance, you can set various options for the instance by calling the [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method with the desired cURL option number and its new value. The new value may be a `String`, `MemoryBlock`, `Ptr` or `Integer`. 
 
 Once all the desired options have been set (e.g. URL, port, cookies, etc.) call the [cURLItem.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method. `cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically.
 
