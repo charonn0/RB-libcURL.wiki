@@ -20,4 +20,4 @@ This event is raised in response to libcURL invoking [cURLItem.ProgressCallback]
 ##See also
 * [cURLItem.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgress)
 * [cURLItem.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ProgressCallback)
-* [`CURLOPTPROGRESSFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html#CURLOPTPROGRESSFUNCTION)
+* [`CURLOPT_PROGRESSFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html#CURLOPTPROGRESSFUNCTION)
