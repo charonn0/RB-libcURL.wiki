@@ -18,6 +18,6 @@ Return 0 to continue the transfer, or non-zero to abort.
 This event is raised in response to libcURL invoking [cURLItem.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ProgressCallback). 
 
 ##See also
-* [cURLItem.curlWrite](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlWrite)
-* [cURLItem.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
-* [cURLItem.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCallback)
+* [cURLItem.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgress)
+* [cURLItem.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ProgressCallback)
+* [`CURLOPTPROGRESSFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html#CURLOPTPROGRESSFUNCTION)
