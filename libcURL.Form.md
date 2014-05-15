@@ -7,7 +7,7 @@
 This class represents a linked list of form elements that are managed by libcURL.
 Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.AddElement) method to add a form element to the form. Form elements may be either strings or folderitems (for uploading)
 
-Once the form is constructed you can pass it to the [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLItem).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLItem.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number.
+Once the form is constructed you can pass it to the [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number.
 
 e.g.
 
