@@ -11,11 +11,11 @@ Once the form is constructed you can pass it to the [cURLItem](https://github.co
 
 e.g.
 
-`Dim frm As New libcURL.Form`
-`Call frm.AddElement("username", "Bob")`
-`Dim sock As New cURLItem`
-`Call sock.SetOption(libcURL.Opts.HTTPPOST, frm)`
-`Call sock.Perform("http://www.example.com/submit.php", 5)`
+     Dim frm As New libcURL.Form
+     Call frm.AddElement("username", "Bob")
+     Dim sock As New cURLItem
+     Call sock.SetOption(libcURL.Opts.HTTPPOST, frm)
+     Call sock.Perform("http://www.example.com/submit.php", 5)
 
 ##Methods
 * [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.AddElement)
