@@ -14,7 +14,7 @@
 Returns `True` if the operation succeeded. Check `Form.LastError` for the error number if this method returns `False`.
 
 ##Notes
-Calls [`libcURL.curl_form_add`](http://curl.haxx.se/libcurl/c/curl_formadd.html). =
+Calls [`libcURL.curl_form_add`](http://curl.haxx.se/libcurl/c/curl_formadd.html).
 
 ##See also
 * [`Form.AddElement`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form/FormAdd)
