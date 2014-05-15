@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Form](https://github.com/charonn0/RB-libcURL/wiki/Form).AddElement
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form).AddElement
 
 ##Method Signature
     Function AddElement(Name As String, Value As Variant) As Boolean
@@ -13,7 +13,7 @@
 Returns `True` if the operation succeeded. Check `Form.LastError` for the error number if this method returns `False`.
 
 ##Notes
-Calls [`Form.FormAdd`](https://github.com/charonn0/RB-libcURL/wiki/Form.FormAdd). Pass a string to set a string element or a folderitem to set a file upload element.
+Calls [`Form.FormAdd`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.FormAdd). Pass a string to set a string element or a folderitem to set a file upload element.
 
 ##See also
 * [`Form.FormAdd`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form/FormAdd)
