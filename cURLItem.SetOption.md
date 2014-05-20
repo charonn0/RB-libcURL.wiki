@@ -3,8 +3,17 @@
 ##Method Signature
     Function SetOption(OptionNumber As Integer, NewValue As Variant) As Boolean
 
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|OptionNumber|Integer|A cURL option number|
+|NewValue|Variant (see notes)|The new value for the option|
+
+##Return value
+If the option was set this method returns `True`. If it returns `False` the option was not set and the curl error number is stored in [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LastError).
+
 ##Notes
-SetOption accepts a Variant as the option value, but only Integers, Strings, Ptrs and Booleans should be
+`SetOption` accepts a Variant as the option value, but only Integers, Strings, Ptrs and Booleans should be
 used. SetOption will also accept certain delegates as new values but that is intended for internal use
 only. 
 
