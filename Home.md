@@ -34,5 +34,5 @@ This example sends a `multipart/form-data` HTTP form request containing two stri
     Call frm.AddElement("file", f)
     Call s.SetOption(libcURL.Opts.HTTPPOST, frm)
     Call s.SetOption(libcURL.Opts.HTTPHEADER, h)
-    Call s.Perform("http://www.example.com/formsubmit.php"
+    Call s.Perform("http://www.example.com/formsubmit.php")
     s.Close
