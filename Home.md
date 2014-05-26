@@ -27,6 +27,7 @@ This example sends a `multipart/form-data` HTTP form request containing two stri
     Dim frm As New libcURL.Form
     Dim h As New libcURL.Headers
     Call h.AddHeader("Connection", "close")
+    Call h.AddHeader("X-Custom-Header", "CustomValue")
     Call frm.AddElement("Test1", "TestValue1")
     Call frm.AddElement("Test2", "TestValue2")
     Dim f As FolderItem = GetOpenFolderItem("")
