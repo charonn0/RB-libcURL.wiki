@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).DataAvailable
 
 ##Event Signature
-    Event Sub DataAvailable(NewData As String)
+```vbnet
+ Event Sub DataAvailable(NewData As String)
+```
 
 ##Notes
 This event is raised in response to libcURL invoking [cURLItem.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback). _NewData_ is the new data that is available. The new data is discarded once this event returns.
