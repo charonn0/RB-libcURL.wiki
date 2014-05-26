@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SetOption
 
 ##Method Signature
-```vbnet Function SetOption(OptionNumber As Integer, NewValue As Variant) As Boolean```
+```vbnet 
+ Function SetOption(OptionNumber As Integer, NewValue As Variant) As Boolean
+```
 
 ##Parameters
 |Name|Type|Comment|
