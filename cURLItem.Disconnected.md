@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Disconnected
 
 ##Event Signature
-    Event Sub Disconnected()
+```vbnet
+ Event Sub Disconnected()
+```
 
 ##Notes
 A socket created by libcURL has disconnected. For multi-connection protocols like FTP, this may not mean that the session has ended.
