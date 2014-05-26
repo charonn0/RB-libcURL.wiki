@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Read
 
 ##Method Signature
-    Protected Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
+```vbnet
+ Protected Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
+```
 
 ##Notes
 Calls [curl_easy_recv](http://curl.haxx.se/libcurl/c/curl_easy_recv.html). Experimental.
