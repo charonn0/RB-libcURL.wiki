@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).UserName
 
 ##Property Declaration
-    Dim UserName As String
+```vbnet
+ Dim UserName As String
+```
 
 ##Notes
 Specifies the username for protocols which allow or require login. Getter is not implemented
