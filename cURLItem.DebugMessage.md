@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).DebugMessage
 
 ##Event Signature
-    Event Sub DebugMessage(MessageType As libcURL.curl_infotype, data As String)
+```vbnet
+ Event Sub DebugMessage(MessageType As libcURL.curl_infotype, data As String)
+```
 
 ##Notes
 A libcURL debug message of type [MessageType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype). **This event is only raised when running in the debugger.**
