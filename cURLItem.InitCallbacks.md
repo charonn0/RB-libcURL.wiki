@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).InitCallbacks
 
 ##Method Signature
-    Protected Shared Sub InitCallbacks(Sender As libcURL.cURLItem)
+```vbnet
+ Protected Shared Sub InitCallbacks(Sender As libcURL.cURLItem)
+```
 
 ##Notes
 Sets up all callback methods for the passed instance.
