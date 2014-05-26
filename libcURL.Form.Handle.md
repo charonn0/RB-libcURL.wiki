@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form).Handle
 
 ##Method Signature
-    Function Handle() As Ptr
+```vbnet
+ Function Handle() As Ptr
+```
 
 ##Return value
 Returns a pointer to the first element in the form. 
