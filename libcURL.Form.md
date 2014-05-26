@@ -1,7 +1,9 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Form
 
 ##Class Declaration
-    Class libcURL.Form
+```vbnet 
+ Class libcURL.Form
+```
 
 ##Notes
 This class represents a linked list of form elements that are managed by libcURL.
