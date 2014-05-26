@@ -5,9 +5,10 @@ The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](ht
 Once all the desired options have been set (e.g. URL, port, cookies, etc.) call the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method. `cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically.
 
 For example:
-
-    Dim cURL As New libcURL.cURLItem
-    Call cURL.Perform("http://username:password@www.example.com:8080/example.txt")
+```vbnet
+Dim cURL As New libcURL.cURLItem
+Call cURL.Perform("http://username:password@www.example.com:8080/example.txt")
+```
 
 is equivalent to:
 
