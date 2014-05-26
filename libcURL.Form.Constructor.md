@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form).Constructor
 
 ##Method Signature
-    Sub Constructor()
+```vbnet
+ Sub Constructor()
+```
 
 ##Notes
 Initializes libcURL and prepared the object for use.
