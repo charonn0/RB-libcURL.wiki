@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Password
 
 ##Property Declaration
-    Dim Password As String
+```vbnet
+ Dim Password As String
+```
 
 ##Notes
 Gets and sets the password.
