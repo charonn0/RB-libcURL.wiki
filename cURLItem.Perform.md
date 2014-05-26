@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Perform
 
 ##Method Signature
-    Function Perform(URL As String = "", Timeout As Integer = 0) As Boolean
+```vbnet
+ Function Perform(URL As String = "", Timeout As Integer = 0) As Boolean
+```
 
 ##Parameters
 |Name|Type|Comment|
