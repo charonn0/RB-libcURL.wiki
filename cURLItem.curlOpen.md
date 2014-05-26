@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlOpen
 
 ##Method Signature
-    Private Function curlOpen(SocketType As Integer, Socket As Ptr) As Ptr
+```vbnet
+ Private Function curlOpen(SocketType As Integer, Socket As Ptr) As Ptr
+```
 
 ##Notes
 Do not call this method.
