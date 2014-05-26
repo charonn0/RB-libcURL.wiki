@@ -17,3 +17,21 @@ is equivalent to:
     Call cURL.SetOption(cURL.Opts.PORT, 8080)
     Call cURL.SetOption(cURL.Opts.URL, "http://www.example.com/example.txt")
     Call cURL.Perform()
+
+
+
+##Example
+This example sends a `multipart/form-data` HTTP form request containing two string elements and one file element.
+
+    Dim s As New cURLItem
+    Dim frm As New libcURL.Form
+    Dim h As New libcURL.Headers
+    Call h.AddHeader("Connection", "close")
+    Call frm.AddElement("Test1", "TestValue1")
+    Call frm.AddElement("Test2", "TestValue2")
+    Dim f As FolderItem = GetOpenFolderItem("")
+    Call frm.AddElement("file", f)
+    Call s.SetOption(libcURL.Opts.HTTPPOST, frm)
+    Call s.SetOption(libcURL.Opts.HTTPHEADER, h)
+    Call s.Perform("http://www.example.com/formsubmit.php"
+    s.Close
