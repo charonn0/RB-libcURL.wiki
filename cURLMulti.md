@@ -1,7 +1,9 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLMulti
 
 ##Class Declaration
-    Class libcURL.cURLMulti
+```vbnet 
+ Class libcURL.cURLMulti
+```
 
 ##Notes
 This class provides basic access to the curl_multi API. This class is not yet complete and is subject to revision.
