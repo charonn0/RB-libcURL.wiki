@@ -1,7 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form).Destructor
 
 ##Method Signature
-    Sub Destructor()
+```vbnet
+ Sub Destructor()
+```
 
 ##Notes
 Frees all memory associated with the form object and cleans up libcURL.
