@@ -11,19 +11,20 @@ Call cURL.Perform("http://username:password@www.example.com:8080/example.txt")
 ```
 
 is equivalent to:
-
-    Dim cURL As New libcURL.cURLItem
-    Call cURL.SetOption(cURL.Opts.USERNAME, "username")
-    Call cURL.SetOption(cURL.Opts.PASSWORD, "password")
-    Call cURL.SetOption(cURL.Opts.PORT, 8080)
-    Call cURL.SetOption(cURL.Opts.URL, "http://www.example.com/example.txt")
-    Call cURL.Perform()
+```vbnet
+Dim cURL As New libcURL.cURLItem
+Call cURL.SetOption(cURL.Opts.USERNAME, "username")
+Call cURL.SetOption(cURL.Opts.PASSWORD, "password")
+Call cURL.SetOption(cURL.Opts.PORT, 8080)
+Call cURL.SetOption(cURL.Opts.URL, "http://www.example.com/example.txt")
+Call cURL.Perform()
+```
 
 
 
 ##Example
 This example sends a `multipart/form-data` HTTP form request containing two string elements and one file element.
-
+```vbnet
     Dim s As New cURLItem
     Dim frm As New libcURL.Form
     Dim h As New libcURL.Headers
@@ -36,3 +37,4 @@ This example sends a `multipart/form-data` HTTP form request containing two stri
     Call s.SetOption(libcURL.Opts.HTTPHEADER, h)
     Call s.Perform("http://www.example.com/formsubmit.php")
     s.Close
+```
