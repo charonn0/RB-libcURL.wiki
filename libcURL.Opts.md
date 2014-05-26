@@ -3,6 +3,7 @@
 Contains option number constants for [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) and [cURLMulti.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.SetOption).
 
 ## Constants
+```vbnet
     Protected Const CLOSESOCKETDATA = 10209
     Protected Const CLOSESOCKETFUNCTION = 20208
     Protected Const CONNECT_ONLY = 141
@@ -31,3 +32,4 @@ Contains option number constants for [cURLItem.SetOption](https://github.com/cha
     Protected Const VERBOSE = 41
     Protected Const WRITEDATA = 10001
     Protected Const WRITEFUNCTION = 20011
+```
