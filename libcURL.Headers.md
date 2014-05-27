@@ -22,7 +22,7 @@ Call curlget.Perform("http://www.google.com/", 5)
 ```
 
 ##Methods
-* [AddHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.AddElement)
+* [AddHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.AddHeader)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.Handle)
