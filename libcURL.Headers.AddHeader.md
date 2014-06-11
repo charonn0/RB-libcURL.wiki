@@ -22,4 +22,4 @@ Adds a single header line to the list of header lines. For example, the HTTP hea
 ```
 
 ##See also
-* [`curl_slist_append` function in libcURL documentation](http://curl.haxx.se/libcurl/c/curl_slist_append.html)
+* [libcURL.curl_slist.Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Append)
