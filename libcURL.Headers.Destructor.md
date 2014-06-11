@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Headers](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers).Destructor
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[curl_slist](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist).Destructor
 
 ##Method Signature
 ```vbnet
@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Frees the header list and cleans up libCURL.
+Frees the list and cleans up libCURL.
