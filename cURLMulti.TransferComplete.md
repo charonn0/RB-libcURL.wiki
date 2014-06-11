@@ -1,0 +1,12 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).TransferComplete
+
+##Event Signature
+```vbnet
+ Event Function TransferComplete(easyitem As cURLItem) As Boolean
+```
+
+##Notes
+This event is raised when a cURLItem added to a `cURLMulti` stack has completed its transfer (successfully or not.) The finished `cURLItem` is passed as `easyitem`. Return `True` to prevent cURLItem from being automatically removed from the stack.
+
+##See also
+* [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform)
