@@ -3,6 +3,7 @@
 ##Class Declaration
 ```vbnet
  Class libcURL.Headers
+ Inherits libcURL.curl_slist
 ```
 
 ##Notes
@@ -23,7 +24,6 @@ Call curlget.Perform("http://www.google.com/", 5)
 
 ##Methods
 * [AddHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.AddHeader)
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.Destructor)
-* [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.Handle)
-* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers.LastError)
+
+##See also
+* [libcURL.curl_slist](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist)
