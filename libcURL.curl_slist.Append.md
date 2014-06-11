@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Function Append(s As String) As Boolean
+ Protected Function Append(s As String) As Boolean
 ```
 
 ##Parameters
