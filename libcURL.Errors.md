@@ -1,4 +1,4 @@
-# Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Info
+# Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Errors
 
 Contains curl error number constants.
 
