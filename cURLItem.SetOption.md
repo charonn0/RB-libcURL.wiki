@@ -15,7 +15,7 @@
 If the option was set this method returns `True`. If it returns `False` the option was not set and the curl error number is stored in [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LastError).
 
 ##Notes
-`SetOption` accepts a Variant as the option value, but only Booleans, Integers, Ptrs, Strings, MemoryBlocks, FolderItems, libcURL.Forms, libcURL.Headers should be used. SetOption will also accept certain delegates as new values but that is intended for internal use only. If the curl option number is documented to accept `NULL`, then you may pass `Nil`. 
+`SetOption` accepts a Variant as the option value, but only Booleans, Integers, Ptrs, Strings, MemoryBlocks, FolderItems, libcURL.Forms, libcURL.curl_slist should be used. SetOption will also accept certain delegates as new values but that is intended for internal use only. If the curl option number is documented to accept `NULL`, then you may pass `Nil`. 
 
 Setting an option value to an unsupported type will raise a **TypeMismatchException**.
 
