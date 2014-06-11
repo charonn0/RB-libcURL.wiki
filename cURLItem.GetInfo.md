@@ -2,11 +2,11 @@
 
 ##Method Signature
 ```vbnet
- Protected Sub GetInfo(InfoType As Integer, Buffer As Ptr)
+ Function GetInfo(InfoType As Integer) As Variant
 ```
 
 ##Notes
-Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). Pass a MemoryBlock suitable to contain the _InfoType_ requested.
+Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). Returns a Variant suitable to contain the _InfoType_ requested.
 
 ##See also
 * [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
