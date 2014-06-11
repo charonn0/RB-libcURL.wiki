@@ -51,6 +51,7 @@ End If
 * [Read](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Read)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
+* [Verbose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
 
 ##Properties
