@@ -55,8 +55,10 @@ End If
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
 
 ##Properties
+* [CA_ListFile As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CA_ListFile)
 * [LocalIP As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LocalIP)
 * [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LocalPort)
+* [NetworkInterface As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.NetworkInterface)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Password)
 * [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Port)
 * [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.RemoteIP)
