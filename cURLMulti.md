@@ -2,28 +2,41 @@
 
 ##Class Declaration
 ```vbnet 
- Class libcURL.cURLMulti
+ Global Class libcURL.cURLMulti
 ```
 
 ##Notes
-This class provides basic access to the curl_multi API. This class is not yet complete and is subject to revision.
+This class implements the `curl_multi` interface of libcURL. A curl_multi "stack" can manage one or more
+`cURLItems`. Once all desired `cURLItems` have been added, you may call `cURLMulti.Perform` (instead of `cURLItem.Perform`) to begin the transfer.
 
-Create a new instance, then use the [cURLMulti.AddInstance](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddInstance) method to add a cURLItem to be managed by the cURLMulti instance. Call [cURLMulti.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.SetOption) to set curl_multi options for the cURLMulti instance. Once all options are set, call [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) to begin processing the cURLItems managed by the cURLMulti instance.
+Calling `cURLMulti.Perform` will activate a timer which calls `curl_multi_perform` on the multistack until
+there are no more items (i.e. all calls to `AddItem` must have a matching call to `RemoveItem`, for example 
+in the `TransferComplete` event.)
+
+`cURLItems` may be added and removed from the stack at any time. Once added, `cURLMulti` will maintain a (RB) 
+reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until
+after removing it from the multistack with the `RemoveItem` method.
+
+A `cURLItem` added to a multistack will behave exactly as it would had it not been added, including raising
+events in response to libcURL callback functions.
+
+If the stack is not being processed, calling `Perform` will begin processing the stack. If the stack is already being processed calling `Perform` will update the `PerformTimer` period with libcURL's best estimate of an optimum interval. 
+
+Using a multistack allows single-threaded apps (like RB apps) to use libcURL in a non-blocking manner.
 
 ##Event Definitions
-* [cURLEvent](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.cURLEvent)
+* [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.TransferComplete)
 
 ##Methods
-* [AddInstance](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddInstance)
+* [AddItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddItem)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.LastError)
-* [NextMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.NextMessage)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform)
-* [RemoveInstance](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.RemoveInstance)
+* [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.RemoveItem)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.SetOption)
 
 ##Properties
-* [cURLHandles() As cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.cURLHandles)
+* [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Instances)
