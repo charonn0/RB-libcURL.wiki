@@ -8,7 +8,6 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Name|String|The name of the header.|
 |s|String|The string to be appended to the list|
 
 ##Return value
