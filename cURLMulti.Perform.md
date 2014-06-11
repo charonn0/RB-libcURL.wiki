@@ -1,0 +1,10 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).Perform
+
+##Method Signature
+```vbnet
+ Sub Perform()
+```
+
+##Notes
+Calling `cURLMulti.Perform` will activate a timer which calls `curl_multi_perform` on the multistack until
+the last item is Removed from the stack. If the stack is not being processed, calling Perform will begin processing the stack. If the stack is already being processed calling Perform will update the PerformTimer period with libcURL's best estimate of an optimum interval. 
