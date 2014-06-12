@@ -2,7 +2,9 @@ RB-libcURL provides a RB-friendly interface to libcURL. RB-libcURL is designed a
 
 The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to a curl_easy handle. After creating a new instance, you can set various options for the instance by calling the [`cURLItem.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method with the desired cURL option number and its new value. The new value may be a `String`, `MemoryBlock`, `Ptr`, `Boolean`, `Integer`, [`Form`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form) or [`Headers`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers). 
 
-Once all the desired options have been set (e.g. URL, port, cookies, etc.) call the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method. `cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically.
+Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Calling the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method will begin a transfer but will not return until the transfer completes (i.e. it's a blocking call.) To perform one or more transfers in a non-blocking manner use the [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class to initiate and manage the transfers using cURLItems.
+
+`cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically.
 
 For example:
 ```vbnet
