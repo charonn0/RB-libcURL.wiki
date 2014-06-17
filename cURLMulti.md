@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-This class implements the `curl_multi` interface of libcURL. A curl_multi "stack" can manage one or more
+This class implements the [curl_multi](http://curl.haxx.se/libcurl/c/libcurl-multi.html) interface of libcURL. A curl_multi "stack" can manage one or more
 `cURLItems`. Once all desired `cURLItems` have been added, you may call `cURLMulti.Perform` (instead of `cURLItem.Perform`) to begin the transfer.
 
 Calling `cURLMulti.Perform` will activate a timer which calls `curl_multi_perform` on the multistack until
