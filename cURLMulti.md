@@ -13,7 +13,7 @@ Calling `cURLMulti.Perform` will activate a timer which calls `curl_multi_perfor
 there are no more items (i.e. all calls to `AddItem` must have a matching call to `RemoveItem`, for example 
 in the `TransferComplete` event.)
 
-`cURLItems` may be added and removed removed only if the item is not processing an active transfer. Once added, `cURLMulti` will maintain a (RB) reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until after removing it from the multistack with the `RemoveItem` method.
+`cURLItems` may be added and removed only if the item is not processing an active transfer. Once added, `cURLMulti` will maintain a (RB) reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until after removing it from the multistack with the `RemoveItem` method.
 
 A `cURLItem` added to a multistack will behave exactly as it would had it not been added, including raising
 events in response to libcURL callback functions.
