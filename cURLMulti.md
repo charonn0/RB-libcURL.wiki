@@ -16,7 +16,7 @@ in the `TransferComplete` event.)
 `cURLItems` may be added and removed only if the item is not processing an active transfer. Once added, `cURLMulti` will maintain a (RB) reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until after removing it from the multistack with the `RemoveItem` method.
 
 A `cURLItem` added to a multistack will behave exactly as it would had it not been added, including raising
-events in response to libcURL callback functions.
+events in response to libcURL callback functions, but without blocking the thread.
 
 If the stack is not being processed, calling `Perform` will begin processing the stack. If the stack is already being processed calling `Perform` will update the `PerformTimer` period with libcURL's best estimate of an optimum interval. 
 
