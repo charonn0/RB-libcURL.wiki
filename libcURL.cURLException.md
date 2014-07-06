@@ -1,0 +1,16 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).curlException
+
+##Class Declaration
+```vbnet
+ Class libcURL.curlException
+```
+
+##Notes
+This class represents a runtime error in libcURL. The `ErrorNumber` and `Message` properties will contain the curl error code and the curl error message, respectively.
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Constructor)
+
+##See also
+* [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
+* [libcURL.FormatMultiError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
