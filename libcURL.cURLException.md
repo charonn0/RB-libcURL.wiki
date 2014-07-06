@@ -3,6 +3,7 @@
 ##Class Declaration
 ```vbnet
  Class libcURL.curlException
+ Inherits RuntimeException
 ```
 
 ##Notes
