@@ -26,6 +26,3 @@ Call curlget.Perform("http://www.google.com/", 5)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.LastError)
-
-##See also
-* [libcURL.Headers](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Headers)
