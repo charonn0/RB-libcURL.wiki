@@ -4,7 +4,7 @@ The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](ht
 
 Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Calling the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method will begin a transfer but will not return until the transfer completes (i.e. it's a blocking call.) To perform one or more transfers in a non-blocking manner use the [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class to initiate and manage the transfers using cURLItems.
 
-`cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically as well as an option timeout period (in seconds.)
+`cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically as well as an optional timeout period (in seconds.)
 
 For example:
 ```vbnet
