@@ -18,7 +18,7 @@ Dim cURL As New libcURL.cURLItem
 Call cURL.SetOption(libcURL.Opts.USERNAME, "username")
 Call cURL.SetOption(libcURL.Opts.PASSWORD, "password")
 Call cURL.SetOption(libcURL.Opts.PORT, 8080)
-Call cURL.SetOption(libcURLOpts.URL, "http://www.example.com/example.txt")
+Call cURL.SetOption(libcURL.Opts.URL, "http://www.example.com/example.txt")
 Call cURL.SetOption(libcURL.Opts.TIMEOUT, 5)
 Call cURL.Perform()
 ```
