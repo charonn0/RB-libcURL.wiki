@@ -2,13 +2,13 @@
 
 ##Method Signature
 ```vbnet
- Function Append(s As String) As Boolean
+ Function Append(Data As String) As Boolean
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|s|String|The string to be appended to the list|
+|Data|String|The string to be appended to the list|
 
 ##Return value
 Returns `True` if the operation succeeded. Check `curl_slist.LastError` for the error number if this method returns `False`.
