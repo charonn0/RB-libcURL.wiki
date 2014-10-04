@@ -16,6 +16,7 @@ e.g.
 ```vbnet
 Dim frm As New libcURL.Form
 Call frm.AddElement("username", "Bob")
+Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
 Dim sock As New cURLItem
 Call sock.SetOption(libcURL.Opts.HTTPPOST, frm)
 Call sock.Perform("http://www.example.com/submit.php", 5)
