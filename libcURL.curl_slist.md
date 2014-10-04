@@ -15,7 +15,7 @@ e.g. this sets some HTTP headers for a cURLItem:
 Dim curlget As New cURLItem
 Dim h As New libcURL.curl_slist
 Call h.Append("X-Hello: World")
-Call h.AddHeader("X-Goodbye: Cruel World")
+Call h.Append("X-Goodbye: Cruel World")
 Call curlget.SetOption(libcURL.Opts.HTTPHEADER, h)
 Call curlget.Perform("http://www.google.com/", 5)
 ```
