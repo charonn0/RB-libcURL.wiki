@@ -6,4 +6,6 @@
 ```
 
 ##Notes
-Initializes libcURL in preparation for handling lists. Raises an exception if curl cannot be initialized.
+Initializes libcURL in preparation for handling lists. 
+
+If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised
