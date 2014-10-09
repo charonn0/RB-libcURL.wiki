@@ -26,3 +26,4 @@ Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectEx
 ##See also
 * [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform)
 * [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
+* [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
