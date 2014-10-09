@@ -12,7 +12,7 @@ This class implements the [curl_multi](http://curl.haxx.se/libcurl/c/libcurl-mul
 Calling `cURLMulti.Perform` will activate a timer which calls `curl_multi_perform` on the multistack until
 there are no more items. Items are automatically removed when they finish.
 
-`cURLItems` may be added and removed only if the item is not processing an active transfer. Once added, `cURLMulti` will maintain a (RB) reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until it is removed from the multistack (either with the `RemoveItem` method or by returning `False` from the `TransferComplete` event.)
+`cURLItems` may be added and removed only if the item is not processing an active transfer. Once added, `cURLMulti` will maintain a (RB) reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until it is removed from the multistack (either with the `RemoveItem` method or automatically just before the `TransferComplete` event.)
 
 A `cURLItem` added to a multistack will behave exactly as it would had it not been added, including raising
 events in response to libcURL callback functions, but without blocking the thread.
