@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-This class provides basic access to the curl_easy API.
+This class provides basic access to the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html).
 
 Create a new instance, then use the SetOption method to define what cURL will be doing.
 
