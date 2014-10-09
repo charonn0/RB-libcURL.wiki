@@ -14,8 +14,7 @@
 Returns `True` if the operation succeeded. Check [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LastError) for the error number if this method returns `False`.
 
 ##Notes
-Calls [curl_multi_remove_handle](http://curl.haxx.se/libcurl/c/curl_multi_remove_handle.html). Pass a cURLItem that no longer should be managed by the multistack. This method is called automatically before the `
-[TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.RemoveItem)` event is raised.
+Calls [curl_multi_remove_handle](http://curl.haxx.se/libcurl/c/curl_multi_remove_handle.html). Pass a cURLItem that no longer should be managed by the multistack. This method is called automatically before the [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.TransferComplete) event is raised.
 
 ##See also
 * [cURLMulti.AddItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddItem)
