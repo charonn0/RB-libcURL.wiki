@@ -10,7 +10,7 @@ This class implements the [curl_multi](http://curl.haxx.se/libcurl/c/libcurl-mul
 `cURLItems`. Once all desired `cURLItems` have been added, you may call `cURLMulti.Perform` (instead of `cURLItem.Perform`) to begin the transfer(s).
 
 Calling `cURLMulti.Perform` will activate a timer which calls `curl_multi_perform` on the multistack until
-there are no more items. Items are automatically removed when they finish unless you return `True` from the `TransferComplete` event.
+there are no more items. Items are automatically removed when they finish.
 
 `cURLItems` may be added and removed only if the item is not processing an active transfer. Once added, `cURLMulti` will maintain a (RB) reference to the `cURLItem` and you should not call any methods/set any properties on the `cURLItem` until it is removed from the multistack (either with the `RemoveItem` method or by returning `False` from the `TransferComplete` event.)
 
