@@ -21,7 +21,7 @@ End If
 
 [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) accepts a Variant as the option value, but only Integers, Strings, and Booleans should be used. SetOption will also accept the cURL delegates as new values but that is intended for internal use only. Setting an option value to an unsupported type will raise a TypeMismatchException.
 
-In order to receive downloaded data, you must handle (at least) the `DataAvailable` event.
+**In order to receive downloaded data, you must handle (at least) the `DataAvailable` event.**
 
 ##Event Definitions
 * [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CreateSocket)
