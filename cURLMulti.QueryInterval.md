@@ -10,3 +10,6 @@ Returns libcURL's best estimate for an optimum interval, in milliseconds, betwee
 
 ##Notes
 `PerformOnce` must be executed one or more times with an interval between each call. This method returns libcURL's suggested interval in milliseconds.
+
+See also:
+* [`curl_multi_timeout`](http://curl.haxx.se/libcurl/c/curl_multi_timeout.html) from the libcurl documentation.
