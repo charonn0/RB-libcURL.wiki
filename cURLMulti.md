@@ -33,6 +33,7 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.LastError)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform)
 * [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.PerformOnce)
+* [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.PerformOnce)
 * [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.RemoveItem)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.SetOption)
 
