@@ -11,3 +11,8 @@
 
 ##Notes
 Pass a libcURL multi interface error number, returns the error message for that error number.
+
+For all other types of cURL error numbers, use [`FormatError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
+
+See also:
+* [`curl_multi_strerror`](http://curl.haxx.se/libcurl/c/curl_multi_strerror.html)
