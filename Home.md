@@ -30,7 +30,7 @@ This example sends a `multipart/form-data` HTTP form request containing a custom
 ```vbnet
 Dim s As New cURLItem
 Dim frm As New libcURL.Form
-Dim h As New libcURL.curls_list
+Dim h As New libcURL.curl_slist
 Call h.Append("X-Custom-Header: CustomValue")
 Call frm.AddElement("Test1", "TestValue1")
 Call frm.AddElement("Test2", "TestValue2")
