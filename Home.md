@@ -28,16 +28,16 @@ Call cURL.Perform()
 ##Example
 This example sends a `multipart/form-data` HTTP form request containing a custom HTTP header field, and a form with two string elements and one file element.
 ```vbnet
-Dim s As New cURLItem
-Dim frm As New libcURL.Form
-Dim h As New libcURL.curl_slist
-Call h.Append("X-Custom-Header: CustomValue")
-Call frm.AddElement("Test1", "TestValue1")
-Call frm.AddElement("Test2", "TestValue2")
+Dim cURL As New cURLItem
+Dim form As New libcURL.Form
+Dim headers As New libcURL.curl_slist
+Call headers.Append("X-Custom-Header: CustomValue")
+Call form.AddElement("Test1", "TestValue1")
+Call form.AddElement("Test2", "TestValue2")
 Dim f As FolderItem = GetOpenFolderItem("")
-Call frm.AddElement("file", f)
-Call s.SetOption(libcURL.Opts.HTTPPOST, frm)
-Call s.SetOption(libcURL.Opts.HTTPHEADER, h)
-Call s.Perform("http://www.example.com/formsubmit.php", 5)
-s.Close
+Call form.AddElement("file", f)
+Call cURL.SetOption(libcURL.Opts.HTTPPOST, frm)
+Call cURL.SetOption(libcURL.Opts.HTTPHEADER, h)
+Call cURL.Perform("http://www.example.com/formsubmit.php", 5)
+cURL.Close
 ```
