@@ -28,7 +28,7 @@ Call cURL.Perform()
 ##Example
 This example sends a `multipart/form-data` HTTP form request containing a custom HTTP header field, and a form with two string elements and one file element.
 ```vbnet
-Dim cURL As New cURLItem
+Dim cURL As New libcURL.cURLItem
 Dim form As New libcURL.Form
 Dim headers As New libcURL.curl_slist
 Call headers.Append("X-Custom-Header: CustomValue")
