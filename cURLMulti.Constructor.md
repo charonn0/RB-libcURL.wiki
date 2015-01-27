@@ -5,4 +5,7 @@
  Sub Constructor()
 ```
 ##Notes
-Creates a new curl multi stack.
+Initializes libcURL and creates a new curl multi stack.
+
+If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised
+
