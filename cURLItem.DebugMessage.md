@@ -12,5 +12,4 @@ A libcURL debug message of type [MessageType](https://github.com/charonn0/RB-lib
 * [cURLItem.Verbose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
 * [cURLItem.curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
 * [cURLItem.DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugCallback)
-* [cURLItem.curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
 * [libcURL.curl_infotype](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype)
