@@ -2,9 +2,11 @@ RB-libcURL provides a RB-friendly interface to libcURL. RB-libcURL is designed a
 
 It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html), as this project is mostly glue code for libcURL's API.
 
-The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to a [curl_easy](http://curl.haxx.se/libcurl/c/libcurl-easy.html) handle. After creating a new instance, you can set various options for the instance by calling the [`cURLItem.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method with the desired cURL option number and its new value. The new value may be a `String`, `MemoryBlock`, `Ptr`, `Boolean`, `Integer`, [`Form`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form) or [`curl_slist`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist). 
+The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to the [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) API; each instance of `cURLItem` represents a `curl_easy` handle. 
 
-Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Calling the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method will begin a transfer but will not return until the transfer completes (i.e. it's a blocking call.) To perform one or more transfers in a non-blocking manner use the [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class to initiate and manage the transfers using cURLItems.
+After creating a new instance, you can set various options for the handle by calling the [`cURLItem.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method with the desired cURL option number and its new value. 
+
+Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Calling the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method will begin a transfer but will not return until the transfer completes (i.e. it's a blocking call.) 
 
 `cURLItem.Perform` accepts an optional string parameter that can be used to set the URL, port, username, etc. automatically as well as an optional timeout period (in seconds.)
 
@@ -24,8 +26,7 @@ Call cURL.SetOption(libcURL.Opts.URL, "http://www.example.com/example.txt")
 Call cURL.SetOption(libcURL.Opts.TIMEOUT, 5)
 Call cURL.Perform()
 ```
-
-
+To perform one or more transfers in a non-blocking manner use the [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class. The `cURLMulti` class provides an interface to the [`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html) API; each instance of `cURLMulti` represents a `curl_multi` handle (AKA a "stack"). In addition, `cURLMulti` fully supports RB/Xojo threads.
 
 ##Example
 This example sends a `multipart/form-data` HTTP form request containing a custom HTTP header field, and a form with two string elements and one file element.
