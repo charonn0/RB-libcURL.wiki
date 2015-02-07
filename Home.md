@@ -1,6 +1,6 @@
-RB-libcURL provides a RB-friendly interface to libcURL. RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries. All main features are known to work under Ubuntu 12.04.
+RB-libcURL provides REALbasic and Xojo bindings for [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html). RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries. All main features are known to work under Ubuntu 12.04.
 
-It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html), as this project is mostly glue code for libcURL's API.
+It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/), as this project closely follows libcURL's API.
 
 The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to the [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) API; each instance of `cURLItem` represents a `curl_easy` handle. 
 
