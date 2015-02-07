@@ -2,7 +2,7 @@
 
 ##Class Declaration
 ```vbnet
- Global Class libcURL.cURLItem
+ Protected Class libcURL.cURLItem
 ```
 
 ##Notes
