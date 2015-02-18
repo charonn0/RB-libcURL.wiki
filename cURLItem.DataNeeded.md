@@ -2,11 +2,13 @@
 
 ##Event Signature
 ```vbnet
- Event Function DataNeeded(MaximumLen As Integer) As String
+ Event Function DataNeeded(Buffer As MemoryBlock) As Integer
 ```
 
 ##Notes
-This event is raised in response to libcURL invoking [cURLItem.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ReadCallback). This event means that the upload buffer requires additional data. Return a string **not longer** than _MaximumLen_ bytes which will be passed to libcURL to be written to the socket.
+This event is raised in response to libcURL invoking [cURLItem.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ReadCallback). This event means that the upload buffer requires additional data. 
+
+Fill the passed `MemoryBlock` with the next chunk of data. The `Size` of the `MemoryBlock` indicates the _maximum_ amount of data requested.  Return the size of the chunk in bytes, or `0` to indicate the end-of-file. You may also return `CURL_READFUNC_ABORT` or `CURL_READFUNC_PAUSE` to abort or pause the transfer, respectively.
 
 ##See also
 * [cURLItem.curlRead](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlRead)
