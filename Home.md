@@ -40,7 +40,7 @@ Call form.AddElement("Test2", "TestValue2")
 Dim f As FolderItem = GetOpenFolderItem("")
 Call form.AddElement("file", f)
 Call cURL.SetOption(libcURL.Opts.HTTPPOST, form)
-Call cURL.SetOption(libcURL.Opts.HTTPHEADER, h)
+Call cURL.SetOption(libcURL.Opts.HTTPHEADER, headers)
 Call cURL.Perform("http://www.example.com/formsubmit.php", 5)
 cURL.Close
 ```
