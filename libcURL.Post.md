@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|FormData|`Dictionary`|The URL to get.|
+|FormData|`Dictionary`|An HTML form.|
 |URL|`String`|The URL to get.|
 |Timeout|`Integer`|The connection timeout, in seconds.|
 |Headers|`InternetHeaders`|Passed by reference, the headers (if any) that are received.|
