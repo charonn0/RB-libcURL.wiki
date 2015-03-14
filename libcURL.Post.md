@@ -25,3 +25,7 @@ _Synchronously_ `POST` the passed `FormData` via HTTP(S) using multipart/form-da
 Pass a connection `TimeOut` interval (in seconds), or 0 to wait forever.
 
 Pass an `InternetHeaders` instance and an `Integer` by reference to contain the response headers (if any) and final result code (if any). `Headers` and `StatusCode` are mandatory and MUST NOT be Nil. Pass a `username` or `password` if a username and/or password will be required to complete the transfer. 
+
+#See also
+* [libcURL.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Get)
+* [libcURL.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Put)
