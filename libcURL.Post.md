@@ -1,0 +1,27 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Post
+
+##Method Signature
+```vbnet
+ Protected Function Post(FormData As Dictionary, URL As String, TimeOut As Integer, ByRef Headers As InternetHeaders, ByRef StatusCode As Integer, Username As String = "", Password As String = "") As MemoryBlock
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|FormData|`Dictionary`|The URL to get.|
+|URL|`String`|The URL to get.|
+|Timeout|`Integer`|The connection timeout, in seconds.|
+|Headers|`InternetHeaders`|Passed by reference, the headers (if any) that are received.|
+|StatusCode|`Integer`|Passed by reference, the final status code of the transfer.|
+|Username|`String`|Optional. If specified, the username to be used to complete the transfer.|
+|Password|`String`|Optional. If specified, the password to be used to complete the transfer.|
+
+##Return value
+Returns a `MemoryBlock` containing any downloaded data.
+
+##Notes
+_Synchronously_ `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+
+Pass a connection `TimeOut` interval (in seconds), or 0 to wait forever.
+
+Pass an `InternetHeaders` instance and an `Integer` by reference to contain the response headers (if any) and final result code (if any). `Headers` and `StatusCode` are mandatory and MUST NOT be Nil. Pass a `username` or `password` if a username and/or password will be required to complete the transfer. 
