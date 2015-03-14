@@ -14,8 +14,11 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 
 * [FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
 * [FormatMultiError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
+* [Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Get)
 * [IsAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable)
 * [ParseDate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ParseDate)
+* [Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Post)
+* [Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Put)
 * [URLDecode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLDecode)
 * [URLEncode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLEncode)
 
