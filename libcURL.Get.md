@@ -26,3 +26,7 @@ The protocol is inferred from the `URL`; explicitly specify the protocol in the 
 Pass a connection `TimeOut` interval (in seconds), or 0 to wait forever.
 
 Pass an `InternetHeaders` instance and an `Integer` by reference to contain the response headers (if any) and final result code (if any). `Headers` and `StatusCode` are mandatory and MUST NOT be Nil. Pass a `username` or `password` if a username and/or password will be required to complete the transfer. 
+
+#See also
+* [libcURL.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Post)
+* [libcURL.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Put)
