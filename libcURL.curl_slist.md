@@ -12,10 +12,10 @@ Once the list is constructed you can pass it to the [cURLItem](https://github.co
 
 e.g. this sets some HTTP headers for a cURLItem:
 ```vbnet
-Dim curlget As New cURLItem
 Dim headers As New libcURL.curl_slist
 Call headers.Append("X-Hello: World")
 Call headers.Append("X-Goodbye: Cruel World")
+Dim curlget As New cURLItem
 Call curlget.SetOption(libcURL.Opts.HTTPHEADER, headers)
 Call curlget.Perform("http://www.example.com/", 5)
 ```
