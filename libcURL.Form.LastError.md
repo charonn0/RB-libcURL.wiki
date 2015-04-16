@@ -5,7 +5,7 @@
  Function LastError() As Integer
 ```
 ##Return value
-Returns the most recent libCURL error code for the Form.
+Returns the most recent libcURL error code for the Form.
 
 ##See also
 * [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
