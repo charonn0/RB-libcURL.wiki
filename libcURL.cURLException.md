@@ -2,7 +2,7 @@
 
 ##Class Declaration
 ```vbnet
- Class libcURL.curlException
+ Protected Class libcURL.curlException
  Inherits RuntimeException
 ```
 
