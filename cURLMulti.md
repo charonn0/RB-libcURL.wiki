@@ -2,7 +2,7 @@
 
 ##Class Declaration
 ```vbnet 
- Global Class libcURL.cURLMulti
+ Protected Class libcURL.cURLMulti
 ```
 
 ##Notes
