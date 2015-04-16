@@ -17,7 +17,7 @@ Dim headers As New libcURL.curl_slist
 Call headers.Append("X-Hello: World")
 Call headers.Append("X-Goodbye: Cruel World")
 Call curlget.SetOption(libcURL.Opts.HTTPHEADER, headers)
-Call curlget.Perform("http://www.google.com/", 5)
+Call curlget.Perform("http://www.example.com/", 5)
 ```
 
 ##Methods
