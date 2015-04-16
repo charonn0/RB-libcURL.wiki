@@ -29,7 +29,7 @@ Call cURL.Perform()
 To perform one or more transfers in a non-blocking manner use the [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class. The `cURLMulti` class provides an interface to the [`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html) API; each instance of `cURLMulti` represents a `curl_multi` handle (AKA a "stack"). In addition, `cURLMulti` fully supports RB/Xojo threads.
 
 ##Example
-This example sends a `multipart/form-data` HTTP form request containing a custom HTTP header field, and a form with two string elements and one file element.
+This example sends an HTTP `POST` request containing a custom HTTP header field, and a `multipart/form-data` form with two string elements and one file element.
 ```vbnet
 Dim cURL As New libcURL.cURLItem
 Dim form As New libcURL.Form
