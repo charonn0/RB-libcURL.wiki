@@ -2,7 +2,7 @@
 
 ##Class Declaration
 ```vbnet
- Class libcURL.curl_slist
+ Protected Class libcURL.curl_slist
 ```
 
 ##Notes
