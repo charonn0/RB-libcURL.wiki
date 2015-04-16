@@ -2,13 +2,13 @@
 
 ##Method Signature
 ```vbnet
- Sub Constructor(Err As Integer, MultiError As Boolean = False)
+ Sub Constructor(ErrantItem As ErrorHandler)
 ```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Err|Integer|A cURL error number|
-|MultiError|Boolean|If `True`, `Err` is a curl multi error|
+|ErrantItem|ErrorHandler|An object that implements the ErrorHandler interface|
 
 ##Notes
-Constructs a cURLException for the `Err` number.
+Constructs a cURLException for the `ErrantItem`. The `ErrorHandler` class interface is a private interface of the libcURL module. As such, a cURLException cannot originate outside the module.
