@@ -7,7 +7,6 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Err|Integer|A cURL error number|
 |ErrantItem|ErrorHandler|An object that implements the ErrorHandler interface|
 
 ##Notes
