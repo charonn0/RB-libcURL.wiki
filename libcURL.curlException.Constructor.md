@@ -10,4 +10,4 @@
 |ErrantItem|ErrorHandler|An object that implements the ErrorHandler interface|
 
 ##Notes
-Constructs a cURLException for the `ErrantItem`. The `ErrorHandler` class interface is a private interface of the libcURL module. As such, a cURLException cannot originate outside the module.
+Constructs a cURLException for the `ErrantItem`. The `ErrorHandler` class interface is a private interface of the libcURL module. 
