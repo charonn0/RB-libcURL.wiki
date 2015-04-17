@@ -29,3 +29,6 @@ Call sock.Perform("http://www.example.com/submit.php", 5)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.LastError)
+
+##Class Interfaces
+* [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
