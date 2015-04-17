@@ -3,6 +3,7 @@
 ##Class Declaration
 ```vbnet
  Protected Class cURLItem
+ Implements ErrorHandler
 ```
 
 ##Notes
