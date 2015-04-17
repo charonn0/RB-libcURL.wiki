@@ -88,3 +88,5 @@ End If
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLProgressCallback)
 * [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLSSLInitCallback)
 
+##Class Interfaces
+* [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
