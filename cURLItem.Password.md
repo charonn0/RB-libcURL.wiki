@@ -6,9 +6,8 @@
 ```
 
 ##Notes
-Gets and sets the password.
+Specifies the password for protocols which allow or require login. Getter is not implemented
 
 ##See also
 * [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
-* [cURLItem.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
 * [cURLItem.UserName](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
