@@ -27,3 +27,6 @@ Call curlget.Perform("http://www.example.com/", 5)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.LastError)
+
+##Class Interfaces
+* [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
