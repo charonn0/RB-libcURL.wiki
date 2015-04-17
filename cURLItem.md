@@ -79,7 +79,7 @@ End If
 * [SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInitCallback)
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
 
-##Delegate Functions
+##Delegate Methods
 * [cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCallback)
 * [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCloseCallback)
 * [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLDebugCallback)
