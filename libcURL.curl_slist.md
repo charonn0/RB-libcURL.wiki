@@ -3,7 +3,6 @@
 ##Class Declaration
 ```vbnet
  Protected Class libcURL.curl_slist
- Implements ErrorHandler
 ```
 
 ##Notes
