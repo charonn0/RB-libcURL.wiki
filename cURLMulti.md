@@ -3,7 +3,6 @@
 ##Class Declaration
 ```vbnet 
  Protected Class libcURL.cURLMulti
- Implements ErrorHandler
 ```
 
 ##Notes
