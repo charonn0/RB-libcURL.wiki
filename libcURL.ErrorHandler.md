@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ErrorHandler
 
-##Class Declaration
+##Class Interface Declaration
 ```vbnet 
  Private Interface ErrorHandler
 ```
