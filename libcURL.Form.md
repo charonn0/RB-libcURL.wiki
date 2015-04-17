@@ -3,6 +3,7 @@
 ##Class Declaration
 ```vbnet 
  Protected Class libcURL.Form
+ Implements ErrorHandler
 ```
 
 ##Notes
