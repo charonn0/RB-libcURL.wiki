@@ -9,7 +9,7 @@
 ##Notes
 This class implements the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). It subclasses  the [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class and uses identical syntax. All [cURLItems](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) that are added to the `cURLMulti` instance will be added to the share as well. Removing the `cURLItem` from a `cURLMulti` instance will also remove it from the share.
 
-`cURLItems` that belong to a `cURLShare` instance may share SSL session data, DNS caches, and/or HTTP cookies.
+`cURLItems` that belong to a `cURLShare` instance may share SSL session data, DNS caches, and/or HTTP cookies. By default nothing is shared.
 
 ##Methods
 * [AddItem](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.AddItem)
