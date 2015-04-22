@@ -17,3 +17,6 @@ Returns `True` if the operation succeeded. Check [cURLMulti](https://github.com/
 Adds the `Item` to the share, and then calls the overridden [cURLMulti.AddItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddItem) method.
 
 Once all items have been added, call [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) to begin the transfer(s).
+
+##See also
+* [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 
