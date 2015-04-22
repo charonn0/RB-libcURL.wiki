@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Sub Destructor()
+ Private Sub Destructor()
 ```
 ##Notes
 Calls [cURLMulti.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Close).
