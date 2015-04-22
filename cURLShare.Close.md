@@ -5,7 +5,7 @@
  Sub Close() 
 ```
 ##Notes
-Removes all remaining `cURLItems` from the share, and calls the overridden [cURLMulti.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Close) method.
+Calls the overridden [cURLMulti.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Close) method, then cleans up the share.
 
 Called automatically by the superclass destructor. 
 
