@@ -19,4 +19,5 @@ Adds the `Item` to the share, and then calls the overridden [cURLMulti.AddItem](
 Once all items have been added, call [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) to begin the transfer(s).
 
 ##See also
+* [cURLShare.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.RemoveItem)
 * [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 
