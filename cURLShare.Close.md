@@ -7,7 +7,7 @@
 ##Notes
 Removes all remaining `cURLItems` from the share, and calls the overridden [cURLMulti.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Close) method.
 
-Called automatically by the superclass destructor.
+Called automatically by the superclass destructor. 
 
 ##See also
 * [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 
