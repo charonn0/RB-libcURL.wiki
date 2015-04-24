@@ -1,10 +1,10 @@
-RB-libcURL provides REALbasic and Xojo bindings for [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html). RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries. All main features are known to work under Ubuntu 12.04.
+RB-libcURL provides REALbasic and Xojo [bindings](http://en.wikipedia.org/wiki/Language_binding) for [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html). RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries. The minimum supported libcURL version is 7.15.2. 
 
-It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/), as this implementation resembles libcURL's API.
+It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/libcurl-tutorial.html), as this implementation closely resembles libcURL's API.
 
 The [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class provides an interface to the [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) API; each instance of `cURLItem` represents a `curl_easy` handle. 
 
-After creating a new instance, you can set various options for the handle by calling the [`cURLItem.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method with the desired cURL option number and its new value. 
+After creating a new instance, you can set various options for the handle by calling the [`cURLItem.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method with the desired [cURL option number](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and its new value. 
 
 Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Calling the [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) method will begin a transfer but will not return until the transfer completes (i.e. it's a blocking call.) 
 
