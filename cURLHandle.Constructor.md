@@ -5,7 +5,14 @@
  Protected Sub Constructor(GlobalInitFlags As Integer)
 ```
 
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|GlobalInitFlags|Integer|A `CURL_GLOBAL*` constant. Use `CURL_GLOBAL_DEFAULT` unless you have a good reason.|
+
 ##Notes
+If libcURL has not yet been initialized with `GlobalInitFlags`, then `curl_global_init` is invoked. In all cases, the reference count of `GlobalInitFlags` is incremented.
+
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
 ##See also
