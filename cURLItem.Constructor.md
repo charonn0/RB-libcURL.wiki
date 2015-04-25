@@ -2,7 +2,7 @@
 
 ##Method Signatures
 ```vbnet
- Sub Constructor()
+ Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
  Sub Constructor(CopyOpts As libcURL.cURLItem) 
 ```
 
