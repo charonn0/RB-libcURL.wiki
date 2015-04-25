@@ -4,6 +4,7 @@
 ```vbnet 
  Protected Class libcURL.Form
  Inherits libcURL.cURLHandle
+ Implements ErrorHandler
 ```
 
 ##Notes
