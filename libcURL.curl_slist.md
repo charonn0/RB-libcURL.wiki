@@ -2,7 +2,7 @@
 
 ##Class Declaration
 ```vbnet
- Protected Class libcURL.curl_slist
+ Protected Class libcURL.curl_slist(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
 ```
 
 ##Notes
