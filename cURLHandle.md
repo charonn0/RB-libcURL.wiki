@@ -13,7 +13,7 @@ This class wraps these calls in the Constructor and Destructor methods: it keeps
 ##Subclasses
 * [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)
 * [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti)
-* [curl_slist](https://github.com/charonn0/RB-libcURL/wiki/curl_slist)
+* [curl_slist](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist)
 * [Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form)
 
 ##Methods
