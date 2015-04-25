@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Sub Constructor()
+ Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
 ```
 ##Notes
 Calls the [overridden superclass constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Constructor), and creates a new curl share handle.
