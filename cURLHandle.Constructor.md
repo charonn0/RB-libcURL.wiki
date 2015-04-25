@@ -2,7 +2,7 @@
 
 ##Method Signatures
 ```vbnet
- Sub Constructor(GlobalInitFlags As Integer)
+ Protected Sub Constructor(GlobalInitFlags As Integer)
 ```
 
 ##Notes
