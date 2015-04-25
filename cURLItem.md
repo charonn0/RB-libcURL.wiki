@@ -3,6 +3,7 @@
 ##Class Declaration
 ```vbnet
  Protected Class cURLItem
+Inherits libcURL.cURLHandle
 ```
 
 ##Notes
