@@ -2,7 +2,7 @@
 
 ##Class Declaration
 ```vbnet 
- Protected Class libcURL.Form
+Protected Class libcURL.Form
 Inherits libcURL.cURLHandle
 ```
 
