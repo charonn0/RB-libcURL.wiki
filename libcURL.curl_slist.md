@@ -4,6 +4,7 @@
 ```vbnet
  Protected Class libcURL.curl_slist
  Inherits libcURL.cURLHandle
+ Implements ErrorHandler
 ```
 
 ##Notes
