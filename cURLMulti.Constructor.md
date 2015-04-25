@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Sub Constructor()
+ Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
 ```
 ##Notes
 Initializes libcURL and creates a new curl multi stack.
