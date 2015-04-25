@@ -11,7 +11,9 @@
 |GlobalInitFlags|Integer|A `CURL_GLOBAL*` constant. Use `CURL_GLOBAL_DEFAULT` unless you have a good reason.|
 
 ##Notes
-If libcURL has not yet been initialized with `GlobalInitFlags`, then `curl_global_init` is invoked. In all cases, the reference count of `GlobalInitFlags` is incremented.
+Subclasses MUST call this Constructor in order to initialize libcURL: libcURL cannot be used before it has been initialized.
+
+If libcURL has not yet been initialized with `GlobalInitFlags`, then libcURL is initialized with `GlobalInitFlags`. Otherwise nothing is initialized.
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
