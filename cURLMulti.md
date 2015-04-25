@@ -4,6 +4,7 @@
 ```vbnet 
  Protected Class libcURL.cURLMulti
  Inherits libcURL.cURLHandle
+ Implements ErrorHandler
 ```
 
 ##Notes
