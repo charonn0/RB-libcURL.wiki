@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle).Flags
 
-##Method Signatures
+##Method Signature
 ```vbnet
   Protected Function Flags() As Integer
 ```
