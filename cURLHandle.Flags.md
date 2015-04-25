@@ -1,0 +1,12 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle).Flags
+
+##Method Signatures
+```vbnet
+  Function Flags() As Integer
+```
+
+##Notes
+Returns the initialization flags that were passed to the Constructor.
+
+##See also
+* [cURLHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Constructor)
