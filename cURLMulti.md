@@ -44,3 +44,6 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 
 ##Class Interfaces
 * [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
+
+##See also
+* [cURLShare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLShare)
