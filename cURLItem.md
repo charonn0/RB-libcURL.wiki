@@ -59,7 +59,7 @@ End If
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
 
 ##Properties
-* [CA_ListFile As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CA_ListFile)
+* [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CA_ListFile)
 * [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LocalPort)
 * [NetworkInterface As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.NetworkInterface)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Password)
