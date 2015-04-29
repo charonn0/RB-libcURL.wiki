@@ -10,7 +10,7 @@
 |Socket|Integer|A unique value corresponding to an internal libcURL socket descriptor.|
 
 ##Notes
-The `Socket` parameter identifies which connection has terminated. This is the same parameter that will be passed to the [`Disconnected`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected) event.
+The `Socket` parameter identifies which connection is about to be established. This is the same parameter that will be passed to the [`Disconnected`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected) event.
 
 ##See also
 * [cURLItem.curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlOpen)
