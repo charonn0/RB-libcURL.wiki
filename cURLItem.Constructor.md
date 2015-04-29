@@ -3,8 +3,23 @@
 ##Method Signatures
 ```vbnet
  Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
- Sub Constructor(CopyOpts As libcURL.cURLItem) 
+ Sub Constructor(CopyOpts As libcURL.cURLItem)
 ```
+
+##Parameters
+Signature 1
+
+|Name|Type|Comment|
+|----|----|-------|
+|GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL*` constant with which to initialize libcURL.|
+
+Signature 2
+
+|Name|Type|Comment|
+|----|----|-------|
+|CopyOpts|cURLItem|An existing cURLItem that should be cloned.|
+
+
 
 ##Notes
 Creates a new instance of a cURLItem. Passing a cURLItem to the constructor will [clone the passed instance](http://curl.haxx.se/libcurl/c/curl_easy_duphandle.html).
