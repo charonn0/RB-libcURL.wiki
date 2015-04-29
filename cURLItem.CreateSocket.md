@@ -2,11 +2,15 @@
 
 ##Event Signature
 ```vbnet
- Event Function CreateSocket(SocketType As Integer, Address As Ptr) As Ptr
+ Event Sub CreateSocket(Socket As Integer)
 ```
 
+|Name|Type|Comment|
+|----|----|-------|
+|Socket|Integer|A unique value corresponding to an internal libcURL socket descriptor.|
+
 ##Notes
-**This event has not been implemented and is not raised.**
+The `Socket` parameter identifies which connection has terminated. This is the same parameter which is passed to the [`Disconnected`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected) event.
 
 ##See also
 * [cURLItem.curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlOpen)
