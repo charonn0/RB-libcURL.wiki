@@ -12,7 +12,7 @@
 ##Notes
 A socket created by libcURL has disconnected. For multi-connection protocols like FTP, this may not mean that the session has ended.
 
-The `Socket` parameter identifies which connection has terminated. This is the same parameter which is passed to the [`CreateSocket`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CreateSocket) event.
+The `Socket` parameter identifies which connection has terminated. This is the same parameter that was passed to the [`CreateSocket`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CreateSocket) event.
 
 ##See also
 * [cURLItem.CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CloseCallback)
