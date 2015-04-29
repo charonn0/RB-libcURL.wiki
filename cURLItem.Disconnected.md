@@ -7,7 +7,7 @@
 
 |Name|Type|Comment|
 |----|----|-------|
-|Socket|Integer|An integer value corresponding to an internal libcURL socket descriptor.|
+|Socket|Integer|A unique value corresponding to an internal libcURL socket descriptor.|
 
 ##Notes
 A socket created by libcURL has disconnected. For multi-connection protocols like FTP, this may not mean that the session has ended.
