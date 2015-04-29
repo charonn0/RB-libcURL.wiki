@@ -7,13 +7,13 @@
 ```
 
 ##Parameters
-Signature 1
+####`Constructor(Integer)`
 
 |Name|Type|Comment|
 |----|----|-------|
-|GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL*` constant with which to initialize libcURL.|
+|GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL_*` constant with which to initialize libcURL.|
 
-Signature 2
+####`Constructor(libcURL.cURLItem)`
 
 |Name|Type|Comment|
 |----|----|-------|
