@@ -2,8 +2,12 @@
 
 ##Method Signature
 ```vbnet 
- Private Sub curlClose()
+ Private Sub curlClose(Socket As Integer)
 ```
+
+|Name|Type|Comment|
+|----|----|-------|
+|Socket|Integer|A unique value corresponding to an internal libcURL socket descriptor.|
 
 ##Notes
 Do not call this method.
