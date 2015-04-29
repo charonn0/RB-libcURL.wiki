@@ -16,7 +16,7 @@ For example, setting the user-agent string:
 
 ```vbnet
 Dim mcURL As New cURLItem
-If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "Bob's download manager/5.1") Then
+If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "RB-libcURL/1.0") Then
     MsgBox("cURL error: " + Str(mcURL.LastError))
 End If
 ```
