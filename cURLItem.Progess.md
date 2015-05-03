@@ -18,5 +18,4 @@ Return `True` to **abort** the transfer.
 
 ##See also
 * [cURLItem.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgress)
-* [cURLItem.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderCallback)
 * [cURLItem.curlProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgressCallback)
