@@ -11,10 +11,12 @@
 |dlNow|UInt64|The number of bytes downloaded so far.|
 |ulTotal|UInt64|The total number of bytes libcURL expects to upload in this transfer.|
 |ulNow|UInt64|The number of bytes uploaded so far.|
-##Notes
 
 ##Return value
 Return `True` to **abort** the transfer.
+
+##Notes
+This event will be raised at a varying but frequent interval.
 
 ##See also
 * [cURLItem.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgress)
