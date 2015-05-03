@@ -82,7 +82,7 @@ End If
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
 
 ##Delegate Methods
-* [cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCallback)
+* [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLIOCallback)
 * [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCloseCallback)
 * [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLDebugCallback)
 * [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
