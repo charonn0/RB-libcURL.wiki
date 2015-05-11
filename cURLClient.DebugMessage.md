@@ -12,7 +12,3 @@
 ##Notes
 This event is raised only while running in the debugger.
 
-##See also
-* [libcURL.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Get)
-* [libcURL.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Post)
-* [libcURL.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Put)
