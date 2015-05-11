@@ -23,4 +23,4 @@ This class is an asynchronous libcURL client.
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Perform)
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
-* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.SetRequestHeader)
+* [SetRequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.SetRequestHeaders)
