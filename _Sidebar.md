@@ -1,4 +1,5 @@
 * [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL)
+* [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
 * [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)
 * [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti)
 * [Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form)
