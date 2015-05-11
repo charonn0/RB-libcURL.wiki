@@ -19,7 +19,7 @@ This class is an asynchronous libcURL client.
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Constructor)
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
-* [GetResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.GetResponseHeader)
+* [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.GetResponseHeaders)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Perform)
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
