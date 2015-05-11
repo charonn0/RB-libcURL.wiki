@@ -1,0 +1,26 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLClient
+
+##Class Declaration
+```vbnet
+ Global Class cURLClient
+```
+
+##Notes
+This class is an asynchronous libcURL client. 
+
+##Event Definitions
+* [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.DebugMessage)
+* [DownloadComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.DownloadComplete)
+* [Error](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Error)
+* [POSTComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.POSTComplete)
+* [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Progess)
+* [UploadComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.UploadComplete)
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Constructor)
+* [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
+* [GetResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.GetResponseHeader)
+* [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Perform)
+* [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
+* [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
+* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.SetRequestHeader)
