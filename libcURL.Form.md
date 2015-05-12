@@ -13,6 +13,8 @@ Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Ad
 
 Once the form is constructed you can pass it to the [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number.
 
+You **must** maintain a reference to this object for the entire duration of all associated transfers. If the object goes out of scope and is destroyed then the underlying memory allocated by libcURL will be freed; doing this while libcURL is still using it will lead to failure.
+
 e.g.
 
 ```vbnet
