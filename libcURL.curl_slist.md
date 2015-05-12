@@ -12,6 +12,8 @@ This class represents a linked list that is managed by libcURL. It underpins oth
 
 Once the list is constructed you can pass it to the [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method.
 
+You **must** maintain a reference to this object for the entire duration of all associated transfers. If the object goes out of scope and is destroyed then the underlying memory allocated by libcURL will be freed; doing this while libcURL is still using it will lead to failure.
+
 e.g. this sets some HTTP headers for a cURLItem:
 ```vbnet
 Dim headers As New libcURL.curl_slist
