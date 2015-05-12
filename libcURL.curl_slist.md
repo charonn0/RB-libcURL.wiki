@@ -33,3 +33,6 @@ You **must** maintain a reference to this object for the entire duration of all 
 
 ##Class Interfaces
 * [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
+
+##See also
+* [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
