@@ -12,6 +12,9 @@
 |URL|`String`|The URL to get.|
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
 
+##Return value
+The synchronous version of this method returns a Boolean indicating success.
+
 ##Notes
 Upload the stream represented by `ReadFrom` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
 
