@@ -4,7 +4,6 @@
 ```vbnet
  Protected Class libcURL.curl_slist
  Inherits libcURL.cURLHandle
- Implements ErrorHandler
 ```
 
 ##Notes
@@ -30,9 +29,6 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.LastError)
-
-##Class Interfaces
-* [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
 
 ##See also
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
