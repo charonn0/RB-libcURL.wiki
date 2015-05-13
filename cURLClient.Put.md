@@ -2,6 +2,7 @@
 
 ##Method Signature
 ```vbnet
+ Function Put(URL As String, ReadFrom As Readable) As Boolean
  Sub Put(URL As String, ReadFrom As Readable)
 ```
 
@@ -12,7 +13,7 @@
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
 
 ##Notes
-_Asynchronously_ upload the stream represented by `ReadFrom` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
+Upload the stream represented by `ReadFrom` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
 
 The protocol is inferred from the `URL`; explicitly specify the protocol in the URL to avoid bad guesses. 
 
