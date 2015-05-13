@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-This class is an asynchronous libcURL client. 
+This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class.
 
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.DebugMessage)
@@ -19,7 +19,9 @@ This class is an asynchronous libcURL client.
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Constructor)
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
+* [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.GetDownloadedData)
 * [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.GetResponseHeaders)
+* [GetStatusCode](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.GetStatusCode)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Perform)
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
