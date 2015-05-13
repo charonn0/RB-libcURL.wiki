@@ -4,7 +4,6 @@
 ```vbnet
  Protected Class cURLItem
  Inherits libcURL.cURLHandle
- Implements ErrorHandler
 ```
 
 ##Notes
@@ -88,6 +87,3 @@ End If
 * [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLProgressCallback)
 * [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLSSLInitCallback)
-
-##Class Interfaces
-* [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
