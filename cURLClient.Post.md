@@ -2,6 +2,7 @@
 
 ##Method Signature
 ```vbnet
+ Function Post(URL As String, FormData As Dictionary) As Boolean
  Sub Post(URL As String, FormData As Dictionary)
 ```
 
@@ -11,5 +12,8 @@
 |URL|`String`|The URL to get.|
 |FormData|`Dictionary`|An HTML form.|
 
+##Return value
+The synchronous version of this method returns a Boolean indicating success.
+
 ##Notes
-_Asynchronously_ `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+`POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
