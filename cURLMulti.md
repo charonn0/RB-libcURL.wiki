@@ -4,7 +4,6 @@
 ```vbnet 
  Protected Class libcURL.cURLMulti
  Inherits libcURL.cURLHandle
- Implements ErrorHandler
 ```
 
 ##Notes
@@ -41,9 +40,6 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 
 ##Properties
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Instances)
-
-##Class Interfaces
-* [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler)
 
 ##See also
 * [cURLShare](https://github.com/charonn0/RB-libcURL/wiki/cURLShare)
