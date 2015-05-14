@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-A string containing the downloaded data from the most recent transfer, if any.
+A string containing the downloaded data from the most recent transfer, if any. If a `Writeable` object was passed to the `Get` method then downloaded data is written to it; this object must be a `BinaryStream` otherwise `GetDownloadedData` will return an empty string.
