@@ -2,13 +2,8 @@
 
 ##Event Signature
 ```vbnet
- Event Sub UploadComplete(ReadFrom As Readable)
+ Event Sub UploadComplete()
 ```
-##Parameters
-|Name|Type|Comment|
-|----|----|-------|
-|ReadFrom|Readable|An object which implements the Readable interface.|
 
 ##Notes
-The `ReadFrom` parameter is a reference to the same object which was passed to `Put`.
-
+Raised after the transfer is complete if `1` or more bytes were uploaded.
