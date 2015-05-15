@@ -5,10 +5,10 @@
  Event Sub UploadComplete(BytesWritten As Integer)
 ```
 
--##Parameters
--|Name|Type|Comment|
--|----|----|-------|
--|BytesWritten|Integer|The total number of bytes that were uploaded|
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|BytesWritten|Integer|The total number of bytes that were uploaded|
 
 ##Notes
 Raised after the transfer is complete if `1` or more bytes were uploaded.
