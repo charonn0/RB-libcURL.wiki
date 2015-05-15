@@ -2,13 +2,13 @@
 
 ##Event Signature
 ```vbnet
- Event Sub DownloadComplete(WrittenTo As Writeable)
+ Event Sub DownloadComplete(BytesRead As Integer)
 ```
-##Parameters
-|Name|Type|Comment|
-|----|----|-------|
-|WrittenTo|Writeable|An object which implements the Writeable interface.|
+
+-##Parameters
+-|Name|Type|Comment|
+-|----|----|-------|
+-|BytesRead|Integer|The total number of bytes that were downloaded.|
 
 ##Notes
-The `WrittenTo` parameter is a reference to the same object which was passed to `Get`.
-
+Raised after the transfer is complete if `1` or more bytes were downloaded.
