@@ -1,10 +1,10 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).Put
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Sub Put(URL As String, Data As MemoryBlock)
+ Function Put(URL As String, Data As MemoryBlock) As Boolean 
  Sub Put(URL As String, ReadFrom As Readable)
- Function Put(URL As String, Data As MemoryBlock) As Boolean
  Function Put(URL As String, ReadFrom As Readable) As Boolean
 
 ```
@@ -25,7 +25,7 @@
 
 
 ##Return value
-The synchronous versions of this method returns a Boolean indicating success.
+The synchronous versions of this method return a Boolean indicating success.
 
 ##Notes
 Upload the stream represented by `ReadFrom` or the data represented by `Data` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
