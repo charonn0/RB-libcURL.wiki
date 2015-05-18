@@ -46,7 +46,6 @@ End If
 * [Read](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Read)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
-* [Verbose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
 * [curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlClose)
 * [curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
@@ -67,6 +66,7 @@ End If
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.URL)
 * [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserAgent)
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
+* [Verbose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
 
 ##Shared Properties
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances)
