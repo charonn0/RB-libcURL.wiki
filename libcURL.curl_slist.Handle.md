@@ -2,11 +2,11 @@
 
 ##Method Signature
 ```vbnet
- Function Handle() As Ptr
+ Function Handle() As Integer
 ```
 
 ##Return value
-Returns a Ptr to the first element in the list. 
+Returns a pointer to the first element in the list. 
 
 ##Notes
 This value can be passed directly to libCURL.
