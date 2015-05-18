@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Gets the most recent libcURL error code for the instance. 
+Gets the libcURL handle value of the instance.
 
 ##See also
 * [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
