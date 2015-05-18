@@ -10,6 +10,7 @@ Used in [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLIte
 
 ##Implemented by
 * [cURLItem.OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.OpenCallback)
+* [cURLItem.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback)
 
 ##See also
 [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
