@@ -2,7 +2,7 @@
 
 ##Event Signature
 ```vbnet
- Event Function SeekStream(Offset As Integer) As Integer
+ Event Function SeekStream(Offset As Integer) As Boolean
 ```
 
 ##Parameters
@@ -11,7 +11,7 @@
 |Offset|Integer|The offset from `0` to which the file pointer should be moved.|
 
 ##Return value
-Return `0` on success, `1` to cause the operation to fail or `2` to indicate that while the seek failed, libcURL is free to work around the problem if possible. 
+Return `True` to indicate that the seek operation succeeded. If you return `False`, libcURL is free to work around the problem if possible.
 
 ##Notes
 The `Offset` parameter specifies the distance, in bytes, from the beginning of the stream.
