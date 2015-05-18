@@ -1,12 +1,13 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle).LastError
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Function LastError() As Integer
+ Protected Sub LastError(Assigns NewError As Integer)
 ```
 
 ##Notes
-Returns the most recent libcURL error code for the instance.
+Gets and sets the most recent libcURL error code for the instance. The Setter method is only callable by subclasses.
 
 ##See also
 * [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
