@@ -32,6 +32,7 @@ End If
 * [Disconnected](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected)
 * [HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderReceived)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Progess)
+* [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekStream)
 * [SSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInit)
 
 ##Methods
@@ -54,6 +55,7 @@ End If
 * [curlProgress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgress)
 * [curlRead](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlRead)
 * [curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSSLInit)
+* [curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSeek)
 * [curlWrite](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlWrite)
 
 ##Properties
@@ -78,6 +80,7 @@ End If
 * [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.InitCallbacks)
 * [ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ReadCallback)
 * [SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInitCallback)
+* [SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback)
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
 
 ##Delegate Methods
