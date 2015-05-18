@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).WriteCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SeekCallback
 
 ##Callback Method Signature
 ```vbnet 
@@ -12,3 +12,4 @@ Called by libcURL. UserData is a key into [cURLItem.Instances](https://github.co
 
 ##See also
 * [cURLItem.SeekStream](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekStream)
+* [cURLItem.cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
