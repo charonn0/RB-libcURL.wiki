@@ -20,5 +20,6 @@ This class wraps these calls in the Constructor and Destructor methods: it keeps
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Destructor)
 * [Flags](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Flags)
+* [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)
 
