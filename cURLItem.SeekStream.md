@@ -19,3 +19,4 @@ The `Offset` parameter specifies the distance, in bytes, from the beginning of t
 ##See also
 * [cURLItem.curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSeek)
 * [cURLItem.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback)
+* [SEEKFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SEEKFUNCTION.html) in the libcURL documentation.
