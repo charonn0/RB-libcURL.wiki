@@ -66,7 +66,7 @@ End If
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.URL)
 * [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserAgent)
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
-* [Verbose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
+* [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
 
 ##Shared Properties
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances)
