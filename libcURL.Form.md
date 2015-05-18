@@ -29,5 +29,5 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.AddElement)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Destructor)
-* [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Handle)
+* [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)
