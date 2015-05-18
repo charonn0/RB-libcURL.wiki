@@ -28,7 +28,7 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Handle)
-* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.LastError)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 
 ##See also
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
