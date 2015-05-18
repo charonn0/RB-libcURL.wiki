@@ -12,3 +12,4 @@ Called by libcURL. UserData is a key into cURLItem.Instances, which contains wea
 
 ##See also
 * [cURLItem.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugMessage)
+* [cURLItem.cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLDebugCallback)
