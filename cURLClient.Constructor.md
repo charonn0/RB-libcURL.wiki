@@ -1,8 +1,8 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).Constructor
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).Constructor
 
 ##Method Signature
 ```vbnet
  Sub Constructor()
 ```
 ##Notes
-Creates a new instance of a cURLClient. If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
+Creates a new instance of a cURLManager. If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
