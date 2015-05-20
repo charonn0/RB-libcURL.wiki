@@ -2,26 +2,27 @@
 
 ##Method Signatures
 ```vbnet
- Sub Put(URL As String, Data As MemoryBlock)
- Function Put(URL As String, Data As MemoryBlock) As Boolean 
- Sub Put(URL As String, ReadFrom As Readable)
- Function Put(URL As String, ReadFrom As Readable) As Boolean
-
+ Sub Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil)
+ Function Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean 
+ Sub Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil)
+ Function Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
 ```
 
 ##Parameters
-###`Put(String, MemoryBlock)`
+###`Put(String, MemoryBlock, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The URL to get.|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
+|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
 
 
-###`Put(String, Readable)`
+###`Put(String, Readable, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The URL to get.|
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
+|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
 
 
 ##Return value
