@@ -2,16 +2,10 @@
 
 ##Method Signatures
 ```vbnet
- Function Get(URL As String) As Boolean
+ Function Get(URL As String, WriteTo As Writeable = Nil) As Boolean
  Sub Get(URL As String, WriteTo As Writeable = Nil)
 ```
 ##Parameters
-####`Get(String) As Boolean`
-
-|Name|Type|Comment|
-|----|----|-------|
-|URL|String|The URL to GET|
-
 ####`Get(URL, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
