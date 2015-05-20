@@ -3,6 +3,7 @@
 ##Method Signature
 ```vbnet
  Protected Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
+ Protected Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean
 ```
 
 ##Parameters
@@ -12,5 +13,8 @@
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
 |WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
 
+##Return value
+The synchronous version of this method returns a Boolean indicating success.
+
 ##Notes
-Adds the `EasyItem` to the `MultiItem` and then calls `MultiItem.Perform`.
+Adds the `EasyItem` to the `MultiItem` and then calls `MultiItem.Perform`. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread.
