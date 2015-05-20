@@ -1,9 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).Post
 
-##Method Signature
+##Method Signatures
 ```vbnet
- Function Post(URL As String, FormData As Dictionary) As Boolean
- Sub Post(URL As String, FormData As Dictionary)
+ Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable) As Boolean
+ Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable)
 ```
 
 ##Parameters
@@ -11,6 +11,7 @@
 |----|----|-------|
 |URL|`String`|The URL to get.|
 |FormData|`Dictionary`|An HTML form.|
+|WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.
