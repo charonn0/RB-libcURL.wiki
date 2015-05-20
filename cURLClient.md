@@ -3,6 +3,7 @@
 ##Class Declaration
 ```vbnet
  Global Class cURLClient
+ Inherits libcURL.cURLManager
 ```
 
 ##Notes
@@ -26,3 +27,6 @@ This class is a simplified libcURL client. No previous experience with libcURL i
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
 * [SetRequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.SetRequestHeaders)
+
+##See also
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager)
