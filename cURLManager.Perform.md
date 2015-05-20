@@ -1,6 +1,6 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).Perform
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Protected Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
  Protected Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean
