@@ -2,8 +2,8 @@
 
 ##Method Signatures
 ```vbnet
- Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable) As Boolean
- Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable)
+ Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil) As Boolean
+ Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil)
 ```
 
 ##Parameters
@@ -11,7 +11,7 @@
 |----|----|-------|
 |URL|`String`|The URL to get.|
 |FormData|`Dictionary`|An HTML form.|
-|WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
+|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.
