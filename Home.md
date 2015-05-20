@@ -29,6 +29,7 @@ Call cURL.Perform()
 To perform one or more transfers in a non-blocking manner use the [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class. The `cURLMulti` class provides an interface to the [`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html) API; each instance of `cURLMulti` represents a `curl_multi` handle (AKA a "stack"). In addition, `cURLMulti` fully supports RB/Xojo threads.
 
 ##Examples
+* [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
 * [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [Send email (SMTP)](https://github.com/charonn0/RB-libcURL/wiki/SMTP-Example)
 
