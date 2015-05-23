@@ -5,6 +5,7 @@
  Event Sub CreateSocket(Socket As Integer)
 ```
 
+##Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Socket|Integer|A value corresponding to a libcURL socket descriptor.|
