@@ -8,13 +8,13 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Offset|Integer|The offset from `0` to which the file pointer should be moved.|
+|Offset|Integer|The distance, in bytes, from the beginning of the stream.|
 
 ##Return value
 Return `True` to indicate that the seek operation succeeded. If you return `False`, libcURL is free to work around the problem if possible.
 
 ##Notes
-The `Offset` parameter specifies the distance, in bytes, from the beginning of the stream.
+This event is raised if libcURL wants to rewind or fast-forward the upload stream. 
 
 ##See also
 * [cURLItem.curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSeek)
