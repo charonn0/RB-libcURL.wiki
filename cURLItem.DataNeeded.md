@@ -9,6 +9,9 @@
 |----|----|-------|
 |Buffer|MemoryBlock|A fixed-size buffer into which uploaded data should be copied.|
 
+##Return value
+The number of bytes actually copied.
+
 ##Notes
 This event is raised in response to libcURL invoking [cURLItem.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ReadCallback). This event means that the upload buffer requires additional data. 
 
