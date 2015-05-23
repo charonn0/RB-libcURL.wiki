@@ -4,6 +4,8 @@
 ```vbnet
  Event Sub DebugMessage(MessageType As libcURL.curl_infotype, data As String)
 ```
+
+##Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |MessageType|`curl_infotype`|A member of the [curl_infotype](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype) enum.|
