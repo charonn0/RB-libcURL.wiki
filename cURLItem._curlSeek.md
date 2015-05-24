@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlSeek
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlSeek
 
 ##Method Signature
 ```vbnet
- Private Function curlSeek(Offset As Integer, Origin As Integer) As Integer
+ Private Function _curlSeek(Offset As Integer, Origin As Integer) As Integer
 ```
 
 ##Notes
