@@ -17,6 +17,6 @@ Return `True` to indicate that the seek operation succeeded. If you return `Fals
 This event is raised if libcURL wants to rewind or fast-forward the upload stream. 
 
 ##See also
-* [cURLItem.curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSeek)
+* [cURLItem._curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlSeek)
 * [cURLItem.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback)
 * [SEEKFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SEEKFUNCTION.html) in the libcURL documentation.
