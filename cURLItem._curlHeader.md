@@ -1,8 +1,8 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlHeader
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlHeader
 
 ##Method Signature
 ```vbnet
- Private Function curlHeader(char As Ptr, size As Integer, nmemb As Integer) As Integer
+ Private Function _curlHeader(char As Ptr, size As Integer, nmemb As Integer) As Integer
 ```
 
 ##Notes
