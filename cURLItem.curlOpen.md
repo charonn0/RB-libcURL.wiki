@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlOpen
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlOpen
 
 ##Method Signature
 ```vbnet
- Private Function curlOpen(SocketType As Integer, Socket As Ptr) As Ptr
+ Private Function _curlOpen(SocketType As Integer, Socket As Ptr) As Ptr
 ```
 
 ##Notes
