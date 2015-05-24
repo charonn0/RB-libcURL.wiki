@@ -18,6 +18,6 @@ This event is raised in response to libcURL invoking [cURLItem.ReadCallback](htt
 Fill the passed `MemoryBlock` with the next chunk of data. The `Size` of the `MemoryBlock` indicates the **maximum** amount of data requested.  
 
 ##See also
-* [cURLItem.curlRead](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlRead)
+* [cURLItem._curlRead](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlRead)
 * [cURLItem.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ReadCallback)
 * [cURLItem.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCallback)
