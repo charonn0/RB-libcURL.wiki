@@ -16,6 +16,6 @@ The `Socket` parameter identifies which connection is about to be established. T
 This event will be raised one or more times during a transfer, depending on the protocol and the semantics of the request.
 
 ##See also
-* [cURLItem.curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlOpen)
+* [cURLItem._curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlOpen)
 * [cURLItem.OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.OpenCallback)
 * [cURLItem.cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
