@@ -9,7 +9,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The URL to get.|
+|URL|`String`|The URL to operate upon.|
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
 |WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
 
