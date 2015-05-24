@@ -18,4 +18,4 @@ This event will be raised one or more times during a transfer, depending on the 
 
 ##See also
 * [cURLItem.CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CloseCallback)
-* [cURLItem.curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlClose)
+* [cURLItem._curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlClose)
