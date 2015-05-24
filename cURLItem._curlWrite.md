@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlWrite
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlWrite
 
 ##Method Signature
 ```vbnet
- Private Function curlWrite(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
+ Private Function _curlWrite(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
 ```
 
 ##Notes
