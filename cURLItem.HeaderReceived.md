@@ -10,6 +10,6 @@ This event is raised in response to libcURL invoking [cURLItem.HeaderCallback](h
 Not all supported protocols use headers.
 
 ##See also
-* [cURLItem.curlHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlHeader)
+* [cURLItem._curlHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlHeader)
 * [cURLItem.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderCallback)
 * [cURLItem.curlHeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlHeaderCallback)
