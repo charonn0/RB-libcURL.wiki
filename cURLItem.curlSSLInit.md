@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).curlSSLInit
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlSSLInit
 
 ##Method Signature
 ```vbnet
- Private Function curlSSLInit(SSLCTX As Ptr) As Integer
+ Private Function _curlSSLInit(SSLCTX As Ptr) As Integer
 ```
 
 ##Notes
