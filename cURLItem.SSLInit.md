@@ -9,6 +9,6 @@
 **This event should not be handled.**
 
 ##See also
-* [cURLItem.curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSSLInit)
+* [cURLItem._curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlSSLInit)
 * [cURLItem.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInitCallback)
 * [cURLItem.curlSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSSLInitCallback)
