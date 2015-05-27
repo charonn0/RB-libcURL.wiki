@@ -30,7 +30,7 @@ Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, Server 
       
     Else
       If cURL.Get(Server + RemoteDir) Then ' create the directory
-        err = RecursiveFTPUpload(cURL, item, RemoteName + "/") ' Recurse into it
+        err = RecursiveFTPUpload(cURL, item, Server, RemoteDir + item.Name + "/") ' Recurse into it
       Else
         err = cURL.LastError
       End If
@@ -45,5 +45,6 @@ End Function
 Usage:
 ```vbnet
 Dim c As New cURLClient
-Dim err As Integer = RecursiveFTPUpload(c, RootFolderItem, "ftp://USER:PASSWORD@ftp.example.com")
+Dim root As FolderItem ' the directory to upload
+Dim err As Integer = RecursiveFTPUpload(c, root, "ftp://user:pass@ftp.example.com", "/public_html/")
 ```
