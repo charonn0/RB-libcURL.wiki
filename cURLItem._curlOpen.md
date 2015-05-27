@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Private Function _curlOpen(SocketType As Integer, Socket As Ptr) As Ptr
+ Private Function _curlOpen(SocketType As Integer, Socket As Ptr) As Integer
 ```
 
 ##Notes
