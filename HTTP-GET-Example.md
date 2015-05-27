@@ -20,5 +20,10 @@ This example performs an asynchronous HTTP GET in a console application, and pri
   curl.Get("http://www.example.com/", stdout) ' stdout implements Writeable
   Do
     App.DoEvents() ' async transfers require an event loop!
-  Loop Until curl.TransferIsComplete
+  Loop Until curl.IsTransferComplete
+
+  Dim status As Integer = curl.GetStatusCode
+  If status <> 200 Then 
+    Print("Got status: " + Str(status))
+  End If
 ```
