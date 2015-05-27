@@ -34,8 +34,8 @@ Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, Server 
       Else
         err = cURL.LastError
       End If
-      If err <> 0 Then Exit For
     End If
+    If err <> 0 Then Exit For
   Next
   
   Return err
