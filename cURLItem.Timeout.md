@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-The connection timeout in seconds. libcURL will abort the attempt if no connection is established before time expires. If a connection is aborted due to the timeout elapsing [cURLItem.LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LastError) will be `libcURL.Errors.TIMEOUT` (28). A timeout of zero means no timeout (wait forever) and is the default.
+The connection timeout in seconds. libcURL will abort the attempt if no connection is established before time expires. If a connection is aborted due to the timeout elapsing [cURLItem.LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) will be `libcURL.Errors.TIMEOUT` (28). A timeout of zero means no timeout (wait forever) and is the default.
