@@ -11,8 +11,8 @@ This class is a generic libcURL client.
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
 * [Error](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Error)
+* [IsTransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsTransferComplete)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Progess)
-* [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.TransferComplete)
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
