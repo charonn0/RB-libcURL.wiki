@@ -19,6 +19,6 @@ This example performs an asynchronous HTTP GET in a console application, and pri
   Dim curl As New cURLClient
   curl.Get("http://www.example.com/", stdout) ' stdout implements Writeable
   Do
-    App.DoEvents() ' async transfers require and event loop!
+    App.DoEvents() ' async transfers require an event loop!
   Loop Until curl.TransferIsComplete
 ```
