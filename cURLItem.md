@@ -65,6 +65,7 @@ End If
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Password)
 * [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Port)
 * [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.RemoteIP)
+* [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Timeout)
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.URL)
 * [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserAgent)
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
