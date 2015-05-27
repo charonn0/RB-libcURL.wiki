@@ -11,7 +11,7 @@
 |Socket|Integer|A libcURL socket descriptor.|
 
 ##Notes
-The `Socket` parameter identifies which connection is about to be established. This is the same parameter that will be passed to the [`Disconnected`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected) event.
+This event is raised when libcURL creates a new socket and is about to attempt a connection. The `Socket` parameter is the socket's OS-specific handle. This is the same parameter that will be passed to the [`Disconnected`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected) event.
 
 This event will be raised one or more times during a transfer, depending on the protocol and the semantics of the request.
 
