@@ -17,7 +17,8 @@ This recursive function uploads a directory using FTP:
 Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, Server As String, RemoteDir As String = "/") As Integer
   Dim c As Integer = Directory.Count
   Dim err As Integer
-  
+  Call cURL.SetOption(libcURL.Opts.FTP_CREATE_MISSING_DIRS, True)  
+
   For i As Integer = 1 To c
     Dim item As FolderItem = Directory.Item(i)
     Dim RemoteName As String = Server + RemoteDir + item.Name
@@ -28,7 +29,6 @@ Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, Server 
       bs.Close
       
     Else
-      Call cURL.SetOption(libcURL.Opts.FTP_CREATE_MISSING_DIRS, True)
       If cURL.Get(Server + RemoteDir) Then ' create the directory
         err = RecursiveFTPUpload(cURL, item, RemoteName + "/") ' Recurse into it
       Else
