@@ -1,3 +1,4 @@
+##Sychronous
 This example performs a synchronous HTTP GET request on the calling thread.
 
 ```vbnet
@@ -12,7 +13,7 @@ Else
   MsgBox(libcURL.FormatError(curl.LastError))
 End If
 ```
-
+##Asychronous
 This example performs an asynchronous HTTP GET in a console application, and prints the output directly to the screen:
 
 ```vbnet
@@ -22,8 +23,7 @@ This example performs an asynchronous HTTP GET in a console application, and pri
     App.DoEvents() ' async transfers require an event loop!
   Loop Until curl.IsTransferComplete
 
-  Dim status As Integer = curl.GetStatusCode
-  If status <> 200 Then 
-    Print("Got status: " + Str(status))
+  If curl.GetStatusCode <> 200 Then 
+    Print("Got status: " + Str(curl.GetStatusCode))
   End If
 ```
