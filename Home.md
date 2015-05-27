@@ -16,6 +16,7 @@ The [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class
 
 ##Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
+* [HTTP HEAD](https://github.com/charonn0/RB-libcURL/wiki/HTTP-HEAD-Example)
 * [HTTP Pipelining](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Pipelining-Example)
 * [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
