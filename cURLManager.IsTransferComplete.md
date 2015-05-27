@@ -1,0 +1,8 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).IsTransferComplete
+##Method Signature
+```vbnet
+ Function IsTransferComplete() As Boolean
+```
+
+##Notes
+After a transfer is initiated this method will return `False` until the transfer completes (successfully or not.)
