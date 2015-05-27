@@ -11,11 +11,9 @@ This class is a simplified libcURL client. No previous experience with libcURL i
 
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
-* [DownloadComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.DownloadComplete)
 * [Error](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Error)
-* [POSTComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.POSTComplete)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Progess)
-* [UploadComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.UploadComplete)
+* [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.TransferComplete)
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
