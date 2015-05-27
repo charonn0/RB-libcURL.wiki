@@ -32,8 +32,8 @@ To perform one or more transfers in a non-blocking manner use the [libcURL](http
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
 * [HTTP Pipelining](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Pipelining-Example)
 * [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
-* [FTP RETR](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
-* [FTP STOR](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
-* [FTP DELE](https://github.com/charonn0/RB-libcURL/wiki/FTP-DELE-Example)
+* [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
+* [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
+* [FTP Delete](https://github.com/charonn0/RB-libcURL/wiki/FTP-DELE-Example)
 * [SMTP Send](https://github.com/charonn0/RB-libcURL/wiki/SMTP-Example)
 
