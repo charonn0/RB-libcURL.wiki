@@ -22,6 +22,7 @@ This class is a generic libcURL client.
 * [GetStatusCode](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetStatusCode)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform)
 * [SetRequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeaders)
+* [TransferIsComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.TransferIsComplete)
 
 ##See also
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
