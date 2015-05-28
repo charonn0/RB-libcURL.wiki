@@ -1,16 +1,18 @@
+##Introduction
 RB-libcURL provides REALbasic and Xojo [bindings](http://en.wikipedia.org/wiki/Language_binding) for [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html). RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries. The minimum supported libcURL version is [7.15.2](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable). 
 
 It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/libcurl-tutorial.html), as this implementation closely resembles libcURL's API.
 
+##Synopsis
 Every transfer is associated with a [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) handle; these handles are represented by the [`cURLItem`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class.
 
 After creating a new `cURLItem` instance, you can set various options for the handle by calling the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method with the desired [cURL option number](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and its new value. 
 
 Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Depending on your specific requirements, you can do it in one of several ways. 
 
-You may call [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) directly. However, this is a blocking call; not merely asynchronous: the entire application halts for the duration of the transfer. As such, it is useful only in single-threaded console applications.
+You may call [`cURLItem.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform) directly. However, this is a blocking call; not merely asynchronous: the entire application _halts_ for the duration of the transfer. As such, it is useful only in single-threaded console applications.
 
-To perform one or more transfers in a non-blocking manner use the [`cURLMulti`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class. The `cURLMulti` class represents a [`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html) handle (AKA a "stack"). [Add](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddItem) the `cURLItem` to the multi stack and then call [`cURLMulti.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) (or [`cURLMulti.PerformOnce`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.PerformOnce) on a RB/Xojo thread.)
+To perform one or more transfers in a non-halting manner use the [`cURLMulti`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class. The `cURLMulti` class represents a [`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html) handle (AKA a "stack"). [Add](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddItem) the `cURLItem` to the multi stack and then call [`cURLMulti.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) (or [`cURLMulti.PerformOnce`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.PerformOnce) on a RB/Xojo thread.)
 
 The [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class provides a simplified interface and is recommended for most transfers.
 
