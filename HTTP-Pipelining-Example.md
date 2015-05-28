@@ -7,7 +7,7 @@ This example retrieves a web page and an image from the same website. If the ser
   Dim page As String
   Dim logo As Picture
 
-  If c.Get("http://www.example.com/") Then ' Transfer #1
+  If c.Get("http://www.example.com/index.html") Then ' Transfer #1
     page = c.GetDownloadedData
   End If
 
