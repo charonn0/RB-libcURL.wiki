@@ -18,3 +18,8 @@ The synchronous version of this method returns a Boolean indicating success.
 
 ##Notes
 `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+
+##See also
+* [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
+* [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head)
+* [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
