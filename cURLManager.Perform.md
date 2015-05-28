@@ -10,11 +10,13 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The URL to operate upon.|
-|ReadFrom|`Readable`|An object which implements the `Readable` interface, or Nil.|
-|WriteTo|`Writeable`|An object which implements the `Writeable` interface, or Nil.|
+|ReadFrom|`Readable`|An object which implements the `Readable` interface.|
+|WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.
 
 ##Notes
-Adds the `EasyItem` to the `MultiItem` and then calls `MultiItem.Perform`. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread.
+Adds the `EasyItem` to the `MultiItem` and then calls `MultiItem.Perform`. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
+
+`ReadFrom` and/or `WriteTo` may be Nil.
