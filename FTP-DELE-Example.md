@@ -1,11 +1,15 @@
 This example deletes a file from a FTP server.
 
 ```vbnet
-Function FTPDelete(FTPDirectoryURL As String, FileName As String) As Integer
+  Dim Server As String = "ftp://ftp.example.com"
+  Dim RemoteFile As String = "index.html"
+  Dim RemoteDir As String = "/public_html/"
   Dim curl As New cURLClient
   Dim cmds As New libcURL.curl_slist
-  Call cmds.Append("DELE " + FileName)
-  If Not curl.SetOption(libcURL.Opts.POSTQUOTE, cmds) Then Return curl.LastError
-  If Not curl.SetOption(libcURL.Opts.NOBODY, True) Then Return curl.LastError
-  If Not curl.Get(FTPDirectoryURL) Then Return curl.LastError
-End Function
+  Call cmds.Append("DELE " + RemoteFile)
+  Call curl.SetOption(libcURL.Opts.POSTQUOTE, cmds)
+  Call curl.SetOption(libcURL.Opts.NOBODY, True)
+  If Not curl.Get(Server + RemoteDir) Then 
+    MsgBox(libcURL.FormatError(curl.LastError))
+  End If
+```
