@@ -1,3 +1,4 @@
+##Synchronous
 This example synchronously performs an HTTP HEAD request. 
 
 ```vbnet
@@ -6,4 +7,16 @@ This example synchronously performs an HTTP HEAD request.
   If curl.Head("http://www.example.com/") Then
     headers = curl.GetResponseHeaders
   End If
+```
+
+##Asynchronous
+This example asynchronously performs an HTTP HEAD request. 
+```vbnet
+  Dim curl As New cURLClient
+  curl.Head("http://www.google.com/")
+  Dim headers As InternetHeaders
+  Do
+    App.DoEvents() ' async transfers require an event loop!
+  Loop Until curl.IsTransferComplete
+  headers = curl.GetResponseHeaders
 ```
