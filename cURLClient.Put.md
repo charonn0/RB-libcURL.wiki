@@ -35,5 +35,5 @@ The protocol is inferred from the `URL`; explicitly specify the protocol in the 
 
 #See also
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
+* [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head)
 * [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
-* [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
