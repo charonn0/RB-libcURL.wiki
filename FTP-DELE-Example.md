@@ -8,7 +8,7 @@ This example deletes a file from a FTP server.
   Call cmds.Append("DELE " + RemoteFile)
   Call curl.SetOption(libcURL.Opts.POSTQUOTE, cmds)
   Call curl.SetOption(libcURL.Opts.NOBODY, True)
-  If Not curl.Get(Server) Then // GET a directory = FTP LIST
+  If Not curl.Get(Server) Then ' GET a directory = FTP LIST
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
