@@ -10,8 +10,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The URL to operate upon.|
-|ReadFrom|`Readable`|An object which implements the `Readable` interface.|
-|WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
+|ReadFrom|`Readable`|An object which implements the `Readable` interface, or Nil.|
+|WriteTo|`Writeable`|An object which implements the `Writeable` interface, or Nil.|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.
