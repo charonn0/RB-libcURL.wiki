@@ -34,4 +34,6 @@ Upload the stream represented by `ReadFrom` or the data represented by `Data` us
 The protocol is inferred from the `URL`; explicitly specify the protocol in the URL to avoid bad guesses. 
 
 #See also
-* [cURLClient.UploadComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.UploadComplete)
+* [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
+* [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
+* [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
