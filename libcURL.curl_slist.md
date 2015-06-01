@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This class represents a linked list that is managed by libcURL. It underpins other data objects that are used with libcURL such as headers and cookies. Use the [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Append) method to add a string to the list.
+This class represents a list of strings that is managed by libcURL. It underpins other data objects that are used with libcURL such as headers, cookies, FTP command sequences, and more. Use the [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Append) method to add a string to the list.
 
 Once the list is constructed you can pass it to the [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method.
 
