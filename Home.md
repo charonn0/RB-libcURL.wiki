@@ -1,7 +1,14 @@
 ##Introduction
 RB-libcURL provides REALbasic and Xojo [bindings](http://en.wikipedia.org/wiki/Language_binding) for [libcURL](http://curl.haxx.se/libcurl/c/libcurl.html). RB-libcURL is designed and tested on Windows against [curl-7.34.0-devel-mingw32](http://curl.haxx.se/gknw.net/7.34.0/dist-w32/curl-7.34.0-devel-mingw32.zip) and associated security and compression libraries. The minimum supported libcURL version is [7.15.2](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable). 
 
-It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/libcurl-tutorial.html), as this implementation closely resembles libcURL's API.
+It is strongly recommended that you familiarize yourself with [libcURL](http://curl.haxx.se/libcurl/c/libcurl-tutorial.html), as this project preserves the semantics and flexibility of libcURL's C-style API in its object-oriented, Xojo-flavored API. 
+
+##Features
+* Run transfers using any protocol supported by libcURL.
+* Run transfers [on a Xojo thread](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.PerformOnce).
+* [Stream-oriented transfers](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform) using Xojo's built-in [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) interfaces.
+* No plugins required.
+* Synchronous and asynchronous transfers (any protocol).
 
 ##Synopsis
 Every transfer is associated with a [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) handle; these handles are represented by the [`cURLItem`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) class.
