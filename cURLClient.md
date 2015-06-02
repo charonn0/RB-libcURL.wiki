@@ -28,5 +28,11 @@ This class is a simplified libcURL client. No previous experience with libcURL i
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
 * [SetRequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeaders)
 
+##Examples
+* [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
+* [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
+* [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
+* [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
+
 ##See also
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager)
