@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Use one of the overloaded request methods ([Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get), [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put), or [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post); for upload, download, and HTTP forms respectively) to begin processing a transfer. 
+This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Use one of the overloaded request methods ([`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get), [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put), or [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post); for upload, download, and HTTP forms respectively) to begin processing a transfer. 
 
 This class can perform both **synchronous** and **asynchronous** requests, depending on which version of a method is called. Synchronous versions return a Boolean indicating success. Asynchronous methods do not return a value.
 
