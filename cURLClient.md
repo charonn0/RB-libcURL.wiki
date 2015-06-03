@@ -7,7 +7,11 @@
 ```
 
 ##Notes
-This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class.
+This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Use one of the overloaded request methods (Get, Put, or Post; for upload, download, and HTTP forms respectively). 
+
+This class can perform both **synchronous** and **asynchronous** requests, depending on which version of a method is called. Synchronous versions return a Boolean indicating success. Asynchronous methods do not return a value.
+
+Synchronous requests will be performed on the calling thread; asynchronous requests will be performed on the main event loop. The event loop must be allowed to run in order for asynchronous transfers to operate.
 
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
