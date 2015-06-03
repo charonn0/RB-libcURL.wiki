@@ -15,6 +15,7 @@ This class is a generic libcURL client.
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Progess)
 
 ##Methods
+* [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetInfo)
