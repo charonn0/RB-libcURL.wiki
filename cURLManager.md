@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-This class is a generic libcURL client. Use one of the overloaded [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform) methods to begin processing a transfer. 
+This class is a generic libcURL client. Use one of the overloaded [`Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform) methods to begin processing a transfer. 
 
 This class can perform both **synchronous** and **asynchronous** requests, depending on which version of `Perform` is called. Synchronous versions return a Boolean indicating success. Asynchronous methods do not return a value.
 
