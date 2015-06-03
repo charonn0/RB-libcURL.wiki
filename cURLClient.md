@@ -16,6 +16,7 @@ This class is a simplified libcURL client. No previous experience with libcURL i
 * [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.TransferComplete)
 
 ##Methods
+* [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
