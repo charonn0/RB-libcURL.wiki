@@ -6,7 +6,6 @@
  Sub Head(URL As String)
 ```
 ##Parameters
-####`Get(URL, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The URL to get headers for.|
