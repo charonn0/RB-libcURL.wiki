@@ -21,7 +21,7 @@ Returns a `MemoryBlock` containing any downloaded data.
 ##Notes
 _Synchronously_ performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
-The protocol is inferred from the `URL`; explicitly specify the protocol in the URL to avoid bad guesses. 
+The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
 
 Pass a connection `TimeOut` interval (in seconds), or 0 to wait forever.
 

@@ -31,7 +31,7 @@ The synchronous versions of this method return a Boolean indicating success.
 ##Notes
 Upload the stream represented by `ReadFrom` or the data represented by `Data` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
 
-The protocol is inferred from the `URL`; explicitly specify the protocol in the URL to avoid bad guesses. 
+The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
 
 #See also
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)

@@ -17,7 +17,7 @@ The synchronous version of this method returns a Boolean indicating success.
 ##Notes
 Performs a download using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
-The protocol is inferred from the `URL`; explicitly specify the protocol in the URL to avoid bad guesses. 
+The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
 
 In asynchronous mode, you may optionally pass a `Writeable` object to receive downloaded data. In all modes, downloaded data can be retrieved with [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData). If no `Writeable` object is passed then the data is downloaded into memory.
 
