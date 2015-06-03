@@ -27,6 +27,7 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Append)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Destructor)
+* [Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Free)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 
