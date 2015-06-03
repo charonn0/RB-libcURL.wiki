@@ -6,7 +6,6 @@
  Sub Get(URL As String, WriteTo As Writeable = Nil)
 ```
 ##Parameters
-####`Get(URL, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The URL to get.|
