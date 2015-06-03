@@ -15,7 +15,7 @@
 The synchronous version of this method returns a Boolean indicating success.
 
 ##Notes
-Performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
+Performs a download using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
 The protocol is inferred from the `URL`; explicitly specify the protocol in the URL to avoid bad guesses. 
 
