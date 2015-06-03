@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The URL to get headers for.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get headers for.|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.

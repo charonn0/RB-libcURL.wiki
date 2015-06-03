@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |File|`FolderItem`|The file to upload.|
-|URL|`String`|The URL to upload the file to.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to upload the file to.|
 |Timeout|`Integer`|The connection timeout, in seconds.|
 |Headers|`InternetHeaders`|Passed by reference, the headers (if any) that are received.|
 |StatusCode|`Integer`|Passed by reference, the final status code of the transfer.|

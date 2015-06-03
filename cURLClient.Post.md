@@ -9,7 +9,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The URL to which the form should be posted.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
 |FormData|`Dictionary`|An HTML form.|
 |WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
 

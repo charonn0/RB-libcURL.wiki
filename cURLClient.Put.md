@@ -12,7 +12,7 @@
 ###`Put(String, MemoryBlock, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The URL to get.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
 |WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
 
@@ -20,7 +20,7 @@
 ###`Put(String, Readable, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The URL to get.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
 |WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
 

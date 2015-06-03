@@ -9,7 +9,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The URL to operate upon.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate upon.|
 |ReadFrom|`Readable`|An object which implements the `Readable` interface.|
 |WriteTo|`Writeable`|An object which implements the `Writeable` interface.|
 
