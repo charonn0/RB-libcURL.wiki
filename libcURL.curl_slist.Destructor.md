@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Frees the list and cleans up libCURL.
+Calls [curl_slist.Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Free)
