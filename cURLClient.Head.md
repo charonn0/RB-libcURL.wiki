@@ -14,7 +14,7 @@
 The synchronous version of this method returns a Boolean indicating success.
 
 ##Notes
-Performs a header-only retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) Once the transfer completes, you may access the headers by calling [cURLClient.GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders).
+Performs a header-only operation using protocol-appropriate semantics (http `HEAD`, etc.) Once the transfer completes, you may access the headers by calling [cURLClient.GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders).
 
 #See also
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
