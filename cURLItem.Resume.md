@@ -1,0 +1,15 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Resume
+##Method Signature
+```vbnet
+ Function Resume(Mask As Integer = CURLPAUSE_CONT) As Boolean
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Mask|Integer|Optional. Controls whether uploads and/or downloads are resumed.|
+
+##Notes
+Resumes a transfer which was paused either by using the Pause method, or by returning `CURL_READFUNC_PAUSE` from [`DataNeeded`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataNeeded) or `CURL_WRITEFUNC_PAUSE` from [`DataAvailable`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataAvailable).
+
+If no error, returns _True_.
