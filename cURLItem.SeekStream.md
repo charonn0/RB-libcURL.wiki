@@ -2,19 +2,20 @@
 
 ##Event Signature
 ```vbnet
- Event Function SeekStream(Offset As Integer) As Boolean
+ Event Function SeekStream(Offset As Integer, Origin As Integer) As Boolean
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Offset|Integer|The distance, in bytes, from the beginning of the stream.|
+|Offset|Integer|The distance, in bytes, from the origin.|
+|Offset|Integer|The point in the stream that `Offset` is relative to (See notes.)|
 
 ##Return value
 Return `True` to indicate that the seek operation succeeded. If you return `False`, libcURL is free to work around the problem if possible.
 
 ##Notes
-This event is raised if libcURL wants to rewind or fast-forward the upload stream. 
+This event is raised if libcURL wants to rewind or fast-forward the upload stream. The `Origin` parameter is the same as would be passed to the `fseek` or `lseek` functions of the C standard library. However, libcURL will only send `SEEK_SET`, indicating that the `origin` is the beginning of the stream. 
 
 ##See also
 * [cURLItem._curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlSeek)
