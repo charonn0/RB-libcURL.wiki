@@ -7,7 +7,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Mask|Integer|OOptional. A `CURLPAUSE_*` constant that controls whether uploads and/or downloads are resumed.|
+|Mask|Integer|Optional. A `CURLPAUSE_*` constant that controls whether uploads and/or downloads are resumed.|
 
 ##Notes
 Resumes a transfer which was paused either by using the Pause method, or by returning `CURL_READFUNC_PAUSE` from [`DataNeeded`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataNeeded) or `CURL_WRITEFUNC_PAUSE` from [`DataAvailable`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataAvailable).
