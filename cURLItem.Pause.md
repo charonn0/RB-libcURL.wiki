@@ -7,12 +7,10 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Mask|Integer|Optional. The pause mask to pass to libcURL.|
+|Mask|Integer|Optional. A `CURLPAUSE_*` that controls whether uploads and/or downloads are paused.|
 
 ##Notes
-Pass `CURLPAUSE_*` constant indicating whether to pause uploads and/or downloads.
-
-If no error, returns _True_.
+Pauses a transfer's upload and/or download operation. If no error, returns _True_.
 
 ##See also
 * [Resume](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Resume)
