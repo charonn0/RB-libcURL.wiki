@@ -6,7 +6,5 @@
 ```
 
 ##Notes
-Calls [curl_easy_reset](http://curl.haxx.se/libcurl/c/curl_easy_reset.html) and assigns all callback functions again. 
+Resets the cURLItem to a pristine state. All options that were previously set will be cleared, all open connections will be closed, and all session data will be discarded.
 
-##See also
-* [cURLItem.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.InitCallbacks)
