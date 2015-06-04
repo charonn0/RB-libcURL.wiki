@@ -2,10 +2,18 @@
 
 ##Method Signature
 ```vbnet
- Function Pause(PauseUpload As Boolean = True, PauseDownload As Boolean = True) As Boolean
+ Function Pause(Mask As Integer = CURLPAUSE_ALL) As Boolean
 ```
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Mask|Integer|Optional. The pause mask to pass to libcURL.|
 
 ##Notes
-Pass `True` for _PauseUpload_ and/or _PauseDownload_ to pause one or both. Pass `False` for both parameters to resume both.
+Pass `CURLPAUSE_*` constant indicating whether to pause uploads and/or downloads.
 
 If no error, returns _True_.
+
+##See also
+* [Resume](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Resume)
+* [curl_easy_pause](http://curl.haxx.se/libcurl/c/curl_easy_pause.html) in the libcURL documentation.
