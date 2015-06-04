@@ -7,7 +7,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Mask|Integer|Optional. A `CURLPAUSE_*` that controls whether uploads and/or downloads are paused.|
+|Mask|Integer|Optional. A `CURLPAUSE_*` constant that controls whether uploads and/or downloads are paused.|
 
 ##Notes
 Pauses a transfer's upload and/or download operation. If no error, returns _True_.
