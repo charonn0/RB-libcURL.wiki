@@ -46,6 +46,7 @@ End If
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform)
 * [Read](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Read)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
+* [Resume](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Resume)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
 * [_curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlClose)
