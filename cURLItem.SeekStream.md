@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Offset|Integer|The distance, in bytes, from the origin.|
-|Offset|Integer|The point in the stream that `Offset` is relative to (See notes.)|
+|Origin|Integer|The point in the stream that `Offset` is relative to (See notes.)|
 
 ##Return value
 Return `True` to indicate that the seek operation succeeded. If you return `False`, libcURL is free to work around the problem if possible.
