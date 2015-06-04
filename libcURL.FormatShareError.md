@@ -15,4 +15,4 @@ Pass a libcURL share interface error number, returns the error message for that 
 ##See also:
 * [`FormatError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError) 
 * [`FormatMultiError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
-* [`curl_share_strerror`](http://curl.haxx.se/libcurl/c/curl_multi_strerror.html) in the libcURL documentation.
+* [`curl_share_strerror`](http://curl.haxx.se/libcurl/c/curl_share_strerror.html) in the libcURL documentation.
