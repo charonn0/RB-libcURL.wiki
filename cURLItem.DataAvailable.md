@@ -2,7 +2,7 @@
 
 ##Event Signature
 ```vbnet
- Event Sub DataAvailable(NewData As String) As Integer
+ Event Function DataAvailable(NewData As String) As Integer
 ```
 
 ##Parameters
