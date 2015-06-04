@@ -6,5 +6,5 @@
 ```
 
 ##Notes
-Resets the cURLItem to a pristine state. All options that were previously set will be cleared, all open connections will be closed, and all session data will be discarded.
+Resets the cURLItem to a pristine state. All options that were previously set will be cleared.
 
