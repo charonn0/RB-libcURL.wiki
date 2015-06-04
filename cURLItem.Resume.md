@@ -13,3 +13,7 @@
 Resumes a transfer which was paused either by using the Pause method, or by returning `CURL_READFUNC_PAUSE` from [`DataNeeded`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataNeeded) or `CURL_WRITEFUNC_PAUSE` from [`DataAvailable`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataAvailable).
 
 If no error, returns _True_.
+
+##See also
+* [Pause](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Pause)
+* [curl_easy_pause](http://curl.haxx.se/libcurl/c/curl_easy_pause.html) in the libcURL documentation.
