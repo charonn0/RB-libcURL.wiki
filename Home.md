@@ -9,7 +9,7 @@ It is strongly recommended that you familiarize yourself with [libcURL](http://c
 * Run transfers using any protocol supported by libcURL.
 * Run transfers [on a Xojo thread](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.PerformOnce).
 * [Stream-oriented transfers](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform) using Xojo's built-in [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) interfaces.
-* Written purely in REALbasic, no plugins required
+* Written purely in Xojo, no plugins required.
 * Synchronous and asynchronous transfers (any protocol).
 
 ##Synopsis
