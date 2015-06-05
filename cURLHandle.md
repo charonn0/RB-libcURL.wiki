@@ -13,10 +13,10 @@ This is an abstract class that wraps these calls in the Constructor and Destruct
 In addition, this class provides read and write access to certain libcURL variables common to all subclasses such as the curl handle and last error values.
 
 ##Subclasses
-* [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)
-* [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti)
-* [curl_slist](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist)
-* [Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)
+* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle)
+* [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
+* [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Constructor)

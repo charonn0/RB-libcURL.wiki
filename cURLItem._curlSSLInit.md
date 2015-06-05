@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlSSLInit
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlSSLInit
 
 ##Method Signature
 ```vbnet
@@ -8,4 +8,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [cURLItem.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInitCallback). Raises the [cURLItem.SSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInit) event.
+This method is called only by [EasyHandle.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SSLInitCallback). Raises the [EasyHandle.SSLInit](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SSLInit) event.

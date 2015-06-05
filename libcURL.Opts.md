@@ -1,6 +1,6 @@
 # Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Opts
 
-Contains option number constants for [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) and [cURLMulti.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.SetOption).
+Contains option number constants for [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption) and [MultiHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.SetOption).
 
 ## Constants
 ```vbnet

@@ -1,11 +1,11 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).QueryInterval
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).QueryInterval
 
 ##Method Signature
 ```vbnet
  Function QueryInterval() As Integer
 ```
 ##Return Value
-Returns libcURL's best estimate for an optimum interval, in milliseconds, between calls to [`PerformOnce`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.PerformOnce). An interval of `0` means that `PerformOnce` may be called immediately. An interval of `-1` indicates an error; check [`LastError`](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.LastError) for details.
+Returns libcURL's best estimate for an optimum interval, in milliseconds, between calls to [`PerformOnce`](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.PerformOnce). An interval of `0` means that `PerformOnce` may be called immediately. An interval of `-1` indicates an error; check [`LastError`](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.LastError) for details.
 
 
 ##Notes

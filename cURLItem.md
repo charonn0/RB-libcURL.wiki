@@ -1,8 +1,8 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLItem
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).EasyHandle
 
 ##Class Declaration
 ```vbnet
- Protected Class cURLItem
+ Protected Class EasyHandle
  Inherits libcURL.cURLHandle
 ```
 
@@ -14,81 +14,81 @@ Create a new instance, then use the SetOption method to define what cURL will be
 For example, setting the user-agent string:
 
 ```vbnet
-Dim mcURL As New cURLItem
+Dim mcURL As New EasyHandle
 If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "RB-libcURL/1.0") Then
     MsgBox("cURL error: " + Str(mcURL.LastError))
 End If
 ```
 
-[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a TypeMismatchException.
+[SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption) accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a TypeMismatchException.
 
 **In order to receive downloaded data, you must handle (at least) the `DataAvailable` event.**
 
 ##Event Definitions
-* [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CreateSocket)
-* [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataAvailable)
-* [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataNeeded)
-* [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugMessage)
-* [Disconnected](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected)
-* [HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderReceived)
-* [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Progess)
-* [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekStream)
-* [SSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInit)
+* [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.CreateSocket)
+* [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DataAvailable)
+* [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DataNeeded)
+* [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DebugMessage)
+* [Disconnected](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Disconnected)
+* [HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderReceived)
+* [Progress](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Progess)
+* [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SeekStream)
+* [SSLInit](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SSLInit)
 
 ##Methods
-* [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Close)
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Destructor)
-* [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
+* [Close](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Close)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Constructor)
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Destructor)
+* [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.GetInfo)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)
-* [Pause](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Pause)
-* [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Perform)
-* [Read](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Read)
-* [Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
-* [Resume](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Resume)
-* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
-* [Write](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Write)
-* [_curlClose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlClose)
-* [_curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlDebug)
-* [_curlHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlHeader)
-* [_curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlOpen)
-* [_curlProgress](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlProgress)
-* [_curlRead](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlRead)
-* [_curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSSLInit)
-* [_curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSeek)
-* [_curlWrite](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlWrite)
+* [Pause](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Pause)
+* [Perform](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Perform)
+* [Read](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Read)
+* [Reset](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Reset)
+* [Resume](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Resume)
+* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+* [Write](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Write)
+* [_curlClose](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlClose)
+* [_curlDebug](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlDebug)
+* [_curlHeader](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlHeader)
+* [_curlOpen](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlOpen)
+* [_curlProgress](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlProgress)
+* [_curlRead](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlRead)
+* [_curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlSSLInit)
+* [_curlSeek](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlSeek)
+* [_curlWrite](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlWrite)
 
 ##Properties
-* [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CA_ListFile)
-* [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.LocalPort)
-* [NetworkInterface As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.NetworkInterface)
-* [Password As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Password)
-* [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Port)
-* [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.RemoteIP)
-* [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Timeout)
-* [URL As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.URL)
-* [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserAgent)
-* [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.UserName)
-* [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
+* [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.CA_ListFile)
+* [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.LocalPort)
+* [NetworkInterface As Integer](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.NetworkInterface)
+* [Password As String](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Password)
+* [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Port)
+* [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.RemoteIP)
+* [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Timeout)
+* [URL As String](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.URL)
+* [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.UserAgent)
+* [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.UserName)
+* [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Verbose)
 
 ##Shared Properties
-* [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances)
+* [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances)
 
 ##Shared Methods
-* [CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CloseCallback)
-* [DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugCallback)
-* [HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderCallback)
-* [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.InitCallbacks)
-* [ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.ReadCallback)
-* [SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInitCallback)
-* [SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback)
-* [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback)
+* [CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.CloseCallback)
+* [DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DebugCallback)
+* [HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderCallback)
+* [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.InitCallbacks)
+* [ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.ReadCallback)
+* [SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SSLInitCallback)
+* [SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SeekCallback)
+* [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.WriteCallback)
 
 ##Delegate Methods
-* [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLIOCallback)
-* [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLCloseCallback)
-* [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLDebugCallback)
-* [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
-* [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLProgressCallback)
-* [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLSSLInitCallback)
+* [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLIOCallback)
+* [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLCloseCallback)
+* [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLDebugCallback)
+* [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLOpenCallback)
+* [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLProgressCallback)
+* [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLSSLInitCallback)

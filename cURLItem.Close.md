@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Close
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Close
 
 ##Method Signature
 ```vbnet
@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Cleans up an instance of a cURLItem. Automatically called by [cURLItem.Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Destructor) when there are no more references to the cURLItem.
+Cleans up an instance of a EasyHandle. Automatically called by [EasyHandle.Destructor](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Destructor) when there are no more references to the EasyHandle.
 
 ##See also
-* [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances)
+* [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances)

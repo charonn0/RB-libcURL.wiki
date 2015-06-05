@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlWrite
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlWrite
 
 ##Method Signature
 ```vbnet
@@ -8,4 +8,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [cURLItem.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.WriteCallback). Raises the [cURLItem.DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DataAvailable) event.
+This method is called only by [EasyHandle.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.WriteCallback). Raises the [EasyHandle.DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DataAvailable) event.

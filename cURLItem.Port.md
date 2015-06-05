@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Port
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Port
 
 ##Property Declaration
 ```vbnet
@@ -9,5 +9,5 @@
 Gets and sets the remote Port.
 
 ##See also
-* [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
-* [cURLItem.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
+* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+* [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.GetInfo)

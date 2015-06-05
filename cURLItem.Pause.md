@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Pause
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Pause
 
 ##Method Signature
 ```vbnet
@@ -13,5 +13,5 @@
 Pauses a transfer's upload and/or download operation. If no error, returns _True_.
 
 ##See also
-* [Resume](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Resume)
+* [Resume](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Resume)
 * [curl_easy_pause](http://curl.haxx.se/libcurl/c/curl_easy_pause.html) in the libcURL documentation.

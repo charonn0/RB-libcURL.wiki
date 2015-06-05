@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Form](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form).Destructor
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Destructor
 
 ##Method Signature
 ```vbnet
@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Frees all memory associated with the form object and cleans up libcURL.
+Frees all memory associated with the MultipartForm object and cleans up libcURL.
 
 ##See also
-* [`Form.Constructor`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Constructor)
+* [`MultipartForm.Constructor`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)

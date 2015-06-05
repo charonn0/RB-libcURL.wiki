@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlSeek
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlSeek
 
 ##Method Signature
 ```vbnet
@@ -8,4 +8,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [cURLItem.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback). Raises the [cURLItem.SeekStream](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekStream) event.
+This method is called only by [EasyHandle.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SeekCallback). Raises the [EasyHandle.SeekStream](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SeekStream) event.

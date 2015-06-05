@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Perform
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Perform
 
 ##Method Signature
 ```vbnet
@@ -12,14 +12,14 @@
 |Timeout|Integer|Optional. If specified, the connection timeout in seconds.|
 
 ##Return value
-Returns `True` if the operation succeeded. Check [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) for the error number if this method returns `False`.
 
 ##Notes
 Calls [curl_easy_perform](http://curl.haxx.se/libcurl/c/curl_easy_perform.html). Pass an optional URL to automatically set the URL options, and/or an optional timeout period.
 
-This method will block your application until it returns regardless of the thread context. REALbasic/Xojo threads are not pre-emptive and, for the purposes of libcURL, aren't considered threads at all. For non-blocking transfers use a [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) stack.
+This method will block your application until it returns regardless of the thread context. REALbasic/Xojo threads are not pre-emptive and, for the purposes of libcURL, aren't considered threads at all. For non-blocking transfers use a [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle) stack.
 
-If you specify a timeout period, libcURL will abort the attempt if no connection is established before time expires. If a connection is aborted due to the timeout elapsing [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) will be `libcURL.Errors.TIMEOUT` (28). A timeout of zero means no timeout (wait forever) and is the default.
+If you specify a timeout period, libcURL will abort the attempt if no connection is established before time expires. If a connection is aborted due to the timeout elapsing [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) will be `libcURL.Errors.TIMEOUT` (28). A timeout of zero means no timeout (wait forever) and is the default.
 
 ##See also
-* [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
+* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)

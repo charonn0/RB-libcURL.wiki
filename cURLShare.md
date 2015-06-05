@@ -1,23 +1,23 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLShare
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ShareHandle
 
 ##Class Declaration
 ```vbnet 
- Protected Class libcURL.cURLShare
- Inherits libcURL.cURLMulti
+ Protected Class libcURL.ShareHandle
+ Inherits libcURL.MultiHandle
 ```
 
 ##Notes
-This class implements the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). It subclasses  the [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class and uses identical syntax. All [cURLItems](https://github.com/charonn0/RB-libcURL/wiki/cURLItem) that are added to the `cURLMulti` instance will be added to the share as well. Removing the `cURLItem` from a `cURLMulti` instance will also remove it from the share.
+This class implements the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). It subclasses  the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle) class and uses identical syntax. All [EasyHandles](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle) that are added to the `MultiHandle` instance will be added to the share as well. Removing the `EasyHandle` from a `MultiHandle` instance will also remove it from the share.
 
-`cURLItems` that belong to a `cURLShare` instance may share SSL session data, DNS caches, and/or HTTP cookies. By default nothing is shared.
+`EasyHandles` that belong to a `ShareHandle` instance may share SSL session data, DNS caches, and/or HTTP cookies. By default nothing is shared.
 
 ##Methods
-* [AddItem](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.AddItem)
-* [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.Close)
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.Constructor)
-* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.ShareHandle)
-* [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.RemoveItem)
-* [SetShareOption](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.SetShareOption)
+* [AddItem](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.AddItem)
+* [Close](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.Close)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.Constructor)
+* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.ShareHandle)
+* [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.RemoveItem)
+* [SetShareOption](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.SetShareOption)
 
 ##See also
-* The [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti) class
+* The [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle) class

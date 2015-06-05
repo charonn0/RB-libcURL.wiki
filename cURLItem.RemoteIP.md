@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).RemoteIP
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).RemoteIP
 
 ##Property Declaration
 ```vbnet
@@ -9,4 +9,4 @@
 Getter returns the IP address for the remote host. Setter is not implemented.
 
 ##See also
-* [cURLItem.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
+* [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.GetInfo)

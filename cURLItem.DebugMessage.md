@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).DebugMessage
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).DebugMessage
 
 ##Event Signature
 ```vbnet
@@ -12,10 +12,10 @@
 |data|String|The debug message.|
 
 ##Notes
-A libcURL debug message of type [MessageType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype). This event is only raised if you set [`Verbose`](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)`=True`
+A libcURL debug message of type [MessageType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype). This event is only raised if you set [`Verbose`](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Verbose)`=True`
 
 ##See also
-* [cURLItem.Verbose](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Verbose)
-* [cURLItem._curlDebug](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlDebug)
-* [cURLItem.DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugCallback)
+* [EasyHandle.Verbose](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Verbose)
+* [EasyHandle._curlDebug](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlDebug)
+* [EasyHandle.DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DebugCallback)
 * [libcURL.curl_infotype](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype)

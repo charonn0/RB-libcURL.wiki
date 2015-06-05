@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlOpen
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlOpen
 
 ##Method Signature
 ```vbnet
@@ -8,4 +8,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [cURLItem.OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.OpenCallback). Raises the [cURLItem.CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CreateSocket) event.
+This method is called only by [EasyHandle.OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.OpenCallback). Raises the [EasyHandle.CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.CreateSocket) event.

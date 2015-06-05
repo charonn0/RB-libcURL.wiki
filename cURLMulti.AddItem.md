@@ -1,19 +1,19 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).AddItem
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).AddItem
 
 ##Method Signature
 ```vbnet
- Function AddItem(Item As cURLItem) As Boolean
+ Function AddItem(Item As EasyHandle) As Boolean
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Item|[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)|The `cURLItem` to be added|
+|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)|The `EasyHandle` to be added|
 
 ##Return value
-Returns `True` if the operation succeeded. Check [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.LastError) for the error number if this method returns `False`.
 
 ##Notes
-Calls [curl_multi_add_handle](http://curl.haxx.se/libcurl/c/curl_multi_add_handle.html). Pass a cURLItem that is ready to begin its transfer.
+Calls [curl_multi_add_handle](http://curl.haxx.se/libcurl/c/curl_multi_add_handle.html). Pass a EasyHandle that is ready to begin its transfer.
 
-Once all items have been added, call [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) to begin the transfer(s).
+Once all items have been added, call [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform) to begin the transfer(s).

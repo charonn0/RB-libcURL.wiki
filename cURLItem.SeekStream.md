@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SeekStream
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).SeekStream
 
 ##Event Signature
 ```vbnet
@@ -18,6 +18,6 @@ Return `True` to indicate that the seek operation succeeded. If you return `Fals
 This event is raised if libcURL wants to rewind or fast-forward the upload stream. The `Origin` parameter is the same as would be passed to the `fseek` or `lseek` functions of the C standard library. However, libcURL will only send `SEEK_SET`, indicating that the `origin` is the beginning of the stream. 
 
 ##See also
-* [cURLItem._curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlSeek)
-* [cURLItem.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekCallback)
+* [EasyHandle._curlSeek](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlSeek)
+* [EasyHandle.SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SeekCallback)
 * [SEEKFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SEEKFUNCTION.html) in the libcURL documentation.

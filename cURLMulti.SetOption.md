@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).SetOption
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).SetOption
 
 ##Method Signature
 ```vbnet
@@ -12,7 +12,7 @@
 |NewValue|Variant|The new value for the cURL option number|
 
 ##Return value
-Returns `True` if the operation succeeded. Check [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) for the error number if this method returns `False`.
 
 ##Notes
 Calls [curl_multi_setopt](http://curl.haxx.se/libcurl/c/curl_multi_setopt.html). 
@@ -24,6 +24,6 @@ Setting an option value to an unsupported type will raise a **TypeMismatchExcept
 Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectException**.
 
 ##See also
-* [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform)
+* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform)
 * [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
-* [cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
+* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)

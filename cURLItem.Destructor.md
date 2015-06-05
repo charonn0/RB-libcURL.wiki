@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Destructor
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Destructor
 
 ##Method Signature
 ```vbnet 
@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Calls [cURLItem.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Close). If there are no other instances then [curl_global_cleanup](http://curl.haxx.se/libcurl/c/curl_global_cleanup.html) is called as well.
+Calls [EasyHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Close). If there are no other instances then [curl_global_cleanup](http://curl.haxx.se/libcurl/c/curl_global_cleanup.html) is called as well.
 
 ##See also
-* [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances)
+* [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances)

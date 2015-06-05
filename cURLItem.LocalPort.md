@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).LocalPort
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).LocalPort
 
 ##Property Declaration
 ```vbnet
@@ -9,4 +9,4 @@
 Getter returns the local port to which the socket has bound. Setter is not implemented.
 
 ##See also
-* [cURLItem.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.GetInfo)
+* [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.GetInfo)

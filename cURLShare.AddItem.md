@@ -1,23 +1,23 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLShare](https://github.com/charonn0/RB-libcURL/wiki/cURLShare).AddItem
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle).AddItem
 
 ##Method Signature
 ```vbnet
- Function AddItem(Item As cURLItem) As Boolean
+ Function AddItem(Item As EasyHandle) As Boolean
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Item|[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)|The `cURLItem` to be added|
+|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)|The `EasyHandle` to be added|
 
 ##Return value
-Returns `True` if the operation succeeded. Check [cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.LastError) for the error number if this method returns `False`.
 
 ##Notes
-Adds the `Item` to the share, and then calls the overridden [cURLMulti.AddItem](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.AddItem) method.
+Adds the `Item` to the share, and then calls the overridden [MultiHandle.AddItem](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.AddItem) method.
 
-Once all items have been added, call [cURLMulti.Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Perform) to begin the transfer(s).
+Once all items have been added, call [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform) to begin the transfer(s).
 
 ##See also
-* [cURLShare.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/cURLShare.RemoveItem)
+* [ShareHandle.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.RemoveItem)
 * [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 

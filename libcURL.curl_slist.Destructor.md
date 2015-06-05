@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[curl_slist](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist).Destructor
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Destructor
 
 ##Method Signature
 ```vbnet
@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Calls [curl_slist.Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_slist.Free)
+Calls [ListPtr.Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Free)

@@ -1,9 +1,9 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Constructor
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Constructor
 
 ##Method Signatures
 ```vbnet
  Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
- Sub Constructor(CopyOpts As libcURL.cURLItem)
+ Sub Constructor(CopyOpts As libcURL.EasyHandle)
 ```
 
 ##Parameters
@@ -13,19 +13,19 @@
 |----|----|-------|
 |GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL_*` constant with which to initialize libcURL.|
 
-####`Constructor(libcURL.cURLItem)`
+####`Constructor(libcURL.EasyHandle)`
 
 |Name|Type|Comment|
 |----|----|-------|
-|CopyOpts|cURLItem|An existing cURLItem that should be cloned.|
+|CopyOpts|EasyHandle|An existing EasyHandle that should be cloned.|
 
 
 
 ##Notes
-Creates a new instance of a cURLItem. Passing a cURLItem to the constructor will [clone the passed instance](http://curl.haxx.se/libcurl/c/curl_easy_duphandle.html).
+Creates a new instance of a EasyHandle. Passing a EasyHandle to the constructor will [clone the passed instance](http://curl.haxx.se/libcurl/c/curl_easy_duphandle.html).
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
 ##See also
-* [cURLItem.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.InitCallbacks)
-* [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances)
+* [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.InitCallbacks)
+* [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances)

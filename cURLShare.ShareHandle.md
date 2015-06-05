@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLShare](https://github.com/charonn0/RB-libcURL/wiki/cURLShare).ShareHandle
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle).ShareHandle
 
 ##Method Signature
 ```vbnet
@@ -8,5 +8,5 @@
 Returns the handle to the curl share.
 
 ##See also
-* [cURLMulti.Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Handle)
+* [MultiHandle.Handle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Handle)
 

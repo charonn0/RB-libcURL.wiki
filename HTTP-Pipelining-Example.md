@@ -1,4 +1,4 @@
-HTTP pipelining is on by default and will be used if the server supports it. Use the same cURLItem when making multiple requests of the same server to take advantage of this feature.
+HTTP pipelining is on by default and will be used if the server supports it. Use the same EasyHandle when making multiple requests of the same server to take advantage of this feature.
 
 This example retrieves a web page and an image from the same website. If the server supports HTTP pipelining then both transfers will use the same connection.
 

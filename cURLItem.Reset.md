@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Reset
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Reset
 
 ##Method Signature
 ```vbnet
@@ -6,5 +6,5 @@
 ```
 
 ##Notes
-Resets the cURLItem to a pristine state. All options that were previously set will be cleared.
+Resets the EasyHandle to a pristine state. All options that were previously set will be cleared.
 

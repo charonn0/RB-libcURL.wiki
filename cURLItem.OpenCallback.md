@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).OpenCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).OpenCallback
 
 ##Method Signature
 ```vbnet
@@ -8,7 +8,7 @@
 ##Notes
 Do not call this method.
 
-Called by libcURL. `UserData` is a key into cURLItem.Instances, which contains weak references to instances of cURLItem. This callback locates the specific instance in [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances) and calls [cURLItem._curlOpen](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlOpen)
+Called by libcURL. `UserData` is a key into EasyHandle.Instances, which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances) and calls [EasyHandle._curlOpen](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlOpen)
 
 ##See also
-[cURLItem.SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption)
+[EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)

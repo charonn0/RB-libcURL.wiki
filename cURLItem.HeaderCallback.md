@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).HeaderCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).HeaderCallback
 
 ##Callback Method Signature
 ```vbnet
@@ -8,8 +8,8 @@
 ##Notes
 Do not call this method.
 
-Called by libcURL. UserData is a key into [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances), which contains weak references to instances of cURLItem. This callback locates the specific instance in [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances) and calls [cURLItem._curlHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlHeader)
+Called by libcURL. UserData is a key into [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances), which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances) and calls [EasyHandle._curlHeader](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlHeader)
 
 ##See also
-* [cURLItem.HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderReceived)
-* [cURLItem.cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLIOCallback)
+* [EasyHandle.HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderReceived)
+* [EasyHandle.cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLIOCallback)

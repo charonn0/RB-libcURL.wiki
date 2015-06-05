@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Instances
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Instances
 
 ##Property Declaration
 ```vbnet
@@ -6,9 +6,9 @@
 ```
 
 ##Notes
-Stores [WeakRefs](http://docs.xojo.com/index.php/WeakRef) to instances of cURLItem, keyed to their handle value. Callback functions use this Dictionary to locate the instance on which to raise callback events. 
+Stores [WeakRefs](http://docs.xojo.com/index.php/WeakRef) to instances of EasyHandle, keyed to their handle value. Callback functions use this Dictionary to locate the instance on which to raise callback events. 
 
 ##See also
-* [cURLItem.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.InitCallbacks)
-* [cURLItem.Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Constructor)
-* [cURLItem.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Close)
+* [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.InitCallbacks)
+* [EasyHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Constructor)
+* [EasyHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Close)

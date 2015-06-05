@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLMulti](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti).Destructor
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).Destructor
 
 ##Method Signature
 ```vbnet
  Private Sub Destructor()
 ```
 ##Notes
-Calls [cURLMulti.Close](https://github.com/charonn0/RB-libcURL/wiki/cURLMulti.Close).
+Calls [MultiHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Close).

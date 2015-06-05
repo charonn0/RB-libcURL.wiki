@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).Verbose
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Verbose
 
 ##Property Declaration
 ```vbnet
@@ -8,4 +8,4 @@
 If set to `True`, libcURL will execute the `DebugMessage` event. **Defaults to `True` when running in the debugger and `False` when not.**
 
 ##See also
-* [cURLItem.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.DebugMessage)
+* [EasyHandle.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DebugMessage)

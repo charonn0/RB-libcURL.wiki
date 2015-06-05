@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SeekCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).SeekCallback
 
 ##Callback Method Signature
 ```vbnet 
@@ -8,8 +8,8 @@
 ##Notes
 Do not call this method.
 
-Called by libcURL. UserData is a key into [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances), which contains weak references to instances of cURLItem. This callback locates the specific instance in [cURLItem.Instances](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Instances) and calls [cURLItem.curlSeek](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSeek)
+Called by libcURL. UserData is a key into [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances), which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances) and calls [EasyHandle.curlSeek](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlSeek)
 
 ##See also
-* [cURLItem.SeekStream](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SeekStream)
-* [cURLItem.cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.cURLOpenCallback)
+* [EasyHandle.SeekStream](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SeekStream)
+* [EasyHandle.cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLOpenCallback)

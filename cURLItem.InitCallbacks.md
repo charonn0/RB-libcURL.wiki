@@ -1,13 +1,13 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).InitCallbacks
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).InitCallbacks
 
 ##Method Signature
 ```vbnet
- Protected Shared Sub InitCallbacks(Sender As libcURL.cURLItem)
+ Protected Shared Sub InitCallbacks(Sender As libcURL.EasyHandle)
 ```
 
 ##Notes
 Sets up all callback methods for the passed instance.
 
 ##See also
-* [cURLItem.Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Constructor)
-* [cURLItem.Reset](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Reset)
+* [EasyHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Constructor)
+* [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Reset)

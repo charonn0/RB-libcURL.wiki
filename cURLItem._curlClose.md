@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem)._curlClose
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlClose
 
 ##Method Signature
 ```vbnet 
@@ -12,4 +12,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [cURLItem.CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.CloseCallback). Raises the [cURLItem.Disconnected](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.Disconnected) event.
+This method is called only by [EasyHandle.CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.CloseCallback). Raises the [EasyHandle.Disconnected](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Disconnected) event.

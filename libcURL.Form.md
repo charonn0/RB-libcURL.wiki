@@ -1,24 +1,24 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Form
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MultipartForm
 
 ##Class Declaration
 ```vbnet 
- Protected Class libcURL.Form
+ Protected Class libcURL.MultipartForm
  Inherits libcURL.cURLHandle
 ```
 
 ##Notes
-This class represents a linked list of form elements that are managed by libcURL.
-Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.AddElement) method to add a form element to the form. Form elements may be either strings or folderitems (for uploading)
+This class represents a linked list of MultipartForm elements that are managed by libcURL.
+Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement) method to add a MultipartForm element to the MultipartForm. MultipartForm elements may be either strings or folderitems (for uploading)
 
-Once the form is constructed you can pass it to the [cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number.
+Once the MultipartForm is constructed you can pass it to the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number.
 
 e.g.
 
 ```vbnet
-Dim frm As New libcURL.Form
+Dim frm As New libcURL.MultipartForm
 Call frm.AddElement("username", "Bob")
 Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
-Dim sock As New cURLItem
+Dim sock As New EasyHandle
 Call sock.SetOption(libcURL.Opts.HTTPPOST, frm)
 Call sock.Perform("http://www.example.com/submit.php", 5)
 ```
@@ -26,8 +26,8 @@ Call sock.Perform("http://www.example.com/submit.php", 5)
 You **must** maintain a reference to this object for the entire duration of all associated transfers. If the object goes out of scope and is destroyed then the underlying memory allocated by libcURL will be freed; doing this while libcURL is still using it will lead to failure.
 
 ##Methods
-* [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.AddElement)
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Destructor)
-* [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Form.Handle)
+* [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)
+* [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)

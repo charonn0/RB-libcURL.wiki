@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).HeaderReceived
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).HeaderReceived
 
 ##Event Signature
 ```vbnet
@@ -6,10 +6,10 @@
 ```
 
 ##Notes
-This event is raised in response to libcURL invoking [cURLItem.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderCallback). _HeaderLine_ is the most recently processed header.
+This event is raised in response to libcURL invoking [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderCallback). _HeaderLine_ is the most recently processed header.
 Not all supported protocols use headers.
 
 ##See also
-* [cURLItem._curlHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlHeader)
-* [cURLItem.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.HeaderCallback)
-* [cURLItem.curlHeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlHeaderCallback)
+* [EasyHandle._curlHeader](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlHeader)
+* [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderCallback)
+* [EasyHandle.curlHeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlHeaderCallback)

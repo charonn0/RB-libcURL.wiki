@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLItem](https://github.com/charonn0/RB-libcURL/wiki/cURLItem).SSLInit
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).SSLInit
 
 ##Event Signature
 ```vbnet
@@ -9,6 +9,6 @@
 **This event should not be handled.**
 
 ##See also
-* [cURLItem._curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/cURLItem._curlSSLInit)
-* [cURLItem.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.SSLInitCallback)
-* [cURLItem.curlSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/cURLItem.curlSSLInitCallback)
+* [EasyHandle._curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlSSLInit)
+* [EasyHandle.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SSLInitCallback)
+* [EasyHandle.curlSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlSSLInitCallback)
