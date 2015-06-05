@@ -19,6 +19,6 @@ This event is raised in response to libcURL invoking [EasyHandle.WriteCallback](
 You must return the number of bytes that were successfully handled; if the number of bytes handled is different from the number of bytes provided then libcURL will assume that an error has occurred.
 
 ##See also
-* [EasyHandle.curlWrite](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlWrite)
+* [EasyHandle._curlWrite](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlWrite)
 * [EasyHandle.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.WriteCallback)
 * [EasyHandle.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLCallback)
