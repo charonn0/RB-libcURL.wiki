@@ -1,12 +1,34 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).GetInfo
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Function GetInfo(InfoType As Integer) As Variant
+ Function GetInfo(InfoType As Integer, Buffer As MemoryBlock) As Boolean
 ```
 
+##Parameters
+####`GetInfo(Integer)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|InfoType|Integer|The type of information being requested.|
+
+####`GetInfo(Integer, MemoryBlock)`
+
+|Name|Type|Comment|
+|----|----|-------|
+|InfoType|Integer|The type of information being requested.|
+|Buffer|MemoryBlock|A buffer which is large enough to contain the information.|
+
+##Return value
+####`GetInfo(Integer, MemoryBlock)`
+Returns `True` on success.
+
+####`GetInfo(Integer)`
+Returns a Variant suitable to contain the `InfoType` requested. If the `InfoType` is not among the values known by this function, a `TypeMismatchException` will be raised.
+
 ##Notes
-Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). Returns a Variant suitable to contain the `InfoType` requested. If the `InfoType` is not among the values known by this function, a `TypeMismatchException` will be raised. This method returns various data about the most recently completed connection (successful or not.) As such, it is not useful to call this method before the first connection attempt.
+Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). This method returns various data about the most recently completed connection (successful or not.) As such, it is not useful to call this method before the first connection attempt.
 
 ##See also
 * [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
