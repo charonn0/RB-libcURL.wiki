@@ -48,6 +48,7 @@ End If
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Reset)
 * [Resume](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Resume)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+* [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOptionPtr)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Write)
 * [_curlClose](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlClose)
 * [_curlDebug](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlDebug)
