@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
- Protected Function SetOption(OptionNumber As Integer, NewValue As Ptr) As Boolean
+ Function SetOptionPtr(OptionNumber As Integer, NewValue As Ptr) As Boolean
 ```
 
 ##Parameters
