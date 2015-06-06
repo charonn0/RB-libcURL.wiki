@@ -28,7 +28,7 @@ Function FTPUpload(cURL As cURLClient, Directory As FolderItem, FTPURL As String
       bs.Close
       
     Else
-      If cURL.Get(FTPURL) Then ' create the directory
+      If cURL.Head(FTPURL) Then ' create the directory
         err = FTPUpload(cURL, item, FTPURL + item.Name + "/") ' Recurse into it
       Else
         err = cURL.LastError
