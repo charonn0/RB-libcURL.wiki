@@ -14,8 +14,8 @@ End If
 ##Uploading a directory tree
 This recursive function uploads a directory using FTP:
 ```vbnet
-Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, Server As String) As Integer
-  If Right(Server, 1) <> "/" Then Server = Server + "/"
+Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, FTPURL As String) As Integer
+  If Right(FTPURL, 1) <> "/" Then FTPURL = FTPURL + "/"
   Dim c As Integer = Directory.Count
   Dim err As Integer
   Call cURL.SetOption(libcURL.Opts.FTP_CREATE_MISSING_DIRS, True)
@@ -24,12 +24,12 @@ Function RecursiveFTPUpload(cURL As cURLClient, Directory As FolderItem, Server 
     Dim item As FolderItem = Directory.Item(i)
     If Not item.Directory Then
       Dim bs As BinaryStream = BinaryStream.Open(item)
-      If Not cURL.Put(Server + item.Name, bs) Then err = cURL.LastError
+      If Not cURL.Put(FTPURL + item.Name, bs) Then err = cURL.LastError
       bs.Close
       
     Else
-      If cURL.Get(Server) Then ' create the directory
-        err = RecursiveFTPUpload(cURL, item, Server + item.Name + "/") ' Recurse into it
+      If cURL.Get(FTPURL) Then ' create the directory
+        err = RecursiveFTPUpload(cURL, item, FTPURL + item.Name + "/") ' Recurse into it
       Else
         err = cURL.LastError
       End If
