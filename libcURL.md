@@ -1,5 +1,10 @@
 # Module libcURL
 
+##Module declaration
+```vbnet
+ Protected Module libcURL
+```
+
 Contains all methods, properties, classes, etc. relating to libcURL.
 
 ## Classes
