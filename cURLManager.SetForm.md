@@ -16,4 +16,4 @@ The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form ele
 If you pass a Dictionary, it will be [automatically converted](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert).
 
 ##See also
-* [SetForm](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetForm)
+* [SetFormData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetFormData)
