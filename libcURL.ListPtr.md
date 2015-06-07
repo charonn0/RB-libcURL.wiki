@@ -30,7 +30,7 @@ You **must** maintain a reference to a curl_list object for the entire duration 
 * [Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Free)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
-* [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Convert)
+* [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert)
 
 ##See also
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
