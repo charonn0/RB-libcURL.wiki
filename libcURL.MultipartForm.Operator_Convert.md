@@ -12,3 +12,10 @@
 
 ##Notes
 Converts the passed Dictionary into a `MultipartForm`. The dictionary contains NAME:VALUE pairs comprising HTML form elements: NAME is a string containing the form-element name; VALUE may be a string or a FolderItem.
+
+```vbnet
+ Dim Form As New Dictionary
+ Form.Value("Hello") = "world!"
+ Form.Value("File") = SomeFolderItem
+ Dim curlform As libcURL.MultipartForm = Form ' convert
+```
