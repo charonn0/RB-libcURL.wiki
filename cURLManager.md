@@ -28,6 +28,7 @@ Synchronous requests will be performed on the calling thread; asynchronous reque
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform)
 * [SetForm](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetForm)
 * [SetFormData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetFormData)
+* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeaders)
 * [TransferIsComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.TransferIsComplete)
 
