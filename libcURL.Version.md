@@ -1,4 +1,4 @@
-# Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Version
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Version
 
 ##Module declaration
 ```vbnet
