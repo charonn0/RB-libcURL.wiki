@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|RawDate|String|The date string to parse|
+|RawDate|String|The [date string](https://tools.ietf.org/html/rfc822#section-5) to parse|
 |Parsed|Date|Passed by reference, the Date object to parse the `RawDate` into|
 
 ##Return value
