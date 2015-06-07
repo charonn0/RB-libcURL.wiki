@@ -12,3 +12,6 @@
 
 ##Notes
 The transfer has completed, successfully or not.
+
+##See also
+* [IsTransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsTransferComplete)
