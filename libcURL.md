@@ -1,4 +1,4 @@
-# Module libcURL
+# libcURL
 
 ##Module declaration
 ```vbnet
