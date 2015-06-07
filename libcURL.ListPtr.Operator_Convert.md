@@ -11,7 +11,7 @@
 |From|String array|An ordered array of strings|
 
 ##Notes
-This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit conversion from a string array into a `ListPtr`. 
+This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion from a string array into a `ListPtr`. 
 
 ```vbnet
  Dim lst As libcURL.ListPtr = Split("PWD;CWD Foo;DELE bar.bat", ";")' convert
