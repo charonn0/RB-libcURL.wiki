@@ -2,7 +2,7 @@
 
 ##Module declaration
 ```vbnet
- Protected Module libcURL
+ Module libcURL
 ```
 
 Contains all methods, properties, classes, etc. relating to libcURL.
