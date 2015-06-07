@@ -1,0 +1,14 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Operator_Convert
+
+##Method Signature
+```vbnet
+ Sub Operator_Convert(FromDict As Dictionary)
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|FromDict|Dictionary|An HTML form.|
+
+##Notes
+Converts the passed Dictionary into a `MultipartForm`. The dictionary contains NAME:VALUE pairs comprising HTML form elements: NAME is a string containing the form-element name; VALUE may be a string or a FolderItem.
