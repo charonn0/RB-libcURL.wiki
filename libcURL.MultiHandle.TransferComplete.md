@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).TransferComplete
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).TransferComplete
 
 ##Event Signature
 ```vbnet
@@ -11,4 +11,4 @@ This event is raised when a EasyHandle added to a `MultiHandle` stack has comple
 Be aware that calling any method or setting any property on `easyitem` will **overwrite** `easyitem.LastError`, which contains the result code for the transfer.
 
 ##See also
-* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform)
+* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)

@@ -5,6 +5,6 @@
  Sub Close() 
 ```
 ##Notes
-Calls the overridden [MultiHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Close) method, then cleans up the share.
+Calls the overridden [MultiHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close) method, then cleans up the share.
 
 Called automatically by the superclass destructor. 

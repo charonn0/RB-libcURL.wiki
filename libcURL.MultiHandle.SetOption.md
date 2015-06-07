@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).SetOption
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).SetOption
 
 ##Method Signature
 ```vbnet
@@ -24,6 +24,6 @@ Setting an option value to an unsupported type will raise a **TypeMismatchExcept
 Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectException**.
 
 ##See also
-* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform)
+* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
 * [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
 * [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

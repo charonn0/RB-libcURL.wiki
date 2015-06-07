@@ -8,5 +8,5 @@
 Returns the handle to the curl share.
 
 ##See also
-* [MultiHandle.Handle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Handle)
+* [MultiHandle.Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Handle)
 

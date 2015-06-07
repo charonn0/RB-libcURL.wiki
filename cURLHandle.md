@@ -14,7 +14,7 @@ In addition, this class provides read and write access to certain libcURL variab
 
 ##Subclasses
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
-* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle)
+* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)
 * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
 * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
 

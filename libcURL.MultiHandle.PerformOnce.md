@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).PerformOnce
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).PerformOnce
 
 ##Method Signature
 ```vbnet
@@ -10,11 +10,11 @@ Returns `True` until all transfers have completed. Call `PerformOnce` again unti
 ##Notes
 Calling `MultiHandle.PerformOnce` executes [`curl_multi_perform`](http://curl.haxx.se/libcurl/c/curl_multi_perform.html) once and reads all messages emitted by libcURL during that operation. All `EasyHandle` and `MultiHandle` events will be raised on the thread which calls `PerformOnce`. `PerformOnce` will not return until all event handlers have returned.
 
-The [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.TransferComplete) event will be raised for any completed easy handles. 
+The [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.TransferComplete) event will be raised for any completed easy handles. 
 
-Unlike [`MultiHandle.Perform`](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform), this method will run the transfers and raise events on the calling thread instead of always on the main thread.
+Unlike [`MultiHandle.Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform), this method will run the transfers and raise events on the calling thread instead of always on the main thread.
 
 If the stack is not being processed, begins processing the stack. If the stack is already being processed, raises an **IllegalLockingException**.
 
 See also:
-* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform)
+* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)

@@ -17,7 +17,7 @@ Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com
 ##Notes
 Calls [curl_easy_perform](http://curl.haxx.se/libcurl/c/curl_easy_perform.html). Pass an optional URL to automatically set the URL options, and/or an optional timeout period.
 
-This method will block your application until it returns regardless of the thread context. REALbasic/Xojo threads are not pre-emptive and, for the purposes of libcURL, aren't considered threads at all. For non-blocking transfers use a [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle) stack.
+This method will block your application until it returns regardless of the thread context. REALbasic/Xojo threads are not pre-emptive and, for the purposes of libcURL, aren't considered threads at all. For non-blocking transfers use a [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) stack.
 
 If you specify a timeout period, libcURL will abort the attempt if no connection is established before time expires. If a connection is aborted due to the timeout elapsing [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) will be `libcURL.Errors.TIMEOUT` (28). A timeout of zero means no timeout (wait forever) and is the default.
 

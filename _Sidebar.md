@@ -1,6 +1,6 @@
 * [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL)
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
-* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle)
+* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)
 * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
 * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)

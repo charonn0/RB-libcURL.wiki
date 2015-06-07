@@ -23,23 +23,23 @@ If the stack is not being processed, calling `Perform` will begin processing the
 Using a multistack allows single-threaded apps (like RB apps) to use libcURL in a non-blocking manner.
 
 ##Event Definitions
-* [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.TransferComplete)
+* [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.TransferComplete)
 
 ##Methods
-* [AddItem](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.AddItem)
-* [Close](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Close)
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Destructor)
+* [AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddItem)
+* [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Constructor)
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)
-* [Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform)
-* [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.PerformOnce)
-* [QueryInterval](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.QueryInterval)
-* [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.RemoveItem)
-* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.SetOption)
+* [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
+* [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce)
+* [QueryInterval](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.QueryInterval)
+* [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveItem)
+* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.SetOption)
 
 ##Properties
-* [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Instances)
+* [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Instances)
 
 ##See also
 * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
