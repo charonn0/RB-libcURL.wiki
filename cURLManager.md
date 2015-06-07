@@ -15,7 +15,7 @@ Synchronous requests will be performed on the calling thread; asynchronous reque
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
 * [Error](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Error)
-* [IsTransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsTransferComplete)
+* [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.TransferComplete)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Progess)
 
 ##Methods
