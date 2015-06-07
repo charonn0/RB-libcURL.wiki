@@ -7,3 +7,6 @@
 
 ##Notes
 Gets the most recent cURL easy error code for the transfer.
+
+##See also
+* [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
