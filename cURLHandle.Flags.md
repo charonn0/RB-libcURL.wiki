@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle).Flags
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Flags
 
 ##Method Signature
 ```vbnet
@@ -9,4 +9,4 @@
 Returns the initialization flags that were passed to the Constructor.
 
 ##See also
-* [cURLHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Constructor)
+* [cURLHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Constructor)

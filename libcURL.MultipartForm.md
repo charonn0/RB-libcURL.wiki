@@ -30,5 +30,5 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Handle)
-* [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert)

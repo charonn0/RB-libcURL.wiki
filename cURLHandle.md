@@ -19,9 +19,9 @@ In addition, this class provides read and write access to certain libcURL variab
 * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
 
 ##Methods
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Destructor)
-* [Flags](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Flags)
-* [Handle](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.Handle)
-* [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Constructor)
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Destructor)
+* [Flags](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Flags)
+* [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 

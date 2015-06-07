@@ -13,7 +13,7 @@ It is strongly recommended that you familiarize yourself with [libcURL](http://c
 * Synchronous and asynchronous transfers (any protocol).
 
 ##Synopsis
-Each libcURL handle or handle equivalent is managed by its own class. These handle-managing classes all descend from a common ancestor, the abstract [`cURLHandle`](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle) class.
+Each libcURL handle or handle equivalent is managed by its own class. These handle-managing classes all descend from a common ancestor, the abstract [`cURLHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle) class.
 
 libcURL uses several different handle types or equivalents, each of which has an associated object class:
 * A [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) handle represents a persistent collection of sockets, caches, and options which together will be used when libcURL is told to perform a transfer. It is represented by the [`EasyHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class.
