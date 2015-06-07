@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).cURLDebugCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).cURLDebugCallback
 
 ##Method Signature
 ```vbnet
@@ -6,10 +6,10 @@
 ```
 
 ##Notes
-Used in [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption) to set callback functions.
+Used in [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) to set callback functions.
 
 ##Implemented by
-* [EasyHandle.DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DebugCallback)
+* [EasyHandle.DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugCallback)
 
 ##See also
-[EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+[EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

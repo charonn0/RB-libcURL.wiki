@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)|The `EasyHandle` to be added|
+|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be added|
 
 ##Return value
 Returns `True` if the operation succeeded. Check [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.LastError) for the error number if this method returns `False`.

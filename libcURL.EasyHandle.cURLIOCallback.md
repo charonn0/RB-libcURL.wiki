@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).cURLIOCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).cURLIOCallback
 
 ##Method Signature
 ```vbnet 
@@ -6,12 +6,12 @@ Private Delegate Function cURLIOCallback(char As Ptr, size As Integer, nmemb As 
 ```
 
 ##Notes
-Used in [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption) to set callback functions.
+Used in [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) to set callback functions.
 
 ##Implemented by
-* [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderCallback)
-* [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.ReadCallback)
-* [EasyHandle.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.WriteCallback)
+* [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
+* [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback)
+* [EasyHandle.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.WriteCallback)
 
 ##See also
-[EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+[EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

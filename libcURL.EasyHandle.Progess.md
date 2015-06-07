@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Progress
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Progress
 
 ##Event Signature
 ```vbnet
@@ -19,5 +19,5 @@ Return `True` to **abort** the transfer.
 This event will be raised at a varying but frequent interval.
 
 ##See also
-* [EasyHandle.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlProgress)
-* [EasyHandle.curlProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlProgressCallback)
+* [EasyHandle.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
+* [EasyHandle.curlProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)

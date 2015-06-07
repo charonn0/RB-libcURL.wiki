@@ -18,4 +18,4 @@ If the option was set this method returns `True`. If it returns `False` the opti
 Call this method with a curl easy option number and a value that is acceptable for that option. 
 
 ##See also
-* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

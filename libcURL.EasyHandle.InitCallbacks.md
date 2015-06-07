@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).InitCallbacks
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).InitCallbacks
 
 ##Method Signature
 ```vbnet
@@ -9,5 +9,5 @@
 Sets up all callback methods for the passed instance.
 
 ##See also
-* [EasyHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Constructor)
-* [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Reset)
+* [EasyHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
+* [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset)

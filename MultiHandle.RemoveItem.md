@@ -8,10 +8,10 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)|The `EasyHandle` to be removed|
+|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be removed|
 
 ##Return value
-Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLHandle.LastError) for the error number if this method returns `False`.
 
 ##Notes
 Calls [curl_multi_remove_handle](http://curl.haxx.se/libcurl/c/curl_multi_remove_handle.html). Pass a EasyHandle that no longer should be managed by the multistack. This method is called automatically before the [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.TransferComplete) event is raised.

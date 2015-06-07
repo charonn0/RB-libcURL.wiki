@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).WriteCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).WriteCallback
 
 ##Callback Method Signature
 ```vbnet 
@@ -8,8 +8,8 @@
 ##Notes
 Do not call this method.
 
-Called by libcURL. UserData is a key into [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances), which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances) and calls [EasyHandle.curlWrite](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlWrite)
+Called by libcURL. UserData is a key into [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances), which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances) and calls [EasyHandle.curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlWrite)
 
 ##See also
-* [EasyHandle.DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.DataAvailable)
-* [EasyHandle.cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLIOCallback)
+* [EasyHandle.DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
+* [EasyHandle.cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLIOCallback)

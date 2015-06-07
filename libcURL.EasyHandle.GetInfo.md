@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).GetInfo
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).GetInfo
 
 ##Method Signatures
 ```vbnet
@@ -31,4 +31,4 @@ Returns a Variant suitable to contain the `InfoType` requested. If the `InfoType
 Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). This method returns various data about the most recently completed connection (successful or not.) As such, it is not useful to call this method before the first connection attempt.
 
 ##See also
-* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlHeader
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)._curlHeader
 
 ##Method Signature
 ```vbnet
@@ -8,4 +8,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderCallback). Raises the [EasyHandle.HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.HeaderReceived) event.
+This method is called only by [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback). Raises the [EasyHandle.HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderReceived) event.

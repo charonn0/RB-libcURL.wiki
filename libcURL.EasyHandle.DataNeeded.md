@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).DataNeeded
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).DataNeeded
 
 ##Event Signature
 ```vbnet
@@ -13,11 +13,11 @@
 The number of bytes **actually** copied, or `0` to indicate the end of the stream. You may also return `CURL_READFUNC_ABORT` or `CURL_READFUNC_PAUSE` to abort or pause the transfer, respectively.
 
 ##Notes
-This event is raised in response to libcURL invoking [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.ReadCallback). This event means that the upload stream requires additional data. 
+This event is raised in response to libcURL invoking [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback). This event means that the upload stream requires additional data. 
 
 Fill the passed `MemoryBlock` with the next chunk of data. The `Size` of the `MemoryBlock` indicates the **maximum** amount of data requested.  
 
 ##See also
-* [EasyHandle._curlRead](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle._curlRead)
-* [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.ReadCallback)
-* [EasyHandle.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLCallback)
+* [EasyHandle._curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlRead)
+* [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback)
+* [EasyHandle.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLCallback)

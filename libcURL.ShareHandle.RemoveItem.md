@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)|The `EasyHandle` to be removed|
+|Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be removed|
 
 ##Return value
 Returns `True` if the operation succeeded. Check [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.LastError) for the error number if this method returns `False`.

@@ -14,4 +14,4 @@ Pass this pointer to libcURL with Option number `libcURL.Opts.HTTPPOST` to assig
 Note that the `EasyHandle.SetOption` method accepts instances of `libcURL.MultipartForm` as values directly.
 
 ##See also
-* [`EasyHandle.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SetOption)
+* [`EasyHandle.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

@@ -5,7 +5,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 ## Classes
 
 * [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException)
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
 * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle)
 * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
 * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)

@@ -16,4 +16,4 @@ To generate an updated Mozilla CA file use one of these two scripts:
 * [Perl](https://github.com/bagder/curl/blob/master/lib/mk-ca-bundle.pl)
 
 ##See also:
-* [EasyHandle.CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.CA_ListFile)
+* [EasyHandle.CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)

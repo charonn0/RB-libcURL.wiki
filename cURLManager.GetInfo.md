@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Calls [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.GetInfo). 
+Calls [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo). 

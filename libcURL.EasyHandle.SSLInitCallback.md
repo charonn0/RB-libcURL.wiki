@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).SSLInitCallback
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SSLInitCallback
 
 ##Callback Method Signature
 ```vbnet
@@ -8,8 +8,8 @@
 ##Notes
 Do not call this method.
 
-Called by libcURL. UserData is a key into EasyHandle.Instances, which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances) and calls [EasyHandle.curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.curlSSLInit)
+Called by libcURL. UserData is a key into EasyHandle.Instances, which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances) and calls [EasyHandle.curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSSLInit)
 
 ##See also
-* [EasyHandle.SSLInit](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.SSLInit)
-* [EasyHandle.cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.cURLSSLInitCallback)
+* [EasyHandle.SSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInit)
+* [EasyHandle.cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLSSLInitCallback)

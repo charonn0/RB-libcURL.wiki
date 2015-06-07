@@ -1,6 +1,6 @@
 # Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Info
 
-Contains Info number constants for [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.GetInfo).
+Contains Info number constants for [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo).
 
 ## Constants
 ```vbnet

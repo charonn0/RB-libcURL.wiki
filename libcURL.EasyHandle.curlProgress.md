@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle)._curlProgress
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)._curlProgress
 
 ##Method Signature
 ```vbnet
@@ -8,4 +8,4 @@
 ##Notes
 Do not call this method.
 
-This method is called only by [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.ProgressCallback). Raises the [EasyHandle.Progress](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Progress) event.
+This method is called only by [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). Raises the [EasyHandle.Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Progress) event.

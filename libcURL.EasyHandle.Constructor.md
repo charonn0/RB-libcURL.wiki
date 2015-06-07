@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle).Constructor
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Constructor
 
 ##Method Signatures
 ```vbnet
@@ -27,5 +27,5 @@ Creates a new instance of a EasyHandle. Passing a EasyHandle to the constructor 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
 ##See also
-* [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.InitCallbacks)
-* [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/EasyHandle.Instances)
+* [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
+* [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances)
