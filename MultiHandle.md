@@ -42,4 +42,4 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Instances)
 
 ##See also
-* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle)
+* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)

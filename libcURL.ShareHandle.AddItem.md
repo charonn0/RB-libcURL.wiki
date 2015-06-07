@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle).AddItem
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).AddItem
 
 ##Method Signature
 ```vbnet
@@ -19,5 +19,5 @@ Adds the `Item` to the share, and then calls the overridden [MultiHandle.AddItem
 Once all items have been added, call [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/MultiHandle.Perform) to begin the transfer(s).
 
 ##See also
-* [ShareHandle.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/ShareHandle.RemoveItem)
+* [ShareHandle.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
 * [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 
