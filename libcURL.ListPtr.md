@@ -21,7 +21,7 @@ Call curlget.SetOption(libcURL.Opts.HTTPHEADER, headers)
 Call curlget.Perform("http://www.example.com/", 5)
 ```
 
-You **must** maintain a reference to a curl_list object for the entire duration of all associated transfers. If the object is destroyed then the underlying memory allocated by libcURL will also be freed; doing this while libcURL is still using it will lead to failure.
+You **must** maintain a reference to a `ListPtr` object for the entire duration of all associated transfers. If the object is destroyed then the underlying memory allocated by libcURL will also be freed; doing this while libcURL is still using it will lead to failure.
 
 ##Methods
 * [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append)
