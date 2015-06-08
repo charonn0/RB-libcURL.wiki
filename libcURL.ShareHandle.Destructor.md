@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Private Sub Close() 
+ Private Sub Destructor() 
 ```
 ##Notes
 Calls [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close) method, then cleans up the share.
