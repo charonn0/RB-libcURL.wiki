@@ -43,4 +43,5 @@ The [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class
 * [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
 * [FTP Delete](https://github.com/charonn0/RB-libcURL/wiki/FTP-DELE-Example)
 * [SMTP Send](https://github.com/charonn0/RB-libcURL/wiki/SMTP-Example)
+* [Override DNS](https://github.com/charonn0/RB-libcURL/wiki/DNS-Example)
 
