@@ -13,8 +13,8 @@ This class implements the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl
 
 ##Methods
 * [AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)
-* [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Constructor)
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Destructor)
 * [SharedHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.SharedHandle)
 * [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
 * [SetShareOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.SetShareOption)
