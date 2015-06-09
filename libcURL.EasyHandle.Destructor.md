@@ -6,4 +6,7 @@
 ```
 
 ##Notes
-Calls [EasyHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Close). 
+Cleans up the EasyHandle. 
+
+##See also
+* [curl_easy_cleanup](http://curl.haxx.se/libcurl/c/curl_easy_cleanup.html) in the libcURL documentation.
