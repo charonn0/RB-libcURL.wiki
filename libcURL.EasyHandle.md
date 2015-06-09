@@ -36,7 +36,6 @@ End If
 * [SSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInit)
 
 ##Methods
-* [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
