@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Constructor
 
-##Method Signatures
+##Method Signature
 ```vbnet
  Protected Sub Constructor(GlobalInitFlags As Integer)
 ```
