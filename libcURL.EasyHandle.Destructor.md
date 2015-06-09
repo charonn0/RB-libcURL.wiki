@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet 
- Protected Sub Destructor()
+ Private Sub Destructor()
 ```
 
 ##Notes
