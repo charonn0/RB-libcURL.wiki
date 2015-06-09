@@ -41,6 +41,7 @@ End If
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
+* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHande.Operator_Compare)
 * [Pause](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Pause)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform)
 * [Read](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Read)
