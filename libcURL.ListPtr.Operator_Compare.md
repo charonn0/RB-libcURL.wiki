@@ -16,3 +16,4 @@ This method [overloads the comparison operator](http://docs.xojo.com/index.php/O
 
 ##See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Operator_Convert)
