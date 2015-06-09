@@ -32,6 +32,7 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Destructor)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
+* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Operator_Compare)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
 * [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce)
 * [QueryInterval](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.QueryInterval)
