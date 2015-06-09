@@ -7,7 +7,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ErrantItem|[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)|A subclass of `cURLClient`.|
+|ErrantItem|[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)|A subclass of `cURLHandle`.|
 
 ##Notes
 Constructs a cURLException for the `ErrantItem`. 
