@@ -29,3 +29,4 @@ If libcURL is not available at runtime, a `PlatformNotSupportedException` will b
 ##See also
 * [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
 * [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances)
+* [cURLHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Constructor)
