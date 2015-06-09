@@ -15,8 +15,7 @@
 If the option was set this method returns `True`. If it returns `False` the option was not set and the curl error number is stored in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
 ##Notes
-Call this method with a curl option number and a `Ptr` to a representation of the new value for that option. The `Ptr` is passed verbatim to libcURL. You may use this method if you want to bypass the automatic marshalling done by the `SetOption` method.
+Call this method with a curl option number and a `Ptr` to a representation of the new value for that option. The `Ptr` is passed verbatim to libcURL. You may use this method if you want to bypass the automatic marshalling done by the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method.
 
 ##See also
-* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
-* [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
+* [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
