@@ -16,3 +16,6 @@ This method [overloads the conversion operator](http://docs.xojo.com/index.php/O
 ```vbnet
  Dim lst As libcURL.ListPtr = Split("PWD;CWD Foo;DELE bar.bat", ";")' convert
 ```
+##See also
+* [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Convert)
+* [ListPtr.Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Compare)
