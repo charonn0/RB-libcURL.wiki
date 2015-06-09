@@ -9,4 +9,4 @@
 Gets the libcURL handle value of the instance.
 
 ##See also
-* [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
+* [cURLHandle.Flags](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Flags)
