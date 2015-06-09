@@ -67,6 +67,7 @@ End If
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password)
 * [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Port)
 * [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.RemoteIP)
+* [Secure As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
 * [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Timeout)
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL)
 * [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)
