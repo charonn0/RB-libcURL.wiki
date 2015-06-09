@@ -1,0 +1,9 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Secure
+
+##Property Declaration
+```vbnet
+ Dim Secure As Boolean
+```
+
+##Notes
+If set to `True`, libcURL will validate all SSL certificates using the [`CA_ListFile`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile). If `CA_ListFile` is not set then the [`Default_CA_File`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File) is used. This property does not control whether libcURL uses SSL, merely how SSL certificates are handled if encountered. 
