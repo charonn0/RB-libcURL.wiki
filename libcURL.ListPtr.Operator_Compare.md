@@ -15,4 +15,4 @@ This method [overloads the comparison operator](http://docs.xojo.com/index.php/O
 
 
 ##See also
-* [ListPtr.Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert)
+* [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
