@@ -6,7 +6,10 @@
 ```
 
 ##Notes
-Gets and sets the PEM file containing one or more certificate authorities libcURL should trust to verify the peer with.
+Gets and sets the PEM file (or a directory of PEM files) containing one or more certificate authorities libcURL should trust to verify the peer with.
 
 Set this to [`libcURL.Default_CA_File`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File) to use the default CA list for Mozilla products. 
+
+##See also
+* [EasyHandle.Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
 
