@@ -15,3 +15,4 @@ This class represents a runtime error in libcURL. The `ErrorNumber` and `Message
 ##See also
 * [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
 * [libcURL.FormatMultiError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
+* [libcURL.FormatShareError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatShareError)
