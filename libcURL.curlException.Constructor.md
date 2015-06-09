@@ -2,12 +2,12 @@
 
 ##Method Signature
 ```vbnet
- Sub Constructor(ErrantItem As ErrorHandler)
+ Sub Constructor(ErrantItem As cURLHandle)
 ```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ErrantItem|ErrorHandler|An object that implements the [ErrorHandler](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ErrorHandler) interface|
+|ErrantItem|[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)|A subclass of `cURLClient`.|
 
 ##Notes
-Constructs a cURLException for the `ErrantItem`. The `ErrorHandler` class interface is a private interface of the libcURL module. 
+Constructs a cURLException for the `ErrantItem`. 
