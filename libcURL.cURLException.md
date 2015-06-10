@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This class represents a runtime error in libcURL. The `ErrorNumber` and `Message` properties will contain the curl error code and the curl error message, respectively.
+This exception type will be raised if a required libcURL function call returns an error code. The `ErrorNumber` and `Message` properties will contain the error code and a message for that code, respectively.
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curlException.Constructor)
