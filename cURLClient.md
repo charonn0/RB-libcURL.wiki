@@ -22,6 +22,7 @@ Synchronous requests will be performed on the calling thread; asynchronous reque
 ##Methods
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
+* [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
 * [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders)
