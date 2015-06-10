@@ -9,7 +9,7 @@
 ##Notes
 This class implements the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html).
 
-Create a new instance, then use the SetOption method to define what cURL will be doing.
+Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.
 
 For example, setting the user-agent string:
 
@@ -20,7 +20,7 @@ If Not cURL.SetOption(libcURL.Opts.USERAGENT, "RB-libcURL/1.0") Then
 End If
 ```
 
-[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a TypeMismatchException.
+`SetOption` accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a TypeMismatchException.
 
 **In order to receive downloaded data, you must handle (at least) the `DataAvailable` event.**
 
