@@ -2,10 +2,8 @@
 
 ##Method Signature
 ```vbnet
- Sub Operator_Compare(OtherHandle As cURLHandle)
+ Function Operator_Compare(OtherHandle As cURLHandle) As Integer
 ```
-##Return value
-Returns `0` if `OtherHandle` uses the same global init flags as `Self`.
 
 ##Parameters
 |Name|Type|Comment|
