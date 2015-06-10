@@ -1,1 +1,1 @@
-[Wiki home](https://github.com/charonn0/RB-libcURL/wiki/)
+[Wiki home](https://github.com/charonn0/RB-libcURL/wiki/) | [Project page](https://github.com/charonn0/RB-libcURL) | [Bugs](https://github.com/charonn0/RB-libcURL/issues)
