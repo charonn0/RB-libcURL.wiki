@@ -2,8 +2,8 @@
 
 ##Method Signatures
 ```vbnet
- Protected Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
- Protected Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean
+ Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
+ Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean
 ```
 
 ##Parameters
