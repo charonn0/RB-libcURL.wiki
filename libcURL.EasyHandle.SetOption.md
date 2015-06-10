@@ -28,5 +28,6 @@ Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectEx
 Use [EasyHandle.SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr) to bypass automatic marshalling.
 
 ##See also
+* [EasyHandle.SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
 * [EasyHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform)
 * [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
