@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Sub Operator_Compare(OtherEasy As EasyHandle)
+ Function Operator_Compare(OtherEasy As EasyHandle) As Integer
 ```
 
 ##Parameters
@@ -12,7 +12,6 @@
 
 ##Notes
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `EasyHandle`. 
-
 
 ##See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
