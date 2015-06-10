@@ -16,7 +16,7 @@ This example specifies a custom IP address that will be used instead of a DNS lo
 This example specifies a list of custom DNS server addresses that will be used instead of the default DNS:
 
 ```vbnet
-    Dim dns As String = "192.168.1.100,192.168.1.101,3.4.5.6" ' comma delimited
+  Dim dns As String = "192.168.1.100,192.168.1.101,3.4.5.6" ' comma delimited
   Dim curl As New cURLClient
   Call curl.SetOption(libcURL.Opts.DNS_SERVERS, dns)
   If Not curl.Get("http://www.example.com/") Then
