@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Sub Operator_Compare(OtherList As ListPtr)
+ Function Operator_Compare(OtherList As ListPtr) As Integer
 ```
 
 ##Parameters
