@@ -11,26 +11,32 @@ It is strongly recommended that you familiarize yourself with [libcURL](http://c
 * Synchronous and asynchronous transfers (any protocol).
 
 ##Synopsis
-Each libcURL handle or handle equivalent is managed by its own class. These handle-managing classes all descend from a common ancestor, the abstract [`cURLHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle) class.
 
-libcURL uses several different handle types or equivalents, each of which has an associated object class:
-* A [`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html) handle represents a persistent collection of sockets, caches, and options which together will be used when libcURL is told to perform a transfer. It is represented by the [`EasyHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class.
-* A [`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html) handle represents a set of one or more `curl_easy` handles whose transfers will be performed simultaneously. It is represented by the [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class.
-* A [`curl_share`](http://curl.haxx.se/libcurl/c/libcurl-share.html) handle represents a set of one or more `curl_easy` handles that will share SSL session data, DNS caches, and/or HTTP cookies. It is represented by the [`ShareHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle) class. `ShareHandle` is a subclass of `MultiHandle`, meaning shared `EasyHandle` items will also be performed together.
-* An [`slist`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) points to the first element in a linked list of string values. It is represented by the [`ListPtr`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr) class.
-* A [`form`](http://curl.haxx.se/libcurl/c/curl_formadd.html) represents an HTML form which libcURL encode as `multipart/form-data`. It is represented by the [`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm) class.
+***
 
-Every transfer is associated with a `curl_easy` handle; these handles are represented by the [`EasyHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class. 
+This synopsis discusses how libcURL is used directly. For a simplified client interface that is appropriate for most types of transfers you should use the [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class.
 
-After creating a new `EasyHandle` instance, you can set various options for the handle by calling the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method with the desired [cURL option number](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and its new value. 
+***
+
+Each libcURL handle or handle equivalent is managed by an object class. These handle-managing classes all descend from a common ancestor, the abstract [`cURLHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle) class. 
+
+libcURL uses several different handle types or equivalents:
+
+|Handle Type|Object Class|Comment|
+|-----------|------------|-------|
+|[`curl_easy`](http://curl.haxx.se/libcurl/c/libcurl-easy.html)|[`EasyHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|A persistent collection of sockets, caches, and options which together will be used when libcURL is told to perform a transfer.| 
+|[`curl_multi`](http://curl.haxx.se/libcurl/c/libcurl-multi.html)|[`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)|A set of one or more `curl_easy` handles whose transfers will be performed simultaneously.|
+|[`curl_share`](http://curl.haxx.se/libcurl/c/libcurl-share.html)|[`ShareHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)|A set of one or more `curl_easy` handles that will share SSL session data, DNS caches, and/or HTTP cookies.|
+|[`slist`](http://curl.haxx.se/libcurl/c/curl_slist_append.html)|[`ListPtr`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|A linked list of string values.|
+|[`form`](http://curl.haxx.se/libcurl/c/curl_formadd.html)|[`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTML form which libcURL encode as `multipart/form-data`.|
+
+Every transfer is associated with an `EasyHandle`. After creating a new `EasyHandle` instance, you can set various options for the handle by calling the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method with the desired [cURL option number](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html) and its new value. 
 
 Once all the desired options have been set (e.g. URL, port, cookies, etc.) you are ready to begin the transfer. Depending on your specific requirements, you can do it in one of several ways. 
 
 You may call [`EasyHandle.Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform) directly. However, this is a blocking call; not merely asynchronous: the entire application _halts_ for the duration of the transfer. As such, it is useful only in single-threaded console applications.
 
 To perform one or more transfers in a non-halting manner use the `MultiHandle` class. The `MultiHandle` class represents a `curl_multi` handle (AKA a "stack"). [Add](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddItem) the `EasyHandle` to the multi stack and then call [`MultiHandle.Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform) (or [`MultiHandle.PerformOnce`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) on a RB/Xojo thread.)
-
-The [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class provides a simplified interface and is recommended for most transfers.
 
 ##Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
