@@ -14,9 +14,9 @@ Create a new instance, then use the SetOption method to define what cURL will be
 For example, setting the user-agent string:
 
 ```vbnet
-Dim mcURL As New EasyHandle
-If Not mcURL.SetOption(libcURL.Opts.USERAGENT, "RB-libcURL/1.0") Then
-    MsgBox("cURL error: " + Str(mcURL.LastError))
+Dim cURL As New libcURL.EasyHandle
+If Not cURL.SetOption(libcURL.Opts.USERAGENT, "RB-libcURL/1.0") Then
+    MsgBox("cURL error: " + Str(cURL.LastError))
 End If
 ```
 
