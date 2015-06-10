@@ -1,0 +1,12 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).UploadMode
+
+##Property Declaration
+```vbnet
+ Dim UploadMode As Boolean
+```
+
+##Notes
+Gets and sets whether the next transfer is an upload operation.
+
+##See also
+* [CURLOPT_UPLOAD](http://curl.haxx.se/libcurl/c/CURLOPT_UPLOAD.html) in the libcURL documentation.
