@@ -62,6 +62,11 @@ End If
 
 ##Properties
 * [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
+* [ConnectionType As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
+* [CookieJar As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieJar)
+* [FailOnServerError As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError)
+* [FollowRedirects As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowRedirects)
+* [HTTPVersion As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPVersion)
 * [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.LocalPort)
 * [NetworkInterface As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.NetworkInterface)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password)
@@ -69,7 +74,9 @@ End If
 * [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.RemoteIP)
 * [Secure As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
 * [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Timeout)
+* [UploadMode As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadMode)
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL)
+* [UseErrorBuffer As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseErrorBuffer)
 * [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName)
 * [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)
