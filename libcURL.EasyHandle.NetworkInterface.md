@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Gets and sets the local network interface to be used for connections.
+Gets and sets the local [network interface](http://docs.xojo.com/index.php/NetworkInterface) to be used for connections.
