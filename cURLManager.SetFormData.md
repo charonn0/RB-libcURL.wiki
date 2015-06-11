@@ -10,7 +10,7 @@
 ###`SetFormData(Dictionary)`
 |Name|Type|Comment|
 |----|----|-------|
-|FormData|Dictionary|An HTML form.|
+|FormData|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTML form.|
 ###`SetFormData(String())`
 |Name|Type|Comment|
 |----|----|-------|
