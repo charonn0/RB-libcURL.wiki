@@ -22,4 +22,4 @@ This event is raised in response to libcURL invoking [EasyHandle.ProgressCallbac
 ##See also
 * [EasyHandle._curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlProgress)
 * [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback)
-* [`CURLOPT_XFERINFOFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/curl_easy_setopt.html#CURLOPT_XFERINFOFUNCTION)
+* [`CURLOPT_XFERINFOFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/CURLOPT_XFERINFOFUNCTION.html)
