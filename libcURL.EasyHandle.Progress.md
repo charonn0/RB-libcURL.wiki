@@ -2,7 +2,7 @@
 
 ##Event Signature
 ```vbnet
- Event Function Progress(dlTotal As UInt64, dlnow As UInt64, ultotal As UInt64, ulnow As UInt64) As Integer
+ Event Function Progress(dlTotal As UInt64, dlnow As UInt64, ultotal As UInt64, ulnow As UInt64) As Boolean
 ```
 
 ##Parameters
@@ -14,7 +14,7 @@
 |`ulnow`|`UInt64`|number of bytes uploaded so far|
 
 ##Return Value
-Return 0 to continue the transfer, or non-zero to abort.
+Return `True` to abort the transfer.
 
 ##Notes
 This event is raised in response to libcURL invoking [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). 
