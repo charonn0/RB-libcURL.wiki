@@ -70,7 +70,7 @@ libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s
 * [FollowRedirects As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowRedirects)
 * [HTTPVersion As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPVersion)
 * [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.LocalPort)
-* [NetworkInterface As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.NetworkInterface)
+* [NetworkInterface As NetworkInterface](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.NetworkInterface)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password)
 * [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Port)
 * [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.RemoteIP)
