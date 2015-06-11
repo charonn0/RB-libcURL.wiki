@@ -21,4 +21,4 @@ You must return the number of bytes that were successfully handled; if the numbe
 ##See also
 * [EasyHandle._curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlWrite)
 * [EasyHandle.WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.WriteCallback)
-* [EasyHandle.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLCallback)
+* [EasyHandle.cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLIOCallback)
