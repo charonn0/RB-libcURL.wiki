@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|GlobalInitFlags|Integer|A `CURL_GLOBAL*` constant. Use `CURL_GLOBAL_DEFAULT` unless you have a good reason.|
+|GlobalInitFlags|Integer|A `CURL_GLOBAL_*` constant. Use `CURL_GLOBAL_DEFAULT` unless you have a good reason.|
 
 ##Notes
 Subclasses MUST call this Constructor in order to initialize libcURL: libcURL cannot be used before it has been initialized.
