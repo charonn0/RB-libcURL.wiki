@@ -19,3 +19,4 @@ This event will be raised one or more times during a transfer, depending on the 
 ##See also
 * [EasyHandle.CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CloseCallback)
 * [EasyHandle._curlClose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlClose)
+* [CURLOPT_CLOSESOCKETFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_CLOSESOCKETFUNCTION.html) in the libcURL documentation
