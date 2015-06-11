@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |RawDate|String|The [date string](http://curl.haxx.se/libcurl/c/curl_getdate.html#EXAMPLES) to parse|
-|Parsed|Date|Passed by reference, the Date object to parse the `RawDate` into|
+|Parsed|[`Date`](http://docs.xojo.com/index.php/Date)|Passed by reference, the `Date` object to parse the `RawDate` into|
 
 ##Return value
 Returns `True` if the date was parsed, otherwise returns False.
