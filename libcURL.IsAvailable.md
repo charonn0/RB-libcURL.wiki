@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Returns `True` if libcURL is available at runtime. If libcURL is not available, or it is a version prior to 7.15.2, this method returns `False`.
+Returns `True` if libcURL is available at runtime. If libcURL (or a library it depends upon) is not available or does not meet the minimum version then this method returns `False`.
 
 ##Minimum version
 The minimum supported version of libcURL is [7.15.2](http://curl.haxx.se/mail/archive-2006-02/0081.html). Versions prior to 7.34.0 may or may not work properly, but versions prior to 7.15.2 *will* not.
