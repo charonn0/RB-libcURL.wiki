@@ -11,4 +11,3 @@ Stores [WeakRefs](http://docs.xojo.com/index.php/WeakRef) to instances of EasyHa
 ##See also
 * [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
 * [EasyHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
-* [EasyHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Close)
