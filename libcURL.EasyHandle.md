@@ -95,9 +95,9 @@ End If
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.WriteCallback)
 
 ##Delegate Methods
-* [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlIOCallback)
-* [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlCloseCallback)
-* [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlDebugCallback)
-* [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlOpenCallback)
-* [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlProgressCallback)
-* [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlSSLInitCallback)
+* [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlIOCallback)
+* [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlCloseCallback)
+* [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebugCallback)
+* [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpenCallback)
+* [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
+* [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSSLInitCallback)
