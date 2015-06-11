@@ -19,3 +19,4 @@ This event will be raised one or more times during a transfer, depending on the 
 * [EasyHandle._curlOpen](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlOpen)
 * [EasyHandle.OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.OpenCallback)
 * [EasyHandle.cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLOpenCallback)
+* [CURLOPT_SOCKOPTFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SOCKOPTFUNCTION.html) in the libcURL documentation
