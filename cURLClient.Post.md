@@ -13,14 +13,14 @@
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
 |FormData|`Dictionary`|An HTML form which will be encoded as `multipart/form-data`.|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object.|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
 
 ###`Post(String, String(), Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
 |PostFields|`String` array|An HTML form which will be encoded as `application/x-www-form-urlencoded`.|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object.|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.
