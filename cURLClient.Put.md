@@ -14,15 +14,15 @@
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
-|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
+|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface. Downloaded data (if any) will be written to this object.|
 
 
 ###`Put(String, Readable, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
-|ReadFrom|`Readable`|An object which implements the `Readable` interface.|
-|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
+|ReadFrom|`Readable`|An object which implements the `Readable` interface. Uploaded data (if any) will be read from this object.|
+|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface. Downloaded data (if any) will be written to this object.|
 
 
 ##Return value

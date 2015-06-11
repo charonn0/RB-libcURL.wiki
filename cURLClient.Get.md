@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
-|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface.|
+|WriteTo|`Writeable`|Optional. An object which implements the `Writeable` interface. Downloaded data (if any) will be written to this object.|
 
 ##Return value
 The synchronous version of this method returns a Boolean indicating success.
