@@ -2,8 +2,8 @@
 
 ##Method Signatures
 ```vbnet
- Protected Sub SetFormData(FormData As Dictionary)
- Protected Sub SetFormData(FormData() As String)
+ Sub SetFormData(FormData As Dictionary)
+ Sub SetFormData(FormData() As String)
 ```
 
 ##Parameters
