@@ -35,9 +35,9 @@ Setting an option value to an unsupported type will raise a **TypeMismatchExcept
 
 Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectException**.
 
-Use [EasyHandle.SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr) to bypass automatic marshaling.
+Use [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr) to bypass automatic marshaling.
 
 ##See also
-* [EasyHandle.SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
-* [EasyHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform)
 * [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)

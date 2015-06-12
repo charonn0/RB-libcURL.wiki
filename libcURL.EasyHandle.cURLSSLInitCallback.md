@@ -6,10 +6,10 @@
 ```
 
 ##Notes
-Used in [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) to set callback functions.
+Used in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) to set callback functions.
 
 ##Implemented by
-* [EasyHandle.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInitCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInitCallback)
 
 ##See also
-[EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
+[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

@@ -8,8 +8,8 @@
 ##Notes
 Do not call this method.
 
-Called by libcURL. UserData is a key into EasyHandle.Instances, which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle.Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances) and calls [EasyHandle._curlDebug](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlDebug)
+Called by libcURL. UserData is a key into EasyHandle.Instances, which contains weak references to instances of EasyHandle. This callback locates the specific instance in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Instances](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances) and calls [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlDebug](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlDebug)
 
 ##See also
-* [EasyHandle.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
-* [EasyHandle.cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLDebugCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLDebugCallback)

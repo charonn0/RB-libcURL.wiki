@@ -8,4 +8,4 @@
 If set to `True`, libcURL will execute the `DebugMessage` event. **Defaults to `True` when running in the debugger and `False` when not.**
 
 ##See also
-* [EasyHandle.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)

@@ -9,4 +9,4 @@
 Removes all remaining `EasyHandles` from the share, and then destroys the share.
 
 ##See also
-* [ShareHandle.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
+* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)

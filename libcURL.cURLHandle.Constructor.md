@@ -18,5 +18,5 @@ If libcURL has not yet been initialized with `GlobalInitFlags`, then libcURL is 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
 ##See also
-* [cURLHandle.Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Destructor)
-* [cURLHandle.Flags](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Flags)
+* [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Destructor)
+* [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Flags](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Flags)

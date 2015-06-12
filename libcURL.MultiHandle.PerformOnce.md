@@ -17,4 +17,4 @@ Unlike [`MultiHandle.Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcU
 If the stack is not being processed, begins processing the stack. If the stack is already being processed, raises an **IllegalLockingException**.
 
 ##See also
-* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
+* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)

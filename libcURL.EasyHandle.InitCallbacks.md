@@ -9,5 +9,5 @@
 Sets up all callback methods for the passed instance.
 
 ##See also
-* [EasyHandle.Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
-* [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset)

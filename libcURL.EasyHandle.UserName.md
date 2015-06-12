@@ -9,5 +9,5 @@
 Specifies the username for protocols which allow or require login. Getter is not implemented
 
 ##See also
-* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
-* [EasyHandle.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password)

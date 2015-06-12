@@ -18,4 +18,4 @@ Protected Enum curl_infotype
 Used in curl debug messages to indicate the type of message.
 
 ##See also
-* [EasyHandle.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)

@@ -5,4 +5,4 @@
  Private Sub Destructor()
 ```
 ##Notes
-Calls [MultiHandle.Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close) and then destroys the multi handle.
+Calls [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close) and then destroys the multi handle.

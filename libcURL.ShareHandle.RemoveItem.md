@@ -17,4 +17,4 @@ Returns `True` if the operation succeeded. Check [ShareHandle](https://github.co
 Removes the easy handle from the share.
 
 ##See also
-* [ShareHandle.AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)
+* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)

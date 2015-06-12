@@ -6,10 +6,10 @@
 ```
 
 ##Notes
-This event is raised in response to libcURL invoking [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback). _HeaderLine_ is the most recently processed header.
+This event is raised in response to libcURL invoking [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback). _HeaderLine_ is the most recently processed header.
 Not all supported protocols use headers.
 
 ##See also
-* [EasyHandle._curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlHeader)
-* [EasyHandle.HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
-* [EasyHandle.curlHeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeaderCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlHeader)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlHeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeaderCallback)

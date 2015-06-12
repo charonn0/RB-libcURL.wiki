@@ -17,9 +17,9 @@
 Return `True` to abort the transfer.
 
 ##Notes
-This event is raised in response to libcURL invoking [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). 
+This event is raised in response to libcURL invoking [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). 
 
 ##See also
-* [EasyHandle._curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlProgress)
-* [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlProgress)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback)
 * [`CURLOPT_XFERINFOFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/CURLOPT_XFERINFOFUNCTION.html)

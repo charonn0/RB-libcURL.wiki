@@ -11,7 +11,7 @@ Gets and sets the PEM file (or a directory of PEM files) containing one or more 
 Set this to [`libcURL.Default_CA_File`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File) to use the default CA list for Mozilla products. Set this to `Nil` to unset the current file/folder.
 
 ##See also
-* [EasyHandle.Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
 * [CURLOPT_CAINFO](http://curl.haxx.se/libcurl/c/CURLOPT_CAINFO.html) in the libcURL documentation.
 * [CURLOPT_CAPATH](http://curl.haxx.se/libcurl/c/CURLOPT_CAPATH.html) in the libcURL documentation.
 

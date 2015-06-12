@@ -24,6 +24,6 @@ Setting an option value to an unsupported type will raise a **TypeMismatchExcept
 Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectException**.
 
 ##See also
-* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
+* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
 * [libcURL.Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
-* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

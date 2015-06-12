@@ -9,6 +9,6 @@
 **This event should not be handled.**
 
 ##See also
-* [EasyHandle._curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlSSLInit)
-* [EasyHandle.SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInitCallback)
-* [EasyHandle.curlSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSSLInitCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlSSLInit)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInitCallback)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSSLInitCallback)
