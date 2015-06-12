@@ -16,6 +16,6 @@ Returns `True` if the operation succeeded. Check [`ListPtr`](https://github.com/
 ##Notes
 Adds a string to the list of strings. For example, the HTTP header `Connection: close` would be added like this:
 ```vbnet
-   Dim curllist As New libcURL.ListPtr
-   curllist.Append("Connection: close")
+   Dim lst As New libcURL.ListPtr
+   Call lst.Append("Connection: close")
 ```
