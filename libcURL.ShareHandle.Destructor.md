@@ -5,4 +5,4 @@
  Private Sub Destructor() 
 ```
 ##Notes
-Calls [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close) method, then cleans up the share.
+Calls [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Close) method, then cleans up the share.
