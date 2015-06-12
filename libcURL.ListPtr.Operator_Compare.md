@@ -14,7 +14,7 @@
 |Value|Meaning|
 |-----|-------|
 |`0`|Self and `OtherList` refer to the same handle|
-|`Not-0`|Self and `OtherList` refer to different handles|
+|Anything but `0`|Self and `OtherList` refer to different handles|
 
 ##Notes
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ListPtr`. 
