@@ -46,3 +46,4 @@ To perform one or more transfers in a non-halting manner use the `MultiHandle` c
 * [SMTP Send](https://github.com/charonn0/RB-libcURL/wiki/SMTP-Example)
 * [DNS control](https://github.com/charonn0/RB-libcURL/wiki/DNS-Example)
 
+![Powered by libcURL](https://raw.githubusercontent.com/wiki/charonn0/RB-libcURL/powered_by_curl7.gif)
