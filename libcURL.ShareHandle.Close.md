@@ -1,0 +1,12 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).Close
+
+##Method Signature
+```vbnet
+ Sub Close()
+```
+
+##Notes
+Removes all remaining `EasyHandles` from the share, and then destroys the share.
+
+##See also
+* [ShareHandle.RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
