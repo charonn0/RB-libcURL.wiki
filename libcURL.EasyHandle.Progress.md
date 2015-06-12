@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`dltotal`|`UItn64`|total number of bytes libcurl expects to download in this transfer|
+|`dltotal`|`UInt64`|total number of bytes libcurl expects to download in this transfer|
 |`dlnow`|`UInt64`|number of bytes downloaded so far|
 |`ultotal`|`UInt64`|total number of bytes libcurl expects to upload in this transfer. 
 |`ulnow`|`UInt64`|number of bytes uploaded so far|
