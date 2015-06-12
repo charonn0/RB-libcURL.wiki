@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Getter returns the local port to which the socket has bound. Setter is not implemented.
+Sets the local port to be used in the next transfer, or gets the local port used by the previous transfer.
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
