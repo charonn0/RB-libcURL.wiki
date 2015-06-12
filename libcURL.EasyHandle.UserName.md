@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-Specifies the username for protocols which allow or require login. Getter is not implemented
+Gets and sets the username for protocols which allow or require login.
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
