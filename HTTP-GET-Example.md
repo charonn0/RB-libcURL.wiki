@@ -1,5 +1,5 @@
 ##Sychronous
-This example performs a synchronous HTTP GET request on the calling thread.
+This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP GET request on the calling thread.
 
 ```vbnet
 Dim curl As New cURLClient

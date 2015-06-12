@@ -5,7 +5,7 @@ HTML forms may be encoded as either `multipart/form-data` or `application/x-www-
 
 #Using `multipart/form-data`
 ##Synchronous
-This example sends a synchronous HTTP `POST` request containing a `multipart/form-data` form with two string elements and one file element.
+This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP `POST` request containing a `multipart/form-data` form with two string elements and one file element.
 
 ```vbnet
   Dim cURL As New cURLClient

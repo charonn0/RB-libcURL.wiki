@@ -19,7 +19,7 @@
 Returns a `MemoryBlock` containing any downloaded data.
 
 ##Notes
-_Synchronously_ performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
+[_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
 

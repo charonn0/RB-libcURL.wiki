@@ -12,7 +12,7 @@
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
 
 ##Return value
-The synchronous version of this method returns a Boolean indicating success.
+The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns a Boolean indicating success.
 
 ##Notes
 Performs a download using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
