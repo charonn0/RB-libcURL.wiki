@@ -13,8 +13,8 @@
 ##Return value
 |Value|Meaning|
 |-----|-------|
-|`0`|Self and `OtherList` refer to the same handle|
-|Anything but `0`|Self and `OtherList` refer to different handles|
+|`zero`|Self and `OtherList` refer to the same handle|
+|`non-zero`|Self and `OtherList` refer to different handles|
 
 ##Notes
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ListPtr`. 
