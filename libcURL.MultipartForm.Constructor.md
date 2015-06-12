@@ -11,4 +11,4 @@ Initializes libcURL and prepares the object for use.
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised
 
 ##See also
-* [`MultipartForm.Destructor`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)
+* [`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).[`Destructor`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)

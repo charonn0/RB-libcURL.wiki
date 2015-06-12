@@ -9,4 +9,4 @@
 Frees all memory associated with the MultipartForm object and cleans up libcURL.
 
 ##See also
-* [`MultipartForm.Constructor`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
+* [`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).[`Constructor`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
