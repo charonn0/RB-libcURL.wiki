@@ -1,3 +1,8 @@
+##Form encoding
+HTML forms may be encoded as either `multipart/form-data` or `application/x-www-form-urlencoded`. `multipart/form-data` forms can contain files for upload, whereas `application/x-www-form-urlencoded` forms can contain only `"Key=Value"` strings. As such, to have the `cURLClient` class use `application/x-www-form-urlencoded` pass a String array to the [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post) method; to use `multipart/form-data` pass a [`Dictionary`](http://docs.xojo.com/index.php/Dictionary).
+
+***
+
 #Using `multipart/form-data`
 ##Synchronous
 This example sends a synchronous HTTP `POST` request containing a `multipart/form-data` form with two string elements and one file element.
@@ -32,6 +37,8 @@ This example sends an asynchronous HTTP `POST` request containing a `multipart/f
   End If
 ```
 
+***
+
 #Using `application/x-www-form-urlencoded`
 ##Synchronous
 This example sends a synchronous HTTP `POST` request containing a `application/x-www-form-urlencoded` form with two elements.
@@ -46,7 +53,7 @@ This example sends a synchronous HTTP `POST` request containing a `application/x
   End If
 ```
 ##Asynchronous
-This example sends an asynchronous HTTP `POST` request containing an `application/x-www-form-urlencoded` form with two string elements.
+This example sends an asynchronous HTTP `POST` request containing an `application/x-www-form-urlencoded` form with two elements.
 
 ```vbnet
   Dim cURL As New cURLClient
