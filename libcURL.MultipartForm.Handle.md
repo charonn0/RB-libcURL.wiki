@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Function Handle() As Ptr
+ Function Handle() As Integer
 ```
 
 ##Return value
