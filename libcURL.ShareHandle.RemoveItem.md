@@ -11,10 +11,10 @@
 |Item|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be removed|
 
 ##Return value
-Returns `True` if the operation succeeded. Check [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
 ##Notes
-Removes the easy handle from the share and then [calls the overridden `RemoveItem` method](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveItem).
+Removes the easy handle from the share.
 
 ##See also
 * [ShareHandle.AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)
