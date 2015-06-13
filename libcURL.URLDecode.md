@@ -15,9 +15,9 @@
 The decoded string.
 
 ##Notes
-This method provides access to the URLDecode function of libcURL; modern versions of REALbasic and Xojo provide the [DecodeURLComponent](http://docs.xojo.com/index.php/DecodeURLComponent) method which should be preferred over this method.
+This method provides access to the [curl_easy_unescape](http://curl.haxx.se/libcurl/c/curl_easy_unescape.html) function of libcURL; modern versions of REALbasic and Xojo provide the [DecodeURLComponent](http://docs.xojo.com/index.php/DecodeURLComponent) method which should be preferred over this method.
 
-libcURL needs an easy_handle to decode data. If `EasyItem` is not Nil, then the EasyItem is used; otherwise a new `EasyItem` is constructed.
+`curl_easy_unescape` needs an `easy_handle` to decode data. If EasyItem is not Nil, then the EasyItem is used; otherwise a new `EasyHandle` is constructed.
 
 ##See also
 * [URLEncode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLEncode)
