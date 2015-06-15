@@ -12,7 +12,7 @@
 ###`Put(String, MemoryBlock, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put.|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
 
