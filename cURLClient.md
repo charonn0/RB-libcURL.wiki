@@ -11,7 +11,7 @@ This class is a simplified libcURL client. No previous experience with libcURL i
 
 This class can perform both [**synchronous** and **asynchronous**](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) transfers, depending on which version of a method is called: synchronous versions return a Boolean indicating success; asynchronous versions do not return a value.
 
-Synchronous requests will be performed on the calling thread; asynchronous requests will be performed on the main event loop. The event loop must be allowed to run in order for asynchronous transfers to operate. In console applications this means you must [pump the event loop manually](https://docs.xojo.com/index.php/DoEvents).
+Synchronous requests will be performed on the calling thread; asynchronous requests will be performed on the main event loop. The event loop must be allowed to run in order for asynchronous transfers to operate. In console applications this means you must [pump the event loop manually](https://docs.xojo.com/index.php/ConsoleApplication.DoEvents).
 
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
