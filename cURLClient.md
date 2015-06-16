@@ -7,11 +7,11 @@
 ```
 
 ##Notes
-This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Use one of the overloaded request methods ([`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get), [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put), or [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post); for upload, download, and HTTP forms respectively) to begin processing a transfer. 
+This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods ([`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get), [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put), [`Head`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head), or [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post); for upload, download, headers-only, and HTTP forms respectively.)
 
-This class can perform both [**synchronous** and **asynchronous**](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) requests, depending on which version of a method is called. Synchronous versions return a Boolean indicating success. Asynchronous methods do not return a value.
+This class can perform both [**synchronous** and **asynchronous**](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) transfers, depending on which version of a method is called: synchronous versions return a Boolean indicating success; asynchronous versions do not return a value.
 
-Synchronous requests will be performed on the calling thread; asynchronous requests will be performed on the main event loop. The event loop must be allowed to run in order for asynchronous transfers to operate.
+Synchronous requests will be performed on the calling thread; asynchronous requests will be performed on the main event loop. The event loop must be allowed to run in order for asynchronous transfers to operate. In console applications this means you must [pump the event loop manually](https://docs.xojo.com/index.php/DoEvents).
 
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
