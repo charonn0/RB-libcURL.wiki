@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Private Function _curlWrite(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
+ Private Function _curlWrite(char As Ptr, size As Integer, nmemb As Integer) As Integer
 ```
 
 ##Notes
