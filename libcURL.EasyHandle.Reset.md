@@ -6,5 +6,4 @@
 ```
 
 ##Notes
-Resets the EasyHandle to a pristine state. All options that were previously set will be cleared.
-
+Resets the EasyHandle to a pristine state. All options that were previously set will be cleared and returned to their default values. This includes libcURL's internal caches, connections, etc. 
