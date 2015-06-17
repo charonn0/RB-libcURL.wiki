@@ -30,7 +30,7 @@ Function UploadFromFile(URL As String, SourceFile As FolderItem) As Boolean
   Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
   If Not curl.SetOption(libcURL.Opts.READDATA, fstream) Then Break
   If Not curl.SetOption(libcURL.Opts.READFUNCTION, Nil) Then Break
-  If Not curl.Perform(URL) Then Break
+  If Not curl.Perform(URL) Then MsgBox(libcURL.FormatError(curl.LastError))
   filestream.Close
   Return True
 End Function
