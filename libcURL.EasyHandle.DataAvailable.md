@@ -29,8 +29,8 @@ Function DownloadToFile(URL As String, ToFile As FolderItem) As Boolean
   Dim curl As New libcURL.EasyHandle
   Dim filestream As BinaryStream = BinaryStream.Create(ToFile)
   Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
-  If Not curl.SetOption(libcURL.Opts.WRITEDATA, fstream) Then Break
-  If Not curl.SetOption(libcURL.Opts.WRITEFUNCTION, Nil) Then Break
+  Call curl.SetOption(libcURL.Opts.WRITEDATA, fstream)
+  Call curl.SetOption(libcURL.Opts.WRITEFUNCTION, Nil)
   If Not curl.Perform(URL) Then MsgBox(libcURL.FormatError(curl.LastError))
   filestream.Close
   Return True
