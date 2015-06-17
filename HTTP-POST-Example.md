@@ -8,7 +8,7 @@ HTML forms may be encoded as either `multipart/form-data` or `application/x-www-
 This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP `POST` request containing a `multipart/form-data` form with two string elements and one file element.
 
 ```vbnet
-  Dim cURL As New cURLClient
+  Dim curl As New cURLClient
   Dim form As New Dictionary
   form.Value("Test1") = "TestValue1"
   form.Value("Test2") = "TestValue2"
@@ -22,7 +22,7 @@ This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/S
 This example sends an asynchronous HTTP `POST` request containing a `multipart/form-data` form with two string elements and one file element.
 
 ```vbnet
-  Dim cURL As New cURLClient
+  Dim curl As New cURLClient
   Dim form As New Dictionary
   form.Value("Test1") = "TestValue1"
   form.Value("Test2") = "TestValue2"
@@ -44,7 +44,7 @@ This example sends an asynchronous HTTP `POST` request containing a `multipart/f
 This example sends a synchronous HTTP `POST` request containing a `application/x-www-form-urlencoded` form with two elements.
 
 ```vbnet
-  Dim cURL As New cURLClient
+  Dim curl As New cURLClient
   Dim form() As String
   form.Append("Test1=TestValue1")
   form.Append("Test2=TestValue2")
@@ -56,7 +56,7 @@ This example sends a synchronous HTTP `POST` request containing a `application/x
 This example sends an asynchronous HTTP `POST` request containing an `application/x-www-form-urlencoded` form with two elements.
 
 ```vbnet
-  Dim cURL As New cURLClient
+  Dim curl As New cURLClient
   Dim form() As String
   form.Append("Test1=TestValue1")
   form.Append("Test2=TestValue2")
