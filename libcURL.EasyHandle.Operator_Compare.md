@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|OtherEasy|`EasyHandle`|The `EasyHandle` to be compared to.|
+|OtherEasy|`EasyHandle`|The `EasyHandle` being compared to `Self`.|
 
 ##Return value
 |Value|Meaning|
