@@ -15,7 +15,27 @@ The number of bytes **actually** copied, or `0` to indicate the end of the strea
 ##Notes
 This event handles the [CURLOPT_READFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_READFUNCTION.html) callback. It is raised by [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback). This event means that the upload stream requires additional data.
 
-Fill the passed `MemoryBlock` with the next chunk of data. The `Size` of the `MemoryBlock` indicates the **maximum** amount of data requested.  
+Fill the passed `MemoryBlock` with the next chunk of data. The `Size` of the `MemoryBlock` indicates the **maximum** amount of data requested.
+
+##A neat trick
+On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically read uploaded data from. For example:
+```vbnet
+Function UploadFromFile(URL As String, SourceFile As FolderItem) As Boolean
+  #If TargetWin32 Then
+    Raise False
+  #endif
+  
+  Dim curl As New libcURL.EasyHandle
+  Dim filestream As BinaryStream = BinaryStream.Open(SourceFile)
+  Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
+  If Not c.SetOption(libcURL.Opts.READDATA, fstream) Then Break
+  If Not c.SetOption(libcURL.Opts.READFUNCTION, Nil) Then Break
+  If Not c.Perform(URL) Then Break
+  out.Close
+  Return True
+End Function
+```
+Attempting to do this under Win32 will cause libcURL to crash hard.
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlRead)
