@@ -16,6 +16,8 @@
 Return `True` to **abort** the transfer.
 
 ##Notes
+This event handles either the [CURLOPT_XFERINFOFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_XFERINFOFUNCTION) (libcURL 7.32.0 and newer) or the [CURLOPT_PROGRESSFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_PROGRESSFUNCTION) callbacks.
+
 This event will be raised at a varying but frequent interval.
 
 ##See also
