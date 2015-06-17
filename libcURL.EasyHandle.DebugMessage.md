@@ -12,7 +12,7 @@
 |data|String|The debug message.|
 
 ##Notes
-A libcURL debug message of type [MessageType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype). This event is only raised if you set [`Verbose`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)`=True`
+This event handles the [CURLOPT_DEBUGFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_DEBUGFUNCTION.html) callback. A libcURL debug message contained in `data`, being of type [`MessageType`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype), has been emitted. This event is only raised if you set [`Verbose`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)`=True`
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Verbose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)
