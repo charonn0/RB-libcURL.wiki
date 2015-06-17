@@ -22,7 +22,7 @@ End If
 
 `SetOption` accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a TypeMismatchException.
 
-libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These methods will invoke the associated event on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
+libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These methods in turn invoke the associated event on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
 
 **In order to receive downloaded data, you must handle (at least) the `DataAvailable` event.**
 
