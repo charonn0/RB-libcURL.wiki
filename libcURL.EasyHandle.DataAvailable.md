@@ -24,7 +24,7 @@ On Linux and Mac OS X, you may optionally replace this callback with a file poin
 ```vbnet
 Function DownloadToFile(URL As String, ToFile As FolderItem) As Boolean
   #If TargetWin32 Then
-    Raise False
+    Return False
   #endif
   
   Dim curl As New libcURL.EasyHandle
