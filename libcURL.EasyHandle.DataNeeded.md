@@ -28,10 +28,10 @@ Function UploadFromFile(URL As String, SourceFile As FolderItem) As Boolean
   Dim curl As New libcURL.EasyHandle
   Dim filestream As BinaryStream = BinaryStream.Open(SourceFile)
   Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
-  If Not c.SetOption(libcURL.Opts.READDATA, fstream) Then Break
-  If Not c.SetOption(libcURL.Opts.READFUNCTION, Nil) Then Break
-  If Not c.Perform(URL) Then Break
-  out.Close
+  If Not curl.SetOption(libcURL.Opts.READDATA, fstream) Then Break
+  If Not curl.SetOption(libcURL.Opts.READFUNCTION, Nil) Then Break
+  If Not curl.Perform(URL) Then Break
+  filestream.Close
   Return True
 End Function
 ```
