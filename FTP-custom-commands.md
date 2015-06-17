@@ -23,7 +23,6 @@ This example deletes a file from a FTP server. This is accomplished by telling l
   Dim cmds As New libcURL.ListPtr
   Call cmds.Append("DELE " + RemoteFile)
   Call curl.SetOption(libcURL.Opts.POSTQUOTE, cmds)
-  Call curl.SetOption(libcURL.Opts.NOBODY, True)
   If Not curl.Head(Server) Then ' HEAD a directory = CWD directory
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
