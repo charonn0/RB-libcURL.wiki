@@ -31,7 +31,7 @@ Function DownloadToFile(URL As String, ToFile As FolderItem) As Boolean
   Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
   If Not curl.SetOption(libcURL.Opts.WRITEDATA, fstream) Then Break
   If Not curl.SetOption(libcURL.Opts.WRITEFUNCTION, Nil) Then Break
-  If Not curl.Perform(URL) Then Break
+  If Not curl.Perform(URL) Then MsgBox(libcURL.FormatError(curl.LastError))
   filestream.Close
   Return True
 End Function
