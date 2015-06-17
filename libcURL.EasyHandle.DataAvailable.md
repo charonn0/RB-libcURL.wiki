@@ -26,16 +26,16 @@ Function DownloadToFile(URL As String, ToFile As FolderItem) As Boolean
   #If TargetWin32 Then
     Return False
   #endif
-  
   Dim curl As New libcURL.EasyHandle
   Dim filestream As BinaryStream = BinaryStream.Create(ToFile)
   Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
-  If Not c.SetOption(libcURL.Opts.WRITEDATA, fstream) Then Break
-  If Not c.SetOption(libcURL.Opts.WRITEFUNCTION, Nil) Then Break
-  If Not c.Perform(URL) Then Break
-  out.Close
+  If Not curl.SetOption(libcURL.Opts.WRITEDATA, fstream) Then Break
+  If Not curl.SetOption(libcURL.Opts.WRITEFUNCTION, Nil) Then Break
+  If Not curl.Perform(URL) Then Break
+  filestream.Close
   Return True
 End Function
+
 ```
 Attempting to do this under Win32 will cause libcURL to crash hard.
 
