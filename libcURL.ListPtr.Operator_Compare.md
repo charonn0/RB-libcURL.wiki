@@ -8,13 +8,13 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|OtherList|`ListPtr`|The `ListPtr` to be compared against.|
+|OtherList|`ListPtr`|The `ListPtr` that is being compared to `Self`.|
 
 ##Return value
 |Value|Meaning|
 |-----|-------|
-|`zero`|Self and `OtherList` refer to the same handle|
-|`non-zero`|Self and `OtherList` refer to different lists|
+|`zero`|`Self` and `OtherList` refer to the same list|
+|`non-zero`|`Self` and `OtherList` refer to different lists|
 
 ##Notes
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ListPtr`. 
