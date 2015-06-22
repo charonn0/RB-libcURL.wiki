@@ -11,3 +11,4 @@ The timeout in seconds for the entire transfer, including time spent establishin
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ConnectionTimeOut](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeOut)
+* [CURLOPT_TIMEOUT](http://curl.haxx.se/libcurl/c/CURLOPT_TIMEOUT.html) in the libcURL documentation.
