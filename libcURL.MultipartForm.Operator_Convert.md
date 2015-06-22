@@ -13,6 +13,7 @@
 ##Notes
 This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion from a `Dictionary` into a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
 
+##Example syntax
 ```vbnet
  Dim Form As New Dictionary
  Form.Value("Hello") = "world!"
