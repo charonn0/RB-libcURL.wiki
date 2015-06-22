@@ -14,10 +14,12 @@
 |Value|Meaning|
 |-----|-------|
 |`zero`|Self and `OtherList` refer to the same handle|
-|`non-zero`|Self and `OtherList` refer to different handles|
+|`non-zero`|Self and `OtherList` refer to different lists|
 
 ##Notes
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ListPtr`. 
+
+Empty lists are equal to one another, but not to Nil.
 
 ##See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
