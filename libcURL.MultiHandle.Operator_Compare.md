@@ -8,13 +8,13 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|OtherMulti|`MultiHandle`|The `MultiHandle` to be compared against.|
+|OtherMulti|`MultiHandle`|The `MultiHandle` being compared to `Self`.|
 
 ##Return value
 |Value|Meaning|
 |-----|-------|
-|`0`  |Self and `OtherMulti` refer to the same handle|
-|`1` or `-1`|Self and `OtherMulti` refer to different handles|
+|`Zero`|`Self` and `OtherMulti` refer to the same handle|
+|`Non-zero`|`Self` and `OtherMulti` refer to different handles|
 
 ##Notes
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MultiHandle`. 
