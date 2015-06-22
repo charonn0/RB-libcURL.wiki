@@ -6,9 +6,9 @@
 ```
 
 ##Notes
-This property does not control whether libcURL uses SSL, merely how SSL certificates are handled if encountered. 
+This property controls whether libcURL validates SSL certificates before establishing the connection.
 
-If set to `True`, libcURL will validate all SSL certificates using the [`CA_ListFile`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile); if `CA_ListFile` is not set then all SSL connections will fail.
+If set to `True`, libcURL will verify that certificates are both valid for the server and signed by an authority listed in [`CA_ListFile`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile); if `CA_ListFile` is not set then all SSL connections will fail.
 
 If set to `False` then libcURL will not verify SSL certificates.
 
