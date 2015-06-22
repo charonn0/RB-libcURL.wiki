@@ -25,4 +25,4 @@ In addition, this class provides read and write access to certain libcURL variab
 * [Flags](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Flags)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
-
+* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
