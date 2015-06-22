@@ -10,3 +10,4 @@ The connection timeout in seconds. libcURL will abort the attempt if no connecti
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[TimeOut](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.TimeOut)
+* [CURLOPT_CONNECTTIMEOUT](http://curl.haxx.se/libcurl/c/CURLOPT_CONNECTTIMEOUT.html) in the libcURL documentation.
