@@ -64,6 +64,7 @@ libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s
 
 ##Properties
 * [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
+* [ConnectionTimeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)
 * [ConnectionType As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
 * [CookieJar As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieJar)
 * [FailOnServerError As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError)
