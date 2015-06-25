@@ -10,3 +10,6 @@ A serialized representation of the form.
 
 ##Notes
 Serializes the form structure into a multipart/form-data string. The serialized form may be used with other HTTP libraries, including the built-in HTTPSocket.
+
+##See also
+* [curl_formget](http://curl.haxx.se/libcurl/c/curl_formget.html) in the libcURL documentation.
