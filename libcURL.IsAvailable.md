@@ -9,7 +9,7 @@
 Returns `True` if libcURL is available at runtime. If libcURL (or a library it depends upon) is not available or does not meet the minimum version then this method returns `False`.
 
 ##Minimum version
-The minimum supported version of libcURL is [7.15.2](http://curl.haxx.se/mail/archive-2006-02/0081.html). Versions prior to 7.21.7 will function with degraded features, but versions prior to 7.15.2 will not function properly at all. 
+The minimum supported version of libcURL is [7.15.2](http://curl.haxx.se/mail/archive-2006-02/0081.html); the recommended minimum version is [7.21.7](http://curl.haxx.se/mail/lib-2011-06/0155.html). Versions prior to 7.21.7 will function with degraded features, but versions prior to 7.15.2 will not function properly at all. 
 
 Features known to have been introduced after 7.15.2 are protected by calls to [libcURL.Version.IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast); a failed version check will raise an exception with error number `libcURL.Errors.FEATURE_UNAVAILABLE` when the feature is first accessed.
 
