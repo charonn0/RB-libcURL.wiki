@@ -12,6 +12,7 @@ Set this to [`libcURL.Default_CA_File`](https://github.com/charonn0/RB-libcURL/w
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
 * [CURLOPT_CAINFO](http://curl.haxx.se/libcurl/c/CURLOPT_CAINFO.html) in the libcURL documentation.
 * [CURLOPT_CAPATH](http://curl.haxx.se/libcurl/c/CURLOPT_CAPATH.html) in the libcURL documentation.
 
