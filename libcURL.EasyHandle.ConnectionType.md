@@ -6,14 +6,14 @@
 ```
 
 ##Notes
-By default, libcURL will decide when to use SSL based on the URL. Use this property enable, disable, or force the use of SSL.
+By default, libcURL will decide when to use SSL based on the URL. Use this property enable, disable, or force the use of SSL. Set this to one of the `libcURL.Opts.USE_SSL_*` constants
 
 |Connection type|Comment|
 |---------------|-------|
-|`CURLUSESSL_NONE`|Let libcURL decide (default)|
-|`CURLUSESSL_TRY`|Attempt using SSL, proceed without it if unavailable|
-|`CURLUSESSL_CONTROL`|Force FTP control connections to use SSL|
-|`CURLUSESSL_ALL`|Force all connections to use SSL|
+|`USE_SSL_NONE`|Let libcURL decide (default)|
+|`USE_SSL_TRY`|Attempt using SSL, proceed without it if unavailable|
+|`USE_SSL_CONTROL`|Force FTP control connections to use SSL|
+|`USE_SSL_ALL`|Force all connections to use SSL|
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
