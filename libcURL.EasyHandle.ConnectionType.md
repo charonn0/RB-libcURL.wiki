@@ -6,7 +6,7 @@
 ```
 
 ##Notes
-By default, libcURL will decide when to use SSL based on the URL. Use this property enable, disable, or force the use of SSL. Set this to one of the `libcURL.Opts.USE_SSL_*` constants
+By default, libcURL will decide when to use SSL based on the URL. Use this property attempt or force the use of SSL. Set this to one of the `libcURL.Opts.USE_SSL_*` constants
 
 |Connection type|Comment|
 |---------------|-------|
