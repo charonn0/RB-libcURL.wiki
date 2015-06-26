@@ -2,20 +2,21 @@
 
 ##Event Signature
 ```vbnet
- Event Function DataNeeded(Buffer As MemoryBlock) As Integer
+ Event Function DataNeeded(Buffer As MemoryBlock, MaxLength As Integer) As Integer
 ```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Buffer|MemoryBlock|A fixed-size buffer into which uploaded data should be copied.|
+|Buffer|MemoryBlock|A buffer into which uploaded data should be copied.|
+|MaxLength|Integer|The **maximum** number of bytes requested.|
 
 ##Return value
-The number of bytes **actually** copied, or `0` to indicate the end of the stream. You may also return `CURL_READFUNC_ABORT` or `CURL_READFUNC_PAUSE` to abort or pause the transfer, respectively.
+The number of bytes **actually** copied, or `0` to indicate the end of the stream. You may also return `CURL_READFUNC_ABORT` or `CURL_READFUNC_PAUSE` to abort or pause the transfer, respectively. If you abort or pause the transfer then any data copied to the buffer will be ignored.
 
 ##Notes
 This event handles the [CURLOPT_READFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_READFUNCTION.html) callback. It is raised by [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback). This event means that the upload stream requires additional data.
 
-Fill the passed `MemoryBlock` with the next chunk of data. The `Size` of the `MemoryBlock` indicates the **maximum** amount of data requested.
+Fill the passed `MemoryBlock` with no more than `MaxLength` bytes of data.
 
 ##A neat trick
 On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically read uploaded data from. For example:
