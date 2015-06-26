@@ -2,13 +2,13 @@
 
 ##Event Signature
 ```vbnet
- Event Function DataAvailable(NewData As String) As Integer
+ Event Function DataAvailable(NewData As MemoryBlock) As Integer
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|NewData|String|The data that is available.|
+|NewData|MemoryBlock|The data that is available.|
 
 ##Return value
 The number of bytes successfully consumed which should be equal to the number of bytes provided. You may also return `CURL_WRITEFUNC_PAUSE` to consume _no_ data and pause the download.
