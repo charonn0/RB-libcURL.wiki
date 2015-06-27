@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This class implements the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html).
+This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html).
 
 Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.
 
@@ -22,9 +22,7 @@ End If
 
 `SetOption` accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a TypeMismatchException.
 
-libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
-
-**In order to receive downloaded data, you must handle (at least) the `DataAvailable` event.**
+During a transfer, libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
 
 ##Event Definitions
 * [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CreateSocket)
