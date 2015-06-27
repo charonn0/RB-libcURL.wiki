@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This class implements the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). 
+This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). 
 
 `EasyHandles` that are added to a `ShareHandle` instance may share SSL session data, DNS caches, and/or HTTP cookies. By default nothing is shared.
 
