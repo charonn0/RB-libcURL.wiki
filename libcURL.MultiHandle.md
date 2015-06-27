@@ -7,7 +7,7 @@
 ```
 
 ##Notes
-This class implements the [curl_multi API](http://curl.haxx.se/libcurl/c/libcurl-multi.html). A curl_multi "stack" can manage one or more
+This class wraps the [curl_multi API](http://curl.haxx.se/libcurl/c/libcurl-multi.html). A curl_multi "stack" can manage one or more
 [`EasyHandles`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle). Once all desired `EasyHandles` have been added, you may call `MultiHandle.Perform` (instead of `EasyHandle.Perform`) to begin the transfer(s).
 
 Calling `MultiHandle.Perform` will activate a timer which calls `curl_multi_perform` on the multistack until
