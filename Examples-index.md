@@ -25,3 +25,21 @@
 * Creating a form from a Dictionary
 * Adding a form element
 * Using forms
+
+
+***
+##Create an EasyHandle
+```vbnet
+   Dim curleasy As New libcURL.EasyHandle
+```
+##Duplicate an EasyHandle
+```vbnet
+   Dim dupeasy As New libcURL.EasyHandle(srcEasyHandle)
+```
+
+
+##Set an option
+```vbnet
+   Dim curleasy As New libcURL.EasyHandle
+   If Not curleasy.SetOption(OptionNumber, OptionValue)
+```
