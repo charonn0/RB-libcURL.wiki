@@ -16,7 +16,7 @@ The number of bytes **actually** copied, or `0` to indicate the end of the strea
 ##Notes
 This event handles the [CURLOPT_READFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_READFUNCTION.html) callback. It is raised by [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback). This event means that the upload stream requires additional data.
 
-Fill the `Buffer` with _no more than_ `MaxLength` bytes of data, and return the _actual_ number of bytes provided.
+Fill the `Buffer` with _no more_ than `MaxLength` bytes of data, and return the _actual_ number of bytes provided.
 
 ##A neat trick
 On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically read uploaded data from. For example:
