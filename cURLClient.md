@@ -7,7 +7,13 @@
 ```
 
 ##Notes
-This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods ([`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get), [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put), [`Head`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head), or [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post); for upload, download, headers-only, and HTTP forms respectively.)
+This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
+* [`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get) for downloading
+* [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put) for uploading
+* [`Head`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head) for a headers-only operation
+* [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post) for submitting HTTP forms
+
+The names of these methods are borrowed from HTTP but do not imply HTTP as the protocol (except Post.) 
 
 This class can perform both [**synchronous** and **asynchronous**](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) transfers, depending on which version of a method is called: synchronous versions return a Boolean indicating success; asynchronous versions do not return a value.
 
