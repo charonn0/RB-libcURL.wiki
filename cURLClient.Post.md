@@ -33,6 +33,7 @@ To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VAL
 To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
 
 ##See also
+* [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [cURLClient.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetFormData)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head)
