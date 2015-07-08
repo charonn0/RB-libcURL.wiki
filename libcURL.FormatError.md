@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function FormatError(cURLErrorNumber As Integer) As String
+ Protected Function FormatError(cURLErrorNumber As Integer, Encoding As TextEncoding = Nil) As String
 ```
 
 ##Return value
@@ -12,9 +12,10 @@ Returns a human-readable message for the `cURLErrorNumber`.
 |Name|Type|Comment|
 |----|----|-------|
 |cURLErrorNumber|Integer|The error number to format|
+|Encoding|TextEncoding|Optional. If specified, the encoding that the message should be converted into.|
 
 ##Notes
-Pass a libcURL error number, returns the error message for that error number.
+Pass a libcURL error number, returns the error message for that error number. If a `TextEncoding` is specified, the message is converted into that encoding; otherwise, the message is encoded using ASCII.
 
 ##See also:
 * [`FormatMultiError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError) 
