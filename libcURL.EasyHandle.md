@@ -36,6 +36,7 @@ During a transfer, libcURL will communicate through the `EasyHandle` by invoking
 * [SSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInit)
 
 ##Methods
+* [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
