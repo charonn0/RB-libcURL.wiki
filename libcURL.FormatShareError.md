@@ -2,15 +2,16 @@
 
 ##Method Signature
 ```vbnet
- Protected Function FormatShareError(cURLShareError As Integer) As String
+ Protected Function FormatShareError(cURLShareError As Integer, Encoding As TextEncoding = Nil) As String
 ```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |cURLShareError|Integer|The error number to format|
+|Encoding|TextEncoding|Optional. If specified, the encoding that the message should be converted into.|
 
 ##Notes
-Pass a libcURL share interface error number, returns the error message for that error number.
+Pass a libcURL share interface error number, returns the error message for that error number. If a `TextEncoding` is specified, the message is converted into that encoding; otherwise, the message is encoded using ASCII.
 
 ##See also:
 * [`FormatError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError) 
