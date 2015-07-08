@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).SetFormData
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SetFormData
 
 ##Method Signatures
 ```vbnet
@@ -23,7 +23,7 @@ To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VAL
 To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
 The `FormData` array contains `NAME=VALUE` strings comprising HTML form elements. The form will be encoded as `application/x-www-form-urlencoded`.
 
-Call [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).[ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.ClearFormData) to clear the form before reusing the `cURLManager`.
+Call [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) to clear the form before reusing the `cURLManager`.
 
 ##See also
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
