@@ -34,7 +34,7 @@ To encode the form using `application/x-www-form-urlencoded`, pass an array of U
 
 ##See also
 * [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
-* [cURLClient.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetFormData)
+* [EasyHandle.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/llibcURL.EasyHandle.SetFormData)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head)
 * [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
