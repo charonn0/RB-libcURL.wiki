@@ -1,4 +1,5 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Get
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Get ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get))
+
 
 ##Method Signature
 ```vbnet
@@ -19,6 +20,8 @@
 Returns a `MemoryBlock` containing any downloaded data.
 
 ##Notes
+This method has been deprecated in favor of [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get).
+
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
