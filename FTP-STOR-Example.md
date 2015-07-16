@@ -6,10 +6,11 @@ Dim curl As New cURLClient
 Dim file As FolderItem = GetOpenFolderItem("")
 Dim upload As BinaryStream = BinaryStream.Open(file)
 If curl.Put("ftp://User:Pass@ftp.example.com/bin/" + file.Name, upload) Then
-    MsgBox("Upload complete.")
+  MsgBox("Upload complete.")
 Else
   MsgBox(libcURL.FormatError(curl.LastError))
 End If
+upload.Close
 ```
 
 ##Upload a directory tree
