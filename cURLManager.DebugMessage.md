@@ -11,5 +11,5 @@
 |data|String|The debug message.|
 
 ##Notes
-This event is raised only while running in the debugger.
+This event is raised only if [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Verbose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose) is `True`.
 
