@@ -20,10 +20,9 @@
 ##Notes
 To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
 
-To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
-The `FormData` array contains `NAME=VALUE` strings comprising HTML form elements. The form will be encoded as `application/x-www-form-urlencoded`.
+To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements. The form will be encoded as `application/x-www-form-urlencoded`.
 
-Call [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) to clear the form before reusing the `cURLManager`.
+Call [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) to clear the form before reusing the `EasyHandle`.
 
 ##See also
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
