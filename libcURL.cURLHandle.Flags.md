@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
-  Protected Function Flags() As Integer
+  Function Flags() As Integer
 ```
 
 ##Notes
