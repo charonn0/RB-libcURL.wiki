@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Private Function _curlRead(char As Ptr, size As Integer, nmemb As Integer, UserData As Integer) As Integer
+ Private Function _curlRead(char As Ptr, size As Integer, nmemb As Integer) As Integer
 ```
 
 ##Notes
