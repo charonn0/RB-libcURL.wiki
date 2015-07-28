@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Offset|Integer|The distance, in bytes, from the origin.|
+|Offset|Integer|The distance, in bytes, from the `Origin`.|
 |Origin|Integer|The point in the stream that `Offset` is relative to (See notes.)|
 
 ##Return value
