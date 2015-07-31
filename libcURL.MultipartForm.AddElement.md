@@ -18,7 +18,7 @@
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
 |Value|FolderItem|A file to encode in the form|
-|ContentType|String|Optional. The Content-Type of the file.|
+|ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 
 ##Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
