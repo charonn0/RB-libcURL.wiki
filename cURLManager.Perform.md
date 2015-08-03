@@ -20,5 +20,5 @@ The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-As
 Adds the `EasyItem` to the `MultiItem` and then calls `MultiItem.Perform`. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
 
 `ReadFrom` and/or `WriteTo` may be Nil. Beware that the status of being `Nil` has important implications for these streams:
-* If `WriteTo` is `Nil` and data is received then this data may be retrieved using [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData) after the transfer completes.
+* If `WriteTo` is `Nil` and data is received then this data will be buffered in memory, and may be retrieved by calling [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData) after the transfer completes.
 * If `ReadFrom` is `Nil` and data is requested then the transfer will be [**aborted**](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEABORTEDBYCALLBACK).
