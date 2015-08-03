@@ -9,8 +9,11 @@
 |----|----|-------|
 |Mask|Integer|Optional. A `CURLPAUSE_*` constant that controls whether uploads and/or downloads are paused.|
 
+##Return value
+If the operation succeeded this method returns `True`. If it returns `False` the operation failed and the curl error number is stored in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
+
 ##Notes
-Pauses a transfer's upload and/or download operation. If no error, returns _True_.
+Pauses a transfer's upload and/or download operation.
 
 ##See also
 * [Resume](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Resume)
