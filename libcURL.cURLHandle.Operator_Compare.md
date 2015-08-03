@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Function Operator_Compare(OtherHandle As cURLHandle) As Integer
+ Protected Function Operator_Compare(OtherHandle As cURLHandle) As Integer
 ```
 
 ##Parameters
