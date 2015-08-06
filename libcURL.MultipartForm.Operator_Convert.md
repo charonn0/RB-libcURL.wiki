@@ -20,3 +20,7 @@ This method [overloads the conversion operator](http://docs.xojo.com/index.php/O
  Form.Value("File") = SomeFolderItem
  Dim curlform As libcURL.MultipartForm = Form ' convert
 ```
+```vbnet
+' Using a paramarray of Pairs to construct a Dictionary which is then converted into a MultipartForm
+Dim m As libcURL.MultipartForm = New Dictionary("name":"Bob", "upload":SpecialFolder.Desktop.Child("foo.bin"))
+```
