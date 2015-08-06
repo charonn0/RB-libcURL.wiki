@@ -15,5 +15,11 @@ To generate an updated Mozilla CA file use one of these two scripts:
 * [VBScript](https://github.com/bagder/curl/blob/master/lib/mk-ca-bundle.vbs)
 * [Perl](https://github.com/bagder/curl/blob/master/lib/mk-ca-bundle.pl)
 
+##Example
+```vbnet
+ Dim curl As New libcURL.EasyHandle
+ curl.CA_ListFile = libcURL.Default_CA_File
+```
+
 ##See also:
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
