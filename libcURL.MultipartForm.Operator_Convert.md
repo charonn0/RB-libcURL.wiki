@@ -16,11 +16,11 @@ This method [overloads the conversion operator](http://docs.xojo.com/index.php/O
 ##Example syntax
 ```vbnet
  Dim Form As New Dictionary
- Form.Value("Hello") = "world!"
+ Form.Value("name") = "Bob"
  Form.Value("File") = SomeFolderItem
  Dim curlform As libcURL.MultipartForm = Form ' convert
 ```
 ```vbnet
 ' Using a paramarray of Pairs to construct a Dictionary which is then converted into a MultipartForm
-Dim m As libcURL.MultipartForm = New Dictionary("name":"Bob", "upload":SpecialFolder.Desktop.Child("foo.bin"))
+Dim m As libcURL.MultipartForm = New Dictionary("name":"Bob", "File":SomeFolderItem)
 ```
