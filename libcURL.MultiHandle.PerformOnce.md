@@ -16,5 +16,22 @@ Unlike [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Multi
 
 If the stack is not being processed, begins processing the stack. If the stack is already being processed, raises an **IllegalLockingException**.
 
+##Example
+```vbnet
+  Dim curl As New libcURL.EasyHandle
+  curl.URL = "http://www.example.com/"
+  ' this event must be handled in order to receive downloaded data
+  AddHandler curl.DataAvailable, AddressOf DataAvailableHandler 
+
+  Dim multi As New libcURL.MultiHandle  
+  If Not multi.AddItem(curl) Then
+    MsgBox("cURL error: " + libcURL.FormatMultiError(multi.LastError))
+  End If
+  
+  Do Until Not multi.PerformOnce() ' do a little bit of the transfer
+    App.YieldToNextThread
+  Loop
+```
+
 ##See also
 * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
