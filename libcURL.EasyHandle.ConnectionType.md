@@ -15,6 +15,8 @@ By default, libcURL will decide when to use SSL based on the URL. Use this prope
 |`USE_SSL_CONTROL`|`2`|Force FTP control connections to use SSL|
 |`USE_SSL_ALL`|`3`|Force all connections to use SSL|
 
+This property does not control whether libcURL validates SSL certificates. For that, use [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure).
+
 ##Example
 This example sets the EasyHandle to require SSL for all connections:
 ```vbnet
@@ -23,5 +25,5 @@ This example sets the EasyHandle to require SSL for all connections:
 ```
 
 ##See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
 * [CURLOPT_USE_SSL](http://curl.haxx.se/libcurl/c/CURLOPT_USE_SSL.html) in the libcURL documentation.
