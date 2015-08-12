@@ -8,7 +8,9 @@
 ##Notes
 This property controls whether libcURL validates SSL certificates before establishing the connection. It does not affect whether libcURL will use SSL in the first place (use [ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType) for that).
 
-If set to `True` (the default), libcURL will verify that certificates are both valid for the remote server _and_ signed by an authority listed in [`CA_ListFile`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile); if `CA_ListFile` is not set then all SSL connections will fail.
+If set to `True` (the default), libcURL will verify that certificates are both valid for the remote server _and_ signed by an authority listed in [`CA_ListFile`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile); if `CA_ListFile` is not set then all SSL connections will fail. 
+
+If the remote hostname does not match the hostname on the SSL certificate, then the error code for the transfer will be `CURLE_PEER_FAILED_VERIFICATION`(51). If the certificate is not signed by a trusted certificate authority then the error code will be `CURLE_SSL_CACERT` (60).
 
 If set to `False` then libcURL will not verify SSL certificates when establishing an SSL connection.
 
