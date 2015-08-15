@@ -1,6 +1,6 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Item
 
-##Method Signatures
+##Method Signature
 ```vbnet
  Function Item(Index As Integer) As String
 ```
