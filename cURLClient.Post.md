@@ -23,7 +23,7 @@
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
 
 ##Return value
-The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns a Boolean indicating success.
+The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) versions of this method returns a Boolean indicating success.
 
 ##Notes
 `POST` the passed HTML form via HTTP(S), using either `multipart/form-data` or `application/x-www-form-urlencoded`.
