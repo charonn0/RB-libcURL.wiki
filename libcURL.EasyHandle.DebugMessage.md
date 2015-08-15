@@ -2,7 +2,7 @@
 
 ##Event Signature
 ```vbnet
- Event Sub DebugMessage(MessageType As libcURL.curl_infotype, data As String)
+ Event Sub DebugMessage(MessageType As curl_infotype, Data As String)
 ```
 
 ##Parameters
