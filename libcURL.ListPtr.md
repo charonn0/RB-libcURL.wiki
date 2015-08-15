@@ -26,9 +26,11 @@ You **must** maintain a reference to a `ListPtr` object for the entire duration 
 ##Methods
 * [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Constructor)
+* [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Count)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Destructor)
 * [Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Free)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Handle)
+* [Item](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Item)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert)
