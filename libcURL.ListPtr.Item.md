@@ -11,7 +11,7 @@
 |Index|Integer|The index of the string to get. The first item is at Index `0`|
 
 ##Return value
-The string at `Index`.
+A copy of the string at `Index`.
 
 ##Notes
 If the list does not contain a string at Index, an **OutOfBoundsException** will be raised. If the next link points to an invalid Ptr, a **NilObjectException** will be raised.
@@ -24,4 +24,4 @@ If the list does not contain a string at Index, an **OutOfBoundsException** will
   Next
 ```
 ##See also
-* [ListPtr.Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Compare)
+* [ListPtr.Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Count)
