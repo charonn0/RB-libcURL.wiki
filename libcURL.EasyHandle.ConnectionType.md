@@ -17,6 +17,8 @@ By default, libcURL will decide when to use SSL based on the URL. Use this prope
 
 This property does not control whether libcURL validates SSL certificates. For that, use [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure).
 
+Not all supported protocols can be used with SSL.
+
 ##Example
 This example sets the EasyHandle to require SSL for all connections:
 ```vbnet
