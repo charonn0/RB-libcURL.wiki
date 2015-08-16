@@ -5,8 +5,8 @@
  Function LastError() As Integer
 ```
 
-##Notes
-Gets the most recent libcURL error code for the instance. 
+##Return value
+The most recent [error code](http://curl.haxx.se/libcurl/c/libcurl-errors.html) for the handle.
 
 ##See also
 * [libcURL.FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
