@@ -14,7 +14,7 @@
 A copy of the string at `Index`.
 
 ##Notes
-If the list does not contain a string at Index, an **OutOfBoundsException** will be raised. If the next link points to an invalid Ptr, a **NilObjectException** will be raised.
+If the list does not contain a string at Index (or the list is empty,) an **OutOfBoundsException** will be raised. If the next link points to an invalid Ptr, a **NilObjectException** will be raised.
 
 ##Syntax example
 ```vbnet
