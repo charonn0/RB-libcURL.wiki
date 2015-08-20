@@ -3,8 +3,8 @@
 ##Method Signatures
 ```vbnet
  Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil) As Boolean
- Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil)
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
+ Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil)
  Sub Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil)
 ```
 ##Parameters
