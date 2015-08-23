@@ -63,6 +63,7 @@ During a transfer, libcURL will communicate through the `EasyHandle` by invoking
 * [_curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlWrite)
 
 ##Properties
+* [AutoDisconnect As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect)
 * [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
 * [ConnectionTimeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)
 * [ConnectionType As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
