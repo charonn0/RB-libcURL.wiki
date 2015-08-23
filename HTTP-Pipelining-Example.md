@@ -14,5 +14,6 @@ This example retrieves a web page and an image from the same website. If the ser
   If c.Get("http://www.example.com/logo.png") Then  ' Transfer #2
     logo = Picture.FromData(c.GetDownloadedData)
   End If
-
 ```
+
+To disable pipelining, set [EasyHandle.AutoDisconnect](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect) to `True`.
