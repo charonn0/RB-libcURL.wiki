@@ -38,7 +38,7 @@ Synchronous requests will be performed on the calling thread; asynchronous reque
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform)
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
-* [SetRequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeaders)
+* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
 
 ##Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
