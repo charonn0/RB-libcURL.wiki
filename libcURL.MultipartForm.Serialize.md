@@ -1,12 +1,23 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Serialize
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Function Serialize() As String
+ Function Serialize(WriteTo As Writeable) As Boolean
 ```
 
+##Parameters
+###`Serialize(Writeable)`
+|Name|Type|Comment|
+|----|----|-------|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|The serialized form will be written to this object.|
+
 ##Return value
+###`Serialize()`
 A serialized representation of the form.
+
+###`Serialize(Writeable)`
+If `True` the operation succeeded. Otherwise, check [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for details.
 
 ##Notes
 Serializes the form structure into a multipart/form-data string. The serialized form may be used with other HTTP libraries, including the built-in HTTPSocket.
