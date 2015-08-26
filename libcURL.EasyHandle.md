@@ -51,6 +51,7 @@ During a transfer, libcURL will communicate through the `EasyHandle` by invoking
 * [SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
 * [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
+* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Write)
 * [_curlClose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlClose)
 * [_curlDebug](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlDebug)
