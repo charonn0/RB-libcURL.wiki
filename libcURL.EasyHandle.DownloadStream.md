@@ -1,0 +1,9 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).DownloadStream
+
+##Property Declaration
+```vbnet
+ Dim DownloadStream As Writeable
+```
+
+##Notes
+Sets a `Writeable` object to which all downloaded data will be written. If this property is set (i.e. not Nil) then the [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable) event will not be raised.
