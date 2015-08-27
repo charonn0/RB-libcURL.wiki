@@ -14,3 +14,5 @@
 
 ##Notes
 Subsequent calls to this method will append the headers to the `List` parameter. You must maintain a reference to the `List` until it is no longer in use by libcURL. Pass the `List` reference back to this function when adding subsequent headers.
+
+To clear all headers and free the `List`, pass an empty string as both the `Name` and `Value`.
