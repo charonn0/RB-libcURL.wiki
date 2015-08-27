@@ -8,8 +8,8 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Name|String|The header name|
-|Value|String|The header value. Pass an empty string to clear the header|
+|Name|String|The header name. Pass an empty string to clear all previously set headers|
+|Value|String|The header value. Pass an empty string to clear the named header|
 
 ##Return value
 Returns `True` if the operation succeeded.
