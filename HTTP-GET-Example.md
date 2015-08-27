@@ -10,7 +10,7 @@ Else
 End If
 ```
 ##Asychronous
-This example performs an asynchronous HTTP GET in a console application, and prints the output directly to the screen:
+This example performs an asynchronous HTTP GET in a console application, and prints the output directly to the screen. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet
   Dim curl As New cURLClient
@@ -23,3 +23,4 @@ This example performs an asynchronous HTTP GET in a console application, and pri
     Print("HTTP Status: " + Str(curl.GetStatusCode))
   End If
 ```
+
