@@ -21,7 +21,7 @@ Call curlget.SetOption(libcURL.Opts.HTTPHEADER, headers)
 Call curlget.Perform("http://www.example.com/", 5)
 ```
 
-You **must** maintain a reference to a `ListPtr` object for the entire duration of all associated transfers. If the object is destroyed then the underlying memory allocated by libcURL will also be freed; doing this while libcURL is still using it will lead to failure.
+The memory backing the `ListPtr` is allocated and owned by libcURL, but tied to the lifetime of the `ListPtr` object. Once the `ListPtr` is destroyed the memory is freed: you **must** maintain a reference to a `ListPtr` object for the entire duration of all associated transfers. If the object is destroyed while libcURL is still using the memory then the application will crash hard.
 
 ##Methods
 * [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append)
@@ -36,4 +36,6 @@ You **must** maintain a reference to a `ListPtr` object for the entire duration 
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert)
 
 ##See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
