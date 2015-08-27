@@ -21,3 +21,13 @@ Subsequent calls to this method will append the headers to the `List` parameter.
 If `Name` is `""` (empty string), then any previously set headers will be cleared and this function returns `Nil`. The `List` may then be safely destroyed.
 
 If `List` is not specified then a new `List` is returned.
+
+##Syntax example
+```vbnet
+ Dim curl As New libcURL.EasyHandle
+ Dim headers As libcURL.ListPtr
+ headers = curl.SetRequestHeader("First", "Header") ' set header
+ headers = curl.SetRequestHeader(headers, "Second", "Header") ' append header
+ headers = curl.SetRequestHeader(headers, "ExistingHeader", "") ' clear header by name
+ headers = curl.SetRequestHeader(headers, "", "") ' clear all headers
+```
