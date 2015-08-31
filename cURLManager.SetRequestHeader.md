@@ -16,3 +16,6 @@ Returns `True` if the operation succeeded.
 
 ##Notes
 Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.
+
+##See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
