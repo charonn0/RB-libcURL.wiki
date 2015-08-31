@@ -31,3 +31,6 @@ If `List` is not specified then a new `List` is returned.
  headers = curl.SetRequestHeader(headers, "First", "") ' clear header by name
  headers = curl.SetRequestHeader(headers, "", "") ' clear all headers
 ```
+
+##See also
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
