@@ -28,6 +28,6 @@ If `List` is not specified then a new `List` is returned.
  Dim headers As libcURL.ListPtr
  headers = curl.SetRequestHeader("First", "Header") ' set header
  headers = curl.SetRequestHeader(headers, "Second", "Header") ' append header
- headers = curl.SetRequestHeader(headers, "ExistingHeader", "") ' clear header by name
+ headers = curl.SetRequestHeader(headers, "First", "") ' clear header by name
  headers = curl.SetRequestHeader(headers, "", "") ' clear all headers
 ```
