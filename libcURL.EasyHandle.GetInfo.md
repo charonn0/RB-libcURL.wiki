@@ -22,10 +22,10 @@
 
 ##Return value
 ####`GetInfo(Integer)`
-Returns a Variant suitable to contain the `InfoType` requested. If the `InfoType` is not among the values known by this function, a `TypeMismatchException` will be raised. `Nil` is a legal return value; its meaning varies according to the `InfoType` requested.
+Returns a Variant suitable to contain the `InfoType` requested. If the `InfoType` is not among the values known by this function, a `TypeMismatchException` will be raised. `Nil` is a legal return value; its meaning varies according to the `InfoType` requested. Check [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) if the return value is unexpectedly `Nil`.
 
 ####`GetInfo(Integer, MemoryBlock)`
-Returns `True` on success.
+If the operation succeeded then this function returns `True` and the requested information is copied into the `Buffer`. Otherwise this function returns `False` and the error code is stored in [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
 ##Notes
 Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). This method returns various data about the most recently completed connection (successful or not.) As such, it is not useful to call this method before the first connection attempt.
