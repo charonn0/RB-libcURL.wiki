@@ -10,5 +10,5 @@
 |cURLCode|Integer|A curl_easy error code.|
 
 ##Notes
-An error of type `cURLCode` occurred while attempting the operation.
+The transfer failed due to an error of type [`cURLCode`](http://curl.haxx.se/libcurl/c/libcurl-errors.html).
 
