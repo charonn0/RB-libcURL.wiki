@@ -11,13 +11,13 @@
 
 |Name|Type|Comment|
 |----|----|-------|
-|InfoType|Integer|The type of information being requested.|
+|InfoType|Integer|The [type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info) of information being requested.|
 
 ####`GetInfo(Integer, MemoryBlock)`
 
 |Name|Type|Comment|
 |----|----|-------|
-|InfoType|Integer|The type of information being requested.|
+|InfoType|Integer|The [type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info) of information being requested.|
 |Buffer|MemoryBlock|A buffer which is large enough to contain the information.|
 
 ##Return value
