@@ -22,8 +22,9 @@ If the stack is not being processed, begins processing the stack. If the stack i
 ```vbnet
   Dim curl As New libcURL.EasyHandle
   curl.URL = "http://www.example.com/"
-  ' this event must be handled in order to receive downloaded data
-  AddHandler curl.DataAvailable, AddressOf DataAvailableHandler 
+  Dim output As New MemoryBlock(0)
+  Dim outstream As New BinaryStream(output)
+  curl.DownloadStream = outstream
 
   Dim multi As New libcURL.MultiHandle  
   If Not multi.AddItem(curl) Then
@@ -33,6 +34,11 @@ If the stack is not being processed, begins processing the stack. If the stack i
   Do Until Not multi.PerformOnce() ' do a little bit of the transfer
     App.YieldToNextThread
   Loop
+  outstream.Close
+
+  If curl.LastError <> 0 Then
+    MsgBox("cURL error: " + libcURL.FormatError(curl.LastError))
+  End If
 ```
 
 ##See also
