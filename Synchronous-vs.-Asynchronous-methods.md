@@ -9,7 +9,7 @@ In this project, there are two distinct meanings of "synchronous" method:
 
 A "hard" synchronous method will cause the entire application to block until it returns. In single-threaded console applications, this is just fine; in GUI applications it's an absolute disaster. 
 
-A "soft" synchronous method will run on the Xojo thread that calls it, but will not block the entire application. 
+A "soft" synchronous method will block the Xojo thread that calls it, but will not block the entire application. 
 
 ##Implications
 Most methods of `EasyHandle`, `MultiHandle`, `ShareHandle`, `MultipartForm`, and `ListPtr` are (or should be treated as) "hard" synchronous. For quick operations like setting an option or appending a form element this isn't a problem. For potentially very long operations like downloading a file, however, it is a major concern.
