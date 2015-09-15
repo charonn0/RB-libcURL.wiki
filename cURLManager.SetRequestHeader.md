@@ -12,7 +12,7 @@
 |Value|String|The header value. Pass an empty string to clear the named header|
 
 ##Return value
-Returns `True` if the operation succeeded.
+Returns `True` on success when adding, editing, or removing individual headers. When deleting all headers by passing an empty `Name`, this method returns `False` on success. 
 
 ##Remarks
 Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.
