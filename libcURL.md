@@ -5,7 +5,7 @@
  Module libcURL
 ```
 
-##Notes
+##Remarks
 
 Contains all methods, properties, classes, etc. relating to libcURL.
 

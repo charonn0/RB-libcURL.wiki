@@ -5,7 +5,7 @@
  Dim LocalPort As Integer
 ```
 
-##Notes
+##Remarks
 Sets the local port to be used in the next transfer, or gets the local port used by the previous transfer.
 
 ##See also

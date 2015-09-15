@@ -16,7 +16,7 @@
 ##Return Value
 Return `True` to abort the transfer.
 
-##Notes
+##Remarks
 This event is raised in response to libcURL invoking [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). 
 
 ##See also

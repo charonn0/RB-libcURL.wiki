@@ -5,7 +5,7 @@
  Dim UserAgent As String
 ```
 
-##Notes
+##Remarks
 Sets the User-Agent string used by libcURL for protocols which support that feature.
 
 ##See also

@@ -19,7 +19,7 @@
 ##Return value
 Returns a `MemoryBlock` containing any downloaded data.
 
-##Notes
+##Remarks
 This method has been deprecated in favor of [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) uploads the passed FolderItem using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) The protocol is inferred from the URL; explicitly specify the protocol in the URL to avoid bad guesses. The path part of the URL specifies the remote directory and file name to store the file under. 

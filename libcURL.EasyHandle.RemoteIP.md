@@ -5,7 +5,7 @@
  Dim RemoteIP As String
 ```
 
-##Notes
+##Remarks
 Gets the IP address for the remote host. Prior to the first connection this value will be empty.
 
 ##See also

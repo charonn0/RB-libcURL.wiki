@@ -5,7 +5,7 @@
  Dim UploadMode As Boolean
 ```
 
-##Notes
+##Remarks
 Gets and sets whether the next transfer is an upload operation.
 
 ##See also

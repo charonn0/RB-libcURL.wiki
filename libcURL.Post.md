@@ -20,7 +20,7 @@
 ##Return value
 Returns a `MemoryBlock` containing any downloaded data.
 
-##Notes
+##Remarks
 This method has been deprecated in favor of [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.

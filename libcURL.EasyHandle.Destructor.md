@@ -5,7 +5,7 @@
  Private Sub Destructor()
 ```
 
-##Notes
+##Remarks
 Cleans up the EasyHandle. 
 
 ##See also

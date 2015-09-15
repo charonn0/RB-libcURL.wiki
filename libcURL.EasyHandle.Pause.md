@@ -12,7 +12,7 @@
 ##Return value
 If the operation succeeded this method returns `True`. If it returns `False` the operation failed and the curl error number is stored in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
-##Notes
+##Remarks
 Pauses a transfer's upload and/or download operation.
 
 ##See also

@@ -5,7 +5,7 @@
   Function Flags() As Integer
 ```
 
-##Notes
+##Remarks
 Returns the initialization flags that were passed to the Constructor.
 
 ##See also

@@ -13,7 +13,7 @@
 ##Return value
 Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
-##Notes
+##Remarks
 Calls [curl_multi_remove_handle](http://curl.haxx.se/libcurl/c/curl_multi_remove_handle.html). Pass a EasyHandle that no longer should be managed by the multistack. This method is called automatically before the [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.TransferComplete) event is raised.
 
 ##See also

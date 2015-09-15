@@ -14,7 +14,7 @@
 ##Return value
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns a Boolean indicating success.
 
-##Notes
+##Remarks
 Performs a download using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 

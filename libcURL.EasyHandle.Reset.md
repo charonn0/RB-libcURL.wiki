@@ -5,7 +5,7 @@
  Sub Reset()
 ```
 
-##Notes
+##Remarks
 Resets the EasyHandle to a pristine state. All options that were previously set will be cleared and returned to their default values.
 
 ##See also

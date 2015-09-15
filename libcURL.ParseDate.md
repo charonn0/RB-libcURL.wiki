@@ -14,7 +14,7 @@
 ##Return value
 Returns `True` if the date was parsed, otherwise returns False.
 
-##Notes
+##Remarks
 Parses the passed date string into the referenced Date object. If parsing was successful, returns True and instantiates the passed date reference; else, returns false. Valid for dates between `1 Jan 1970 00:00:00 GMT` and `19 Jan 2038 03:14:07 GMT`.
 
 ##See also

@@ -5,7 +5,7 @@
  Function LastError() As Integer
 ```
 
-##Notes
+##Remarks
 Gets the most recent cURL easy error code for the transfer.
 
 ##See also

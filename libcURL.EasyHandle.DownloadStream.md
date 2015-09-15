@@ -5,7 +5,7 @@
  Dim DownloadStream As Writeable
 ```
 
-##Notes
+##Remarks
 Sets a `Writeable` object to which all downloaded data will be written. If this property is set (i.e. not Nil) then the [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable) event will not be raised. You must explicitly set this property to Nil when finished.
 
 ##See also

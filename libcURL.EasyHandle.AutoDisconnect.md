@@ -4,5 +4,5 @@
  Dim AutoDisconnect As Boolean
 ```
 
-##Notes
+##Remarks
 If `True`, libcURL will close sockets immediately after the transfer completes. The default is `False`, which means libcURL reuse connections when possible.

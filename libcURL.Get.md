@@ -19,7 +19,7 @@
 ##Return value
 Returns a `MemoryBlock` containing any downloaded data.
 
-##Notes
+##Remarks
 This method has been deprecated in favor of [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 

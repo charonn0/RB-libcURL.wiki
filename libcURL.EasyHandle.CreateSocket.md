@@ -10,7 +10,7 @@
 |----|----|-------|
 |Socket|Integer|A libcURL socket descriptor.|
 
-##Notes
+##Remarks
 This event handles the [CURLOPT_SOCKOPTFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SOCKOPTFUNCTION.html) callback. 
 
 This event is raised when libcURL creates a new socket and is about to attempt a connection. The `Socket` parameter is the socket's OS-specific handle. This is the same parameter that will be passed to the [`Disconnected`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Disconnected) event.

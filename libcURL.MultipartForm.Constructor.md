@@ -5,7 +5,7 @@
  Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
 ```
 
-##Notes
+##Remarks
 Initializes libcURL and prepares the object for use.
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised

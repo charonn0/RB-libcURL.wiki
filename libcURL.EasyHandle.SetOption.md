@@ -9,12 +9,12 @@
 |Name|Type|Comment|
 |----|----|-------|
 |OptionNumber|Integer|A cURL option number|
-|NewValue|Variant (see notes)|The new value for the option|
+|NewValue|Variant (see remarks)|The new value for the option|
 
 ##Return value
 If the option was set this method returns `True`. If it returns `False` the option was not set and the curl error number is stored in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
-##Notes
+##Remarks
 Call this method with a curl option number and a value that is acceptable for that option. `SetOption` does not check that a value is valid for a particular option (except Nil,) however it does enforce type safety of the value and will raise an exception if an unsupported type is passed.
 
 `NewValue` may be of one of the following datatypes: 

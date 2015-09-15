@@ -5,7 +5,7 @@
  Dim FailOnServerError As Boolean
 ```
 
-##Notes
+##Remarks
 Gets and sets whether HTTP error codes constitute a failure condition.
 
 ##See also

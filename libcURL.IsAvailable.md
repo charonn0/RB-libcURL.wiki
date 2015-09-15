@@ -5,7 +5,7 @@
  Protected Function IsAvailable() As Boolean
 ```
 
-##Notes
+##Remarks
 Returns `True` if zlib is available at runtime. 
 
 ##See also

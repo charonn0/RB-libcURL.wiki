@@ -14,7 +14,7 @@
 ##Return value
 An ordered array of strings
 
-##Notes
+##Remarks
 This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a string array and a `ListPtr`. 
 
 String elements are _copied_ from the source to the destination. When converting from a string array the ListPtr will be emptied first.

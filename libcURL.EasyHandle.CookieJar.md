@@ -5,7 +5,7 @@
  Dim CookieJar As FolderItem
 ```
 
-##Notes
+##Remarks
 Gets and sets the local file to be used as cookie storage. If the file already exists then libcURL will read the cookies within and use them in subsequent transfers. New or altered cookies will be written back to the file only *after* the EasyHandle is destroyed; if the file does not exist it will be created.
 
 If this property is set to `Nil` (default) then libcURL will not use cookies.

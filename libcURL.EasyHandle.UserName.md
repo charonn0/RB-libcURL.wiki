@@ -5,7 +5,7 @@
  Dim UserName As String
 ```
 
-##Notes
+##Remarks
 Gets and sets the username for protocols which allow or require login.
 
 ##See also

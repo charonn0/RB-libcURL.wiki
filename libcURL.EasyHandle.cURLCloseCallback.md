@@ -5,7 +5,7 @@
  Private Delegate Function cURLCloseCallback(UserData As Integer, cURLSocket As Integer) As Integer
 ```
 
-##Notes
+##Remarks
 Used in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) to set callback functions.
 
 ##Implemented by

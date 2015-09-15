@@ -6,7 +6,7 @@
  Inherits libcURL.cURLHandle
 ```
 
-##Notes
+##Remarks
 This class represents a linked list of form elements that are managed by libcURL.
 Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement) method to add an element to the form. Form elements may be either strings or folderitems (for uploading)
 

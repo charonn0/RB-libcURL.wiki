@@ -5,5 +5,5 @@
  Sub Close()
 ```
 
-##Notes
+##Remarks
 Explicitly closes all libcURL handles associated with the cURLManager instance. Automatically called by the Destructor.

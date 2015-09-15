@@ -15,5 +15,5 @@
 ##Return value
 Return `True` to **abort** the transfer.
 
-##Notes
+##Remarks
 This event may be raised at a varying but frequent interval.

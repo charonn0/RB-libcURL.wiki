@@ -5,7 +5,7 @@
  Private Sub Destructor()
 ```
 
-##Notes
+##Remarks
 Frees all memory associated with the MultipartForm object and cleans up libcURL.
 
 ##See also

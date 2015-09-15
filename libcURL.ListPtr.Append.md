@@ -13,7 +13,7 @@
 ##Return value
 Returns `True` if the operation succeeded. This method does not update [`LastError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
-##Notes
+##Remarks
 Adds a string to the list of strings. For example, the HTTP header `Connection: close` would be added like this:
 ```vbnet
    Dim lst As New libcURL.ListPtr

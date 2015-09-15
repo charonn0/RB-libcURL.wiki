@@ -14,7 +14,7 @@
 ##Return value
 Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
-##Notes
+##Remarks
 Calls [curl_multi_setopt](http://curl.haxx.se/libcurl/c/curl_multi_setopt.html). 
 
 `SetOption` accepts a Variant as the option value, but only Booleans, Integers, Ptrs, Strings and MemoryBlocks should be used. 

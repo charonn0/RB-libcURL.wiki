@@ -14,7 +14,7 @@ Returns a human-readable message for the `cURLErrorNumber`.
 |cURLErrorNumber|Integer|The error number to format|
 |Encoding|TextEncoding|Optional. If specified, the encoding that the message should be converted into.|
 
-##Notes
+##Remarks
 Pass a libcURL error number, returns the error message for that error number. If a `TextEncoding` is specified, the message is converted into that encoding; otherwise, the message is encoded using ASCII.
 
 ##See also:

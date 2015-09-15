@@ -8,5 +8,5 @@
 ##Return value
 Returns the pointer value of the first element in the list. If the list is empty this value will be `0`.
 
-##Notes
+##Remarks
 This value can be passed directly to libCURL.

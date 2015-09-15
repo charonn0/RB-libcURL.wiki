@@ -5,7 +5,7 @@
  Public Module libcURL.Version
 ```
 
-##Notes
+##Remarks
 
 Contains methods, properties, etc. for querying the installed version of libcURL.
 

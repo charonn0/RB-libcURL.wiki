@@ -5,7 +5,7 @@
  Protected Shared Sub InitCallbacks(Sender As libcURL.EasyHandle)
 ```
 
-##Notes
+##Remarks
 Sets up all callback methods for the passed instance.
 
 ##See also

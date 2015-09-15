@@ -5,7 +5,7 @@
  Event Function SSLInit(SSLCTX As Ptr) As Integer
 ```
 
-##Notes
+##Remarks
 **This event should not be handled.** See: [Issue #3](https://github.com/charonn0/RB-libcURL/issues/3)
 
 ##See also

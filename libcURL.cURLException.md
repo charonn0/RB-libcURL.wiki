@@ -6,7 +6,7 @@
  Inherits RuntimeException
 ```
 
-##Notes
+##Remarks
 This exception type will be raised if a required libcURL function call returns an error code. The `ErrorNumber` and `Message` properties will contain the error code and a message for that code, respectively.
 
 ##Methods

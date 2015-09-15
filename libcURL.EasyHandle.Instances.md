@@ -5,7 +5,7 @@
  Private Shared Instances As Dictionary
 ```
 
-##Notes
+##Remarks
 Stores [WeakRefs](http://docs.xojo.com/index.php/WeakRef) to instances of `EasyHandle`, keyed to their handle value. Callback functions use this [`Dictionary`](http://docs.xojo.com/index.php/Dictionary) to locate the instance on which to raise callback events. 
 
 ##See also

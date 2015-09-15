@@ -4,5 +4,5 @@
 ```vbnet
  Private Sub Destructor() 
 ```
-##Notes
+##Remarks
 Calls [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Close) method, then cleans up the share.

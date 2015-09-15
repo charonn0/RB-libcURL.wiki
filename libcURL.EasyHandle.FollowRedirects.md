@@ -5,7 +5,7 @@
  Dim FollowRedirects As Boolean
 ```
 
-##Notes
+##Remarks
 Gets and sets whether libcURL will follow HTTP redirection.
 
 ##See also

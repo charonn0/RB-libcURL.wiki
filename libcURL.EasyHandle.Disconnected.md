@@ -9,7 +9,7 @@
 |----|----|-------|
 |Socket|Integer|A unique value corresponding to an internal libcURL socket descriptor.|
 
-##Notes
+##Remarks
 This event handles the [CURLOPT_CLOSESOCKETFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_CLOSESOCKETFUNCTION.html) callback. 
 
 This event means that a socket created by libcURL has disconnected. For multi-connection protocols like FTP, this may not mean that the session has ended. This event will be raised one or more times during a transfer, depending on the protocol and the semantics of the request.

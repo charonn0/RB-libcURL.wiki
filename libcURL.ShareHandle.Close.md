@@ -5,7 +5,7 @@
  Sub Close()
 ```
 
-##Notes
+##Remarks
 Removes all remaining `EasyHandles` from the share, and then destroys the share.
 
 ##See also

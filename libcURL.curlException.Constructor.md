@@ -9,5 +9,5 @@
 |----|----|-------|
 |ErrantItem|[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)|A subclass of `cURLHandle`.|
 
-##Notes
+##Remarks
 Constructs a cURLException for the `ErrantItem`. 

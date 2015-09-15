@@ -10,7 +10,7 @@
 |BytesRead|Integer|The total number of bytes downloaded during the transfer.|
 |BytesWritten|Integer|The total number of bytes uploaded during the transfer.|
 
-##Notes
+##Remarks
 The transfer operation has completed without a client-side error (e.g. invalid upload stream.) If the transfer was configured to [fail on server errors](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError) (e.g. 404 Not Found) then this event also implies that the server successfully fulfilled the request.
 
 ##See also

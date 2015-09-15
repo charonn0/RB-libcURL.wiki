@@ -6,7 +6,7 @@
  Inherits libcURL.cURLHandle
 ```
 
-##Notes
+##Remarks
 This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class.
 
 Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.

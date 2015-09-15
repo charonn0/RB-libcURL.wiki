@@ -5,7 +5,7 @@
  Dim Port As Integer
 ```
 
-##Notes
+##Remarks
 Gets and sets the remote Port.
 
 ##See also

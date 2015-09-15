@@ -8,7 +8,7 @@
 ##Return value
 Returns a pointer to the first element in the form. 
 
-##Notes
+##Remarks
 Pass this pointer to libcURL with Option number `libcURL.Opts.HTTPPOST` to assign the form to a curl instance. 
 
 Note that the `EasyHandle.SetOption` method accepts instances of `libcURL.MultipartForm` as values directly.

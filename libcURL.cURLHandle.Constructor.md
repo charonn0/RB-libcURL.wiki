@@ -10,7 +10,7 @@
 |----|----|-------|
 |GlobalInitFlags|Integer|A `CURL_GLOBAL_*` constant. Use `CURL_GLOBAL_DEFAULT` unless you have a good reason.|
 
-##Notes
+##Remarks
 Subclasses MUST call this Constructor in order to initialize libcURL: libcURL cannot be used before it has been initialized.
 
 If libcURL has not yet been initialized with `GlobalInitFlags`, then libcURL is initialized with `GlobalInitFlags`. Otherwise nothing is initialized.

@@ -23,7 +23,7 @@
 ##Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
 
-##Notes
+##Remarks
 Pass a string to set a string element or a folderitem to set a file upload element.
 
 ##See also

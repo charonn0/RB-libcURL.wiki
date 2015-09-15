@@ -4,7 +4,7 @@
 ```vbnet
  Dim Verbose As Boolean
 ```
-##Notes
+##Remarks
 If set to `True`, libcURL will execute the `DebugMessage` event. **Defaults to `True` when running in the debugger and `False` when not.**
 
 ##See also

@@ -16,7 +16,7 @@
 |`Zero`  |Self and `OtherHandle` were initialized using the same `CURL_GLOBAL_*` constant.|
 |`Non-zero`|Self and `OtherHandle` were initialized using different constants.|
 
-##Notes
+##Remarks
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `cURLHandle`. 
 
 ##See also

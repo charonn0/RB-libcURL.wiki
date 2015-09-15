@@ -5,7 +5,7 @@
  Dim UseErrorBuffer As Boolean
 ```
 
-##Notes
+##Remarks
 Gets and sets whether libcURL will write additional debug info to an application-provided buffer.
 
 ##See also

@@ -5,7 +5,7 @@
  Function Handle() As Integer
 ```
 
-##Notes
+##Remarks
 Gets the libcURL handle value of the instance.
 
 ##See also

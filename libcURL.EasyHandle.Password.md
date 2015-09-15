@@ -5,7 +5,7 @@
  Dim Password As String
 ```
 
-##Notes
+##Remarks
 Gets and sets the password for protocols which allow or require login.
 
 ##See also

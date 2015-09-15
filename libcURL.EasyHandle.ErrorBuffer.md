@@ -5,7 +5,7 @@
  Function ErrorBuffer() As String
 ```
 
-##Notes
+##Remarks
 Returns the contents of the error buffer, or an empty string.
 
 ##See also

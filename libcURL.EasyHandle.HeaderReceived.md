@@ -5,7 +5,7 @@
  Event Sub HeaderReceived(HeadersLine As String)
 ```
 
-##Notes
+##Remarks
 This event handles the [CURLOPT_HEADERFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_HEADERFUNCTION) callback. It is raised in response to libcURL invoking [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback). _HeaderLine_ is the most recently processed header.
 Not all supported protocols use headers.
 

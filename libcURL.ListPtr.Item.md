@@ -13,7 +13,7 @@
 ##Return value
 A copy of the string at `Index`.
 
-##Notes
+##Remarks
 If the list does not contain a string at `Index` (or the list is empty,) an **OutOfBoundsException** will be raised. If the next item it the list invalid, a **NilObjectException** will be raised.
 
 ##Syntax example

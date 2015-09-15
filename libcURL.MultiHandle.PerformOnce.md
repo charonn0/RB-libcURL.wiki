@@ -7,7 +7,7 @@
 ##Return Value
 Returns `True` until all transfers have completed. Call `PerformOnce` again until it returns `False`.
 
-##Notes
+##Remarks
 Calling `MultiHandle.PerformOnce` executes [`curl_multi_perform`](http://curl.haxx.se/libcurl/c/curl_multi_perform.html) once and reads all messages emitted by libcURL during that operation. All `EasyHandle` and `MultiHandle` events will be raised on the thread which calls `PerformOnce`. `PerformOnce` will not return until all event handlers have returned.
 
 Under no circumstances should `PerformOnce` be called from `EasyHandle` or `MultiHandle` events. Doing so will raise an **IllegalLockingException**.

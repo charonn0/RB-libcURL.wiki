@@ -5,5 +5,5 @@
  Dim NetworkInterface As NetworkInterface
 ```
 
-##Notes
+##Remarks
 Gets and sets the local [network interface](http://docs.xojo.com/index.php/NetworkInterface) to be used for connections.

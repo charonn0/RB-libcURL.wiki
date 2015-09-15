@@ -16,7 +16,7 @@
 ##Return value
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns a Boolean indicating success.
 
-##Notes
+##Remarks
 Adds the `EasyItem` to the `MultiItem` and then calls `MultiItem.Perform`. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
 
 `ReadFrom` and/or `WriteTo` may be `Nil`. Beware that the status of being `Nil` has important implications for these streams:

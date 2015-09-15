@@ -14,7 +14,7 @@
 ##Return value
 Returns `True` if the operation succeeded.
 
-##Notes
+##Remarks
 Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.
 
 ##Syntax example

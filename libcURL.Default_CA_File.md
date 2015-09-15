@@ -8,7 +8,7 @@
 ##Return value
 A FolderItem referencing a file in the user's temporary files folder which contains a default list of trusted certificate authorities.
 
-##Notes
+##Remarks
 The returned file contains the default CA list for Mozilla products. Pass the FolderItem to a EasyHandle to use the CA list for all connections made through the EasyHandle. 
 
 To generate an updated Mozilla CA file use one of these two scripts:

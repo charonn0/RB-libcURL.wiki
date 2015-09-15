@@ -14,7 +14,7 @@ Protected Enum curl_infotype
 ```
 
 
-##Notes
+##Remarks
 Used in curl debug messages to indicate the type of message.
 
 ##See also

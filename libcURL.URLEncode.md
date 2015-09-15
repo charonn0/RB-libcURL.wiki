@@ -13,7 +13,7 @@
 ##Return value
 The encoded string.
 
-##Notes
+##Remarks
 This method provides access to the [curl_easy_escape](http://curl.haxx.se/libcurl/c/curl_easy_escape.html) function of libcURL; modern versions of REALbasic and Xojo provide the [EncodeURLComponent](http://docs.xojo.com/index.php/EncodeURLComponent) method which should be preferred over this method.
 
 `curl_easy_escape` needs a `curl_easy` handle to encode data. If EasyItem is not Nil, then the EasyItem is used; otherwise a new `EasyHandle` is constructed.

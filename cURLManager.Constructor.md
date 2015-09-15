@@ -4,5 +4,5 @@
 ```vbnet
  Sub Constructor()
 ```
-##Notes
+##Remarks
 Creates a new instance of a cURLManager. If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.

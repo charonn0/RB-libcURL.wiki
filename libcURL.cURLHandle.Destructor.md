@@ -5,7 +5,7 @@
  Private Sub Destructor()
 ```
 
-##Notes
+##Remarks
 Each unique `GlobalInitFlags` passed to the Constructor is reference counted. The `Destructor` decrements the reference count and, if the reference count reaches zero, calls `curl_global_cleanup`. 
 
 ##See also

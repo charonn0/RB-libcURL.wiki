@@ -5,5 +5,5 @@
  Function GetInfo(InfoType As Integer) As Variant
 ```
 
-##Notes
+##Remarks
 Calls [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo). 

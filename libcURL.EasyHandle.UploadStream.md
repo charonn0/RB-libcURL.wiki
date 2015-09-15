@@ -5,7 +5,7 @@
  Dim UploadStream As Readable
 ```
 
-##Notes
+##Remarks
 Sets a `Readable` object from which all uploaded data will be read. If this property is set (i.e. not Nil) then the [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded) event will not be raised. You must explicitly set this property to Nil when finished.
 
 ##See also

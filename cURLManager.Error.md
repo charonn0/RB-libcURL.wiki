@@ -9,6 +9,6 @@
 |----|----|-------|
 |cURLCode|Integer|A curl_easy error code.|
 
-##Notes
+##Remarks
 The transfer failed due to an error of type [`cURLCode`](http://curl.haxx.se/libcurl/c/libcurl-errors.html).
 

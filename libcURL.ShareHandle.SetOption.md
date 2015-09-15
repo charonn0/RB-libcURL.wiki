@@ -14,7 +14,7 @@
 ##Return value
 Returns `True` if the operation succeeded. Check [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
-##Notes
+##Remarks
 Calls [curl_share_setopt](http://curl.haxx.se/libcurl/c/curl_share_setopt.html). 
 
 ##See also

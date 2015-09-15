@@ -6,7 +6,7 @@
  Inherits libcURL.cURLManager
 ```
 
-##Notes
+##Remarks
 This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
 * [`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get) for downloading
 * [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put) for uploading

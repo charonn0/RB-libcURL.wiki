@@ -11,7 +11,7 @@
 |ListPtr|`Ptr`|Optional. If specified, a pointer to the first element in an existing list.|
 |GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL*` constant with which to initialize libcURL.|
 
-##Notes
+##Remarks
 If `ListPtr` is not specified or is `Nil`, creates a new list. Otherwise the pointer address will be copied.
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised

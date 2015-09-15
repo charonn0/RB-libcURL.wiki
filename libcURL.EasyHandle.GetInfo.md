@@ -27,7 +27,7 @@ Returns a Variant suitable to contain the `InfoType` requested. If the `InfoType
 ####`GetInfo(Integer, MemoryBlock)`
 If the operation succeeded then this function returns `True` and the requested information is copied into the `Buffer`. Otherwise this function returns `False` and the error code is stored in [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
-##Notes
+##Remarks
 Calls [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html). This method returns various data about the most recently completed connection (successful or not.) As such, it is not useful to call this method before the first connection attempt.
 
 ##See also
