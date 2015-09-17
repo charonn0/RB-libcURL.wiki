@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Socket|Integer|A libcURL socket descriptor.|
+|Socket|Integer|A UNIX socket descriptor or WinSock handle|
 
 ##Remarks
 This event handles the [CURLOPT_SOCKOPTFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SOCKOPTFUNCTION.html) callback. 
