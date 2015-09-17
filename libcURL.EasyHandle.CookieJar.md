@@ -11,5 +11,6 @@ Gets and sets the local file to be used as cookie storage. If the file already e
 If this property is set to `Nil` (default) then libcURL will not use cookies.
 
 ##See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ClearSessionCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
 * [CURLOPT_COOKIEJAR](http://curl.haxx.se/libcurl/c/CURLOPT_COOKIEJAR.html) in the libcURL documentation.
 * [CURLOPT_COOKIEFILE](http://curl.haxx.se/libcurl/c/CURLOPT_COOKIEFILE.html) in the libcURL documentation.
