@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-By default, libcURL will decide when to use SSL based on the URL and other heuristics. Use this property to explicitly request or require the use of SSL. Set this to one of the `libcURL.Opts.USE_SSL_*` constants
+By default, libcURL will decide when to use SSL based on the URL and other heuristics. Use this property to explicitly request or require upgrading to SSL. This feature is only available when using a protocol that allows upgrading to SSL during an already-established session, e.g. using the STARTTLS command (FTP, SMTP, POP3, IMAP. etc.) Set this to one of the `libcURL.Opts.USE_SSL_*` constants
 
 |Constant|Value|Comment|
 |---------------|----|-------|
@@ -17,10 +17,12 @@ By default, libcURL will decide when to use SSL based on the URL and other heuri
 
 This property does not control whether libcURL validates SSL certificates. For that, use [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure).
 
-Not all supported protocols can be used with SSL.
+Not all supported protocols, notably HTTP, can upgrade existing sessions. For these protocols use the protocol-specific SSL scheme in the URI (i.e. HTTP**S** instead of HTTP)
+
+If SSL was required but is not available, the transfer will fail with error number `CURLE_USE_SSL_FAILED` (64).
 
 ##Example
-This example sets the EasyHandle to require SSL for all connections:
+This example sets the EasyHandle to upgrade to SSL for all connections:
 ```vbnet
  Dim curl As New libcURL.EasyHandle
  curl.ConnectionType = libcURL.Opts.USE_SSL_ALL
