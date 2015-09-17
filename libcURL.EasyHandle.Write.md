@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Protected Function Write(Text As String) As Integer
+ Function Write(Text As String) As Integer
 ```
 
 ##Remarks
