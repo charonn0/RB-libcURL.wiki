@@ -7,7 +7,7 @@
 
 |Name|Type|Comment|
 |----|----|-------|
-|Socket|Integer|A unique value corresponding to an internal libcURL socket descriptor.|
+|Socket|Integer|A UNIX socket descriptor or WinSock handle|
 
 ##Remarks
 Do not call this method.
