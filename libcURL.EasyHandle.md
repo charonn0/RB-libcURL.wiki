@@ -37,6 +37,7 @@ During a transfer, libcURL will communicate through the `EasyHandle` by invoking
 
 ##Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
+* [ClearSessionCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
 * [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer)
