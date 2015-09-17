@@ -22,7 +22,7 @@
 
 
 ##Remarks
-Creates a new instance of a EasyHandle. Passing a EasyHandle to the constructor will [clone the passed instance](http://curl.haxx.se/libcurl/c/curl_easy_duphandle.html).
+Creates a new instance of an EasyHandle. Passing an EasyHandle to the constructor will [clone the passed instance](http://curl.haxx.se/libcurl/c/curl_easy_duphandle.html).
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 

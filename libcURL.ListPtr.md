@@ -11,7 +11,7 @@ This class represents a singly-linked list of strings that is managed by libcURL
 
 Once the list is constructed you can pass it to the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method.
 
-e.g. this sets some HTTP headers for a EasyHandle:
+e.g. this sets some HTTP headers for an EasyHandle:
 ```vbnet
 Dim headers As New libcURL.ListPtr
 Call headers.Append("X-Hello: World")
