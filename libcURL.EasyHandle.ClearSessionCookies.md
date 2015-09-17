@@ -9,5 +9,5 @@
 Begins a new "session" and invalidates all HTTP cookies which do not have an explicit expiry. 
 
 ##See also
-* [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieJar)
+* [EasyHandle.CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieJar)
 * [COOKIESESSION](http://curl.haxx.se/libcurl/c/CURLOPT_COOKIESESSION.html) in the libcURL documentation
