@@ -10,3 +10,4 @@ Begins a new "session" and invalidates all HTTP cookies which do not have an exp
 
 ##See also
 * [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieJar)
+* [COOKIESESSION](http://curl.haxx.se/libcurl/c/CURLOPT_COOKIESESSION.html) in the libcURL documentation
