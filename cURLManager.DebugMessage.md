@@ -13,3 +13,6 @@
 ##Remarks
 This event is raised only if [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Verbose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose) is `True`.
 
+##See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
+* [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
