@@ -16,8 +16,6 @@ The [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Mul
 
 Unlike [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[`Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform), this method will run the transfers and raise events on the calling thread instead of always on the main thread.
 
-If the stack is not being processed, begins processing the stack. If the stack is already being processed, raises an **IllegalLockingException**.
-
 ##Example
 This example sets up a transfer using the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class, and then [adds](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddItem) it to an instance of `MultiHandle`. `PerformOnce` is called multiple times by a simple loop that yields between each call. 
 
