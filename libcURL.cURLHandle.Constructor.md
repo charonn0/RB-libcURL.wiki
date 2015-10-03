@@ -13,7 +13,7 @@
 ##Remarks
 Subclasses MUST call this Constructor in order to initialize libcURL: libcURL cannot be used before it has been initialized.
 
-If libcURL has not yet been initialized with `GlobalInitFlags`, then libcURL is initialized with `GlobalInitFlags`. Otherwise nothing is initialized.
+If libcURL has not yet been initialized with `GlobalInitFlags`, then libcURL is initialized with `GlobalInitFlags`. Otherwise nothing is initialized. In both cases the reference count for `GlobalInitFlags` is incremented.
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
