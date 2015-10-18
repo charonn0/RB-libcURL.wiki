@@ -35,3 +35,6 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert)
 * [Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize)
+
+##Shared methods
+* [Deserialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Deserialize)
