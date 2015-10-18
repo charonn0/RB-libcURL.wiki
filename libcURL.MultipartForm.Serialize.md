@@ -43,4 +43,5 @@ After running, the contents of the `formdata` String will be:
   --------------------------82a03fc80fa35c1c--
 ```
 ##See also
+* [Deserialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Deserialize)
 * [curl_formget](http://curl.haxx.se/libcurl/c/curl_formget.html) in the libcURL documentation.
