@@ -16,6 +16,7 @@ This class uses one [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/lib
 * [FailOnServerError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError) is set to `True`
 * [FollowRedirects](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowRedirects) is set to `True`
 * [CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile) is set to [libcURL.Default_CA_File](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File)
+* If zlib is available then HTTP requests will [request compression](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html).
 
 ##Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.DebugMessage)
