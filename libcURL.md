@@ -24,6 +24,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [Default_CA_File](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File)
 * [FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
 * [FormatMultiError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
+* [FormatShareError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatShareError)
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Get)
 * [IsAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable)
 * [ParseDate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ParseDate)
