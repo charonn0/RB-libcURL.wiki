@@ -24,6 +24,21 @@ End If
 
 During a transfer, libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
 
+If the `DownloadStream` and/or `UploadStream` properties are not `Nil`, then the `DataAvailable` and/or `DataNeeded` events will not be raised.
+
+##Example
+This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) downloads a URL directly into a file on the user's desktop: 
+
+```vbnet
+  Dim c As New libcURL.EasyHandle
+  Dim f As FolderItem = SpecialFolder.Desktop.Child("index.html")
+  Dim bs As BinaryStream = BinaryStream.Create(f, True)
+  c.DownloadStream = bs
+  If Not c.Perform("http://www.example.com/index.html") Then MsgBox(libcURL.FormatError(c.LastError))
+  bs.Close
+  c.DownloadStream = Nil ' always set to nil when complete
+```
+
 ##Event Definitions
 * [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CreateSocket)
 * [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
