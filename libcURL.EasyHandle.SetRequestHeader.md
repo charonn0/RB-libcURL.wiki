@@ -27,11 +27,10 @@ If `List` is not specified (and `Name<>""`) then a new `List` is returned.
 ##Syntax example
 ```vbnet
  Dim curl As New libcURL.EasyHandle
- Dim headers As libcURL.ListPtr
- headers = curl.SetRequestHeader("First", "Header") ' set header
- headers = curl.SetRequestHeader(headers, "Second", "Header") ' append header
- headers = curl.SetRequestHeader(headers, "First", "") ' clear header by name
- headers = curl.SetRequestHeader(headers, "", "") ' clear all headers
+ Dim h As libcURL.ListPtr = curl.SetRequestHeader("First", "Header") ' set header
+ h = curl.SetRequestHeader(h, "Second", "Header") ' append header
+ h = curl.SetRequestHeader(h, "First", "") ' clear header by name
+ h = curl.SetRequestHeader(h, "", "") ' clear all headers
 ```
 
 ##See also
