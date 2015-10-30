@@ -20,7 +20,10 @@ A serialized representation of the form.
 If `True` the operation succeeded. Otherwise, check [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for details.
 
 ##Remarks
-Serializes the form structure into a multipart/form-data string. The serialized form may be used with other HTTP libraries, including the built-in HTTPSocket.
+Serializes the form structure into a multipart/form-data string. The serialized form may be used with other HTTP libraries, including the built-in HTTPSocket. Serialization can be computationally expensive, and should be done sparingly.
+
+Serialized forms can be reconstituted by using the [Deserialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Deserialize) method.
+
 
 ##Example
 ```vbnet
@@ -43,5 +46,4 @@ After running, the contents of the `formdata` String will be:
   --------------------------82a03fc80fa35c1c--
 ```
 ##See also
-* [Deserialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Deserialize)
 * [curl_formget](http://curl.haxx.se/libcurl/c/curl_formget.html) in the libcURL documentation.
