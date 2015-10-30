@@ -10,10 +10,7 @@
 |FormData|String|A serialized multipart form.|
 
 ##Return value
-The deserialzed form data as a `MultiPartForm` object.
+The deserialized form data as a `MultiPartForm` object.
 
 ##Remarks
-Deserializes a multipart form structure into a `MultiPartForm` object. 
-
-##See also
-* [Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize)
+Reconstitutes a [serialized](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize) form.
