@@ -1,0 +1,37 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CookieEngine
+
+##Class Declaration
+```vbnet
+ Public Class CookieEngine
+```
+
+##Remarks
+This class presents an interface to libcURL's cookie management subsystem (the "cookie engine"). The cookie engine works much like that in a web browser: automatically collecting cookies when they are received and then sending them back when appropriate. The cookie engine indexes cookies by cookie name and by domain name. Cookies are only sent if the remote host matches the domain. 
+
+You may set/update cookies by calling the SetCookie method. If you are connecting to multiple servers then you should always specify a domain name when setting cookies. Cookies without a domain ("") will be sent to ALL hosts, will not be updated if a remote host uses the Set-Cookie header, and will be sent in addition to any same-named cookies which do specify a domain.
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
+* [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Count)
+* [DeleteAll](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.DeleteAll)
+* [DeleteSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.DeleteSession)
+* [Domain](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Domain)
+* [Expiry](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry)
+* [Flush](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Flush)
+* [Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
+* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Name)
+* [NewSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession)
+* [Path](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Path)
+* [Reload](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Reload)
+* [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie)
+* [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.StringValue)
+* [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Value)
+
+##Properties
+* [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar)
+* [Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
+
+##See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetCookie)
