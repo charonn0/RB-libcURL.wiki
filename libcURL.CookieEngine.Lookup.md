@@ -1,6 +1,6 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Lookup
 
-##Method Signatures
+##Method Signature
 ```vbnet
  Function Lookup(CookieName As String, CookieDomain As String, StartWith As Integer = 0) As Integer
 ```
