@@ -12,8 +12,8 @@
 |StartWith|Integer|Optional. If specified, the index to begin searching at|
 
 ##Return value
-The index of the cookie found.
+The index of the first matching cookie, or `-1` if no cookies match.
 
 ##Remarks
-Locates the index of the first/next cookie matching the `CookieName` and `CookieDomain` parameters. If `CookieDomain` is "" then all domains match. 
+Locates the index of the first/next cookie matching the `CookieName` and `CookieDomain` parameters. If `CookieDomain` is `""` then all domains match. If `CookieName` is `""` then all cookies for `CookieDomain` match. 
   
