@@ -6,4 +6,7 @@
 ```
 
 ##Return value
+Returns `True` if the operation succeeded.
+
+##Remarks
 Expires all cookies which do not have an explicit expiration date.
