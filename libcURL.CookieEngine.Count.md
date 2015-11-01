@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-The number of cookies currently known by the cookie engine.
+The number of unexpired cookies currently known by the cookie engine.
