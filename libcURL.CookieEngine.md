@@ -34,4 +34,4 @@ You may set/update cookies by calling the SetCookie method. If you are connectin
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
