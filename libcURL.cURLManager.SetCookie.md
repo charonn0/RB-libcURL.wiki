@@ -19,3 +19,6 @@ Returns true if the operation succeeded; if it returns false then check EasyHand
 
 ##Remarks
 Calls [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie).
+
+##See also
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
