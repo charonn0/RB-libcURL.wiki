@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|ListPtr|`Ptr`|Optional. If specified, a pointer to the first element in an existing list.|
+|ListPtr|`Ptr`|Optional. If specified, the first element in an existing list.|
 |GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL*` constant with which to initialize libcURL.|
 
 ##Remarks
