@@ -7,7 +7,13 @@
 ```
 
 ##Remarks
-This exception type will be raised if a required libcURL function call returns an error code. The `ErrorNumber` and `Message` properties will contain the error code and a message for that code, respectively.
+This exception type will be raised if a required libcURL function call returns an error code. The `ErrorNumber` and `Message` properties will contain the error code and a message for that code, respectively. In addition to libcURL's error numbers, several additional error numbers might be encountered which originate from the wrapper. These are:
+
+|Name|Number|Comment|
+|----|------|-------|
+|INIT_FAILED|`-3`|Unknown failure while constructing a libcURL handle. This error means that libcURL was unable to create the requested handle, and indicates a deeper problem.|
+|FEATURE_UNAVAILABLE|`-4`|The requested feature is not available in the installed version of libcURL.|
+|NOT_INITIALIZED|`-5`|libcURL has not yet been initialized.|
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curlException.Constructor)
