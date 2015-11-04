@@ -6,9 +6,13 @@
 ```
 
 ##Remarks
-This class presents an interface to libcURL's cookie management subsystem (the "cookie engine"). The cookie engine works much like that in a web browser: automatically collecting cookies when they are received and then sending them back when appropriate. The cookie engine indexes cookies by cookie name and by domain name. Cookies are only sent if the remote host matches the domain. 
+This class presents an interface to libcURL's cookie management subsystem (the "cookie engine"). Each instance of EasyHandle has its own cookie engine.
+
+The cookie engine works much like that in a web browser: automatically collecting cookies when they are received and then sending them back when appropriate. The cookie engine indexes cookies by name and domain. Cookies are only sent if the remote host matches the domain. 
 
 You may set/update cookies by calling the SetCookie method. If you are connecting to multiple servers then you should always specify a domain name when setting cookies. Cookies without a domain ("") will be sent to ALL hosts, will not be updated if a remote host uses the Set-Cookie header, and will be sent in addition to any same-named cookies which do specify a domain.
+
+Cookies may have an explicit expiration date; those without expire at the [end of the session](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession). Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change it's expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
@@ -35,3 +39,4 @@ You may set/update cookies by calling the SetCookie method. If you are connectin
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
+* [HTTP Cookie specification](http://curl.haxx.se/rfc/cookie_spec.html) in the libcURL documentation.
