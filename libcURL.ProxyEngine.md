@@ -1,0 +1,32 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyEngine
+
+##Class Declaration
+```vbnet
+ Public Class ProxyEngine
+```
+
+##Remarks
+This class presents an interface to libcURL's proxy management subsystem (the "proxy engine"). Each instance of EasyHandle has its own proxy engine.
+
+Use this class to set the proxy options for subsequent transfers. libcURL supports using SOCKS4, SOCKS5, and HTTP proxy servers.
+
+##Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Constructor)
+* [ExcludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ExcludeHost)
+* [GetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.GetAuthMethods)
+* [IncludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.IncludeHost)
+* [SetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetAuthMethods)
+* [SetProxyHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetProxyHeader)
+
+##Properties
+* [Address](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Address)
+* [HTTPTunnel](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.HTTPTunnel)
+* [Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Password)
+* [Port](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Port)
+* [ServiceName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ServiceName)
+* [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)
+* [Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Username)
+
+##See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
