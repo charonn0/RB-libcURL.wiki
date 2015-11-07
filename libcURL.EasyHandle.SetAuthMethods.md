@@ -15,4 +15,4 @@ If the operation succeeds this method returns `True`.
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[GetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetAuthMethods)
-
+* [CURLOPT_HTTPAUTH](http://curl.haxx.se/libcurl/c/CURLOPT_HTTPAUTH.html) in the libcURL documentation.
