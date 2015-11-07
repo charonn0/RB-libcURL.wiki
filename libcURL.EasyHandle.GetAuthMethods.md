@@ -10,4 +10,4 @@ An [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAut
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetAuthMethods)
-* [CURLOPT_HTTPAUTH](http://curl.haxx.se/libcurl/c/CURLOPT_HTTPAUTH.html) in the libcURL documentation.
+* [CURLINFO_HTTPAUTH_AVAIL](http://curl.haxx.se/libcurl/c/CURLINFO_HTTPAUTH_AVAIL.html) in the libcURL documentation.
