@@ -1,0 +1,25 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).SetCookie
+
+##Method Signature
+```vbnet
+ Function SetCookie(Name As String, Value As String, Domain As String, Expires As Date = Nil, Path As String = "", HTTPOnly As Boolean = False) As Boolean
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Name|String|The name of the cookie.|
+|Value|String|The value of the cookie.|
+|Domain|String|The domain of the cookie.|
+|Expires|Date|Optional. If specified, the expiration date of the cookie.|
+|Path|String|Optional. If specified, the path of the cookie.|
+|HTTPOnly|Boolean|Optional. If specified, the whether or not the cookie shall have the `httpOnly` flag.|
+
+##Return value
+Returns `True` if the cookie was set successfully.
+
+##Remarks
+Sets or updates a cookie. The cookie engine must be enabled.
+
+##See also
+* [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie)
