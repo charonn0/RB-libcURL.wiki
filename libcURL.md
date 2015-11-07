@@ -18,6 +18,9 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
 * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
 * [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException)
+* [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)
+* [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine)
+* [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods)
 
 ## Methods
 
