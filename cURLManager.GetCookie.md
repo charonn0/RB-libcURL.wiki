@@ -1,0 +1,19 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).GetCookie
+
+##Method Signature
+```vbnet
+ Function GetCookie(Name As String, Domain As String) As String
+```
+
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Name|String|The name of the cookie to get.|
+|Domain|String|The domain of the cookie to get.|
+
+##Return value
+The value of the cookie named `Name` set for host `Domain`, or the empty string ("") if no cookie is found.
+
+##See also
+* [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Value)
+* [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
