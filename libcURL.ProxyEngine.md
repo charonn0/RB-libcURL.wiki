@@ -29,4 +29,4 @@ Use this class to set the proxy options for subsequent transfers. libcURL suppor
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).[Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).[Proxy](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Proxy)
