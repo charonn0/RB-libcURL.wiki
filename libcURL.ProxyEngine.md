@@ -10,6 +10,7 @@ This class presents an interface to libcURL's proxy management subsystem (the "p
 
 Use this class to set the proxy options for subsequent transfers. libcURL supports using SOCKS4, SOCKS5, and HTTP proxy servers.
 
+Generally, you should not create your own instances of this class, but rather reference the [CookieEngine of the EasyHandle you want to proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine).
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Constructor)
 * [ExcludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ExcludeHost)
