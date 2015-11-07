@@ -27,14 +27,18 @@ This class uses one [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/lib
 
 ##Methods
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
+* [Cookies](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Cookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
 * [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
+* [GetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetCookie)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetInfo)
 * [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders)
 * [GetStatusCode](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetStatusCode)
 * [IsTransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsTransferComplete)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform)
+* [Proxy](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Proxy)
+* [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
 
