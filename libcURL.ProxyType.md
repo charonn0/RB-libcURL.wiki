@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyTypes
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyType
 
 ##Enum Declaration
 ```vbnet
