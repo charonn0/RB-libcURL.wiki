@@ -33,15 +33,18 @@ Synchronous requests will be performed on the calling thread; asynchronous reque
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [GetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetCookie)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
+* [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetInfo)
 * [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders)
 * [GetStatusCode](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetStatusCode)
 * [Head](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head)
 * [IsTransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsTransferComplete)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.LastError)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform)
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
 * [Proxy](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Proxy)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie)
+* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
 
 ##Examples
