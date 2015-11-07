@@ -36,6 +36,7 @@ This class uses one [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/lib
 * [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders)
 * [GetStatusCode](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetStatusCode)
 * [IsTransferComplete](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsTransferComplete)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.LastError)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform)
 * [Proxy](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Proxy)
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie)
