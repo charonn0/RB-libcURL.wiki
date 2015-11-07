@@ -11,7 +11,6 @@ This class represents a bitmask of available or permitted proxy authentication m
 You may pass this class directly to EasyHandle.SetOption.
 
 ##Methods
-* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Constructor)
 * [Mask](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Mask)
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Operator_Convert)
 * [SetAll](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.SetAll)
