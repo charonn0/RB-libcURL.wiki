@@ -5,7 +5,7 @@
 ```
 
 ##Remarks
-The hostname or IP address of the proxy server. IPv6 addresses must be enclosed in square brackets `[]`. If this value is empty then no proxy is used.
+The hostname or IP address of the proxy server. IPv6 addresses must be enclosed in square brackets `[]`. If this value is the empty string ("") then proxying is disabled.
 
 ##See also
 * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).[Port](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Port)
