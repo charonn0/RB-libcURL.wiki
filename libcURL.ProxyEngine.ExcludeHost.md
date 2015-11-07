@@ -14,7 +14,7 @@
 Returns `True` if the operation succeeded. 
 
 ##Remarks
-Specify the hostname only; i.e. if the URL is `http://www.example.com` then `www.example.com` is the hostname.
+Specify the hostname only; i.e. if the URL is `http://www.example.com/index.html` then `www.example.com` is the hostname.
 
 ##See also
 * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).[IncludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.IncludeHost)
