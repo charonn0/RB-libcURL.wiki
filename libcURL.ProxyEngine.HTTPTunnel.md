@@ -5,7 +5,7 @@
 ```
 
 ##Remarks
-If `True`, then libcURL will tunnel through the proxy instead of merely using it. If you don't know the difference then you probably should leave this set to `False`.
+If `True`, then libcURL will [tunnel](http://tools.ietf.org/html/rfc7231#section-4.3.6) through the proxy server instead of relay requests through it.
 
 ##See also
 * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).[Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)
