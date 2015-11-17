@@ -8,7 +8,7 @@
 ##Remarks
 This class presents an interface to libcURL's proxy management subsystem (the "proxy engine"). Each instance of EasyHandle has its own proxy engine.
 
-Use this class to set the proxy options for subsequent transfers. libcURL supports using SOCKS4, SOCKS5, and HTTP proxy servers.
+Use this class to set the proxy options for subsequent transfers. libcURL supports using SOCKS4, SOCKS5, HTTP proxy, and HTTP tunnel servers.
 
 Generally, you should not create your own instances of this class. Instead use the [ProxyEngine reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine) belonging to the EasyHandle whose proxy options you want to modify.
 
