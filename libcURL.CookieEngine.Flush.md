@@ -14,3 +14,6 @@ Returns `True` on success.
 
 ##Remarks
 Flushes all cookies to a file. If no file is specified then the cookiejar is used.
+
+##Minimum version
+This method is not available to versions of libcURL prior to 7.17.1.
