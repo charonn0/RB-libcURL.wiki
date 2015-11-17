@@ -1,0 +1,16 @@
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).HTTPOnly
+
+##Method Signature
+```vbnet
+ Function HTTPOnly(Index As Integer) As Boolean
+```
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Index|Integer|The index of the cookie to get. The first cookie is at Index `0`|
+
+##Return value
+Returns `True` the cookie at index has the HTTPOnly attribute. 
+
+##See also
+* [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
