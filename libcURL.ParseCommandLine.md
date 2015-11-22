@@ -18,4 +18,4 @@ Returns `True` if the entire command line was parsed without error, otherwise re
 Parses a curl command line and sets the corresponding options on the passed instance of cURLClient.
 
 ##See also
-* The [`--libcurl` command line argument in the cURL documentation](http://curl.haxx.se/docs/manpage.html#--libcurl)
+* The [`--libcurl`](http://curl.haxx.se/docs/manpage.html#--libcurl) command line argument in the cURL documentation.
