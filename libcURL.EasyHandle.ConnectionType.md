@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-By default, libcURL will decide when to use SSL based on the URL and other heuristics. Use this property to explicitly request or require upgrading to SSL. This feature is only available when using a protocol that allows upgrading to SSL during an already-established session, e.g. using the STARTTLS command (FTP, SMTP, POP3, IMAP. etc.) Set this to a member of the [`libcURL.ConnectionType'](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ConnectionType) enum.
+By default, libcURL will decide when to use SSL based on the URL and other heuristics. Use this property to explicitly request or require upgrading to SSL. This feature is only available when using a protocol that allows upgrading to SSL during an already-established session, e.g. using the STARTTLS command (FTP, SMTP, POP3, IMAP. etc.) Set this to a member of the [libcURL.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ConnectionType) enum.
 
 |ConnectionType|Comment|
 |---------------|-------|
