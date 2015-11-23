@@ -84,7 +84,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [AutoDisconnect As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect)
 * [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
 * [ConnectionTimeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)
-* [ConnectionType As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
+* [ConnectionType As libcURL.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
 * [CookieEngine As libcURL.CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
 * [DownloadStream As Writeable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DownloadStream)
 * [FailOnServerError As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError)
