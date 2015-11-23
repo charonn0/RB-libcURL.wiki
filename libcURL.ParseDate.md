@@ -26,7 +26,7 @@ Returns `True` if the date was parsed, otherwise returns False.
 A string containing a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#section-3.3). For example, `Sun, 06 Nov 1994 08:49:37 GMT`. This value may be used in HTTP headers, etc. that call for a timestamp. 
 
 ##Remarks
-This pair of methods convert between Date objects and strings containing a corresponding timestamp. Valid for dates between `1 Jan 1970 00:00:00 GMT` and `19 Jan 2038 03:14:07 GMT`.
+This pair of methods convert between Date objects and strings containing a corresponding timestamp. Valid for dates between `Thu, 01 Jan 1970 00:00:00 GMT` and `Tue, 19 Jan 2038 03:14:07 GMT`.
 
 ###`ParseDate(String, Date)`
 Parses the passed date string into the referenced Date object. If parsing was successful, returns True and instantiates the passed date reference; else, returns false.
