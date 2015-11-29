@@ -46,6 +46,7 @@ Synchronous requests will be performed on the calling thread; asynchronous reque
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
+* [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestMethod)
 
 ##Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
