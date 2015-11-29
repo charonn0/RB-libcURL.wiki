@@ -42,6 +42,7 @@ This class uses one [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/lib
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetCookie)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
+* [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestMethod)
 
 ##See also
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
