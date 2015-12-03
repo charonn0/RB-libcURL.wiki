@@ -19,6 +19,8 @@ The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-As
 ##Remarks
 Initiates a request against the specified `URL`. Retrieval semantics will be inferred unless the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem) is configured otherwise. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
 
+If the `URL` parameter is empty ("") then the URL option is not modified (i.e. the previous URL, if any, is reused.)
+
 `ReadFrom` and/or `WriteTo` may be `Nil`. Beware that the status of being `Nil` has important implications for these streams:
 * If `WriteTo` is `Nil` and data is received then this data will be buffered in memory, and may be retrieved by calling [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData) after the transfer completes.
 * If `ReadFrom` is `Nil` and data is requested then the transfer will be [**aborted**](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEABORTEDBYCALLBACK).
