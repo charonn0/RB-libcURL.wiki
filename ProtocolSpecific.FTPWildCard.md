@@ -1,0 +1,56 @@
+# FTPWildCard
+
+##Class Declaration
+```vbnet
+ Class FTPWildCard
+ Inherits libcURL.EasyHandle
+```
+
+##Remarks
+This class wraps libcURL's built-in FTP WildCard download feature. If libcURL understands the server's LIST response format, then you can use this class to enumerate or download all the files in a remote directory whose name matches a specific pattern. 
+
+Since this class is a subclass of EasyHandle, it can be used anywhere an EasyHandle is expected. This means that you can use classes like cURLClient to conduct WildCard transfers:
+
+```vbnet
+  Dim outputdir As FolderItem = SelectFolder()
+  Dim w As New FTPWildCard
+  w.LocalRoot = outputdir
+
+  Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
+
+  If Not c.Get("ftp://ftp.example.com/pub/*.htm*") Then ' use a pattern in the URL
+    MsgBox("Error: " + Str(c.LastError))
+  Else
+    MsgBox("Success!")
+    outputdir.Launch
+  End If
+```
+
+See [this page](http://curl.haxx.se/libcurl/c/CURLOPT_WILDCARDMATCH.html#DESCRIPTION) for a description of supported patterns.
+
+You may also implement custom pattern matching by setting `CustomMatch=True` and handling the `PatternMatch` event.
+
+##Event Definitions
+* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.PatternMatch)
+* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.QueueFile)
+
+##Methods
+* [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
+* [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer)
+* [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
+* [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
+* [Pause](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Pause)
+* [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform)
+* [Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset)
+* [Resume](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Resume)
+* [SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
+* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
+* [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
+* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
+
+##Properties
+* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.CustomMatch)
+* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.OverwriteLocalFiles)
+* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.Remaining)
