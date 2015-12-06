@@ -31,8 +31,8 @@ See [this page](http://curl.haxx.se/libcurl/c/CURLOPT_WILDCARDMATCH.html#DESCRIP
 You may also implement custom pattern matching by setting `CustomMatch=True` and handling the `PatternMatch` event.
 
 ##Event Definitions
-* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.PatternMatch)
-* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.QueueFile)
+* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.PatternMatch)
+* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.QueueFile)
 
 ##Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
@@ -51,6 +51,6 @@ You may also implement custom pattern matching by setting `CustomMatch=True` and
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
 
 ##Properties
-* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.CustomMatch)
-* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.OverwriteLocalFiles)
-* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/ProtocolSpecific.FTPWildCard.Remaining)
+* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.CustomMatch)
+* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.OverwriteLocalFiles)
+* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.Remaining)
