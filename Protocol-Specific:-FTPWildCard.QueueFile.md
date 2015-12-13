@@ -19,4 +19,4 @@ Return `True` to **skip** the file.
 ##Remarks
 This event handles the [CURLOPT_CHUNK_BGN_FUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_CHUNK_BGN_FUNCTION.html) callback. It indicates that the file specified by the parameters is about to begin transferring.
 
-The proposed destination is passed as the `LocalFile` parameter; you may override the destination by manipulating `LocalFile`. Setting `LocalFile` to `Nil` will cause the [`DataAvailable`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable) event to be raised.
+The proposed destination is passed as the `LocalFile` parameter; you may override the destination by manipulating `LocalFile`. Setting `LocalFile` to `Nil` will cause the [`DataAvailable`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable) event to be raised instead of writing received data to a file.
