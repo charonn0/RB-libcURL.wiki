@@ -25,6 +25,7 @@ Cookies may have an explicit expiration date; those without one expire at the [e
 * [Expiry](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry)
 * [Flush](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Flush)
 * [HTTPOnly](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.HTTPOnly)
+* [Invalidate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Invalidate)
 * [Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
 * [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Name)
 * [NewSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession)
