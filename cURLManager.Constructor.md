@@ -27,3 +27,5 @@ Creates a new instance of a cURLManager. If libcURL is not available at runtime,
 If you pass an instance of cURLManager then the new instance will clone its options.
 
 If you pass an instance of EasyHandle then the new instance will take ownership of the EasyHandle and use it to conduct transfers.
+
+In every case the cURManager will add handlers to all EasyHandle events except `DataAvailable`, `DataNeeded`, and `SeekStream`.
