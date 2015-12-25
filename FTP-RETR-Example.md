@@ -22,7 +22,7 @@ This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/
 
   Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
 
-  If Not c.Get("ftp://ftp.example.com/pub/*.*") Then ' use a pattern in the URL
+  If Not c.Get("ftp://UserName:Password@ftp.example.com/bin/*.*") Then ' use a pattern in the URL
     MsgBox("Error: " + Str(c.LastError))
   Else
     MsgBox("Success!")
