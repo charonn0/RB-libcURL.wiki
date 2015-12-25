@@ -9,7 +9,7 @@
 ##Remarks
 This class wraps libcURL's built-in FTP WildCard download feature. If libcURL understands the server's LIST response format, then you can use this class to enumerate or download all the files in a remote directory whose name matches a specific pattern. 
 
-Since this class is a subclass of EasyHandle, it can be used anywhere an EasyHandle is expected. This means that you can use classes like cURLClient to conduct WildCard transfers:
+Since this class is a subclass of [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle), it can be used anywhere an EasyHandle is expected. This means that you can use classes like cURLClient to conduct WildCard transfers:
 
 ```vbnet
   Dim outputdir As FolderItem = SelectFolder()
