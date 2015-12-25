@@ -1,4 +1,5 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).ClearSessionCookies
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).ClearSessionCookies ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession))
+
 
 ##Method Signature
 ```vbnet
@@ -6,6 +7,8 @@
 ```
 
 ##Remarks
+This method has been deprecated in favor of [CookieEngine.NewSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession).
+
 Begins a new "session" and invalidates all HTTP cookies which do not have an explicit expiry. 
 
 ##See also
