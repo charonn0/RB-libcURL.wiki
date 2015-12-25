@@ -13,7 +13,7 @@ End If
 
 ##Wildcard-matching multi-download
 
-This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard) class to download all files in the remote directory:
+This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard) class to download all zip files in the remote directory:
 
 ```vbnet
   Dim outputdir As FolderItem = SelectFolder()
@@ -22,7 +22,7 @@ This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/
 
   Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
 
-  If Not c.Get("ftp://UserName:Password@ftp.example.com/bin/*.*") Then ' use a pattern in the URL
+  If Not c.Get("ftp://UserName:Password@ftp.example.com/bin/*.zip") Then ' use a pattern in the URL
     MsgBox("Error: " + Str(c.LastError))
   Else
     MsgBox("Success!")
