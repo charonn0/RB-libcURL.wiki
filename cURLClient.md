@@ -11,6 +11,7 @@ This class is a simplified libcURL client. No previous experience with libcURL i
 * [`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get) for downloading
 * [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put) for uploading
 * [`Head`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head) for a headers-only operation
+* [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post) for HTTP forms.
 
 The names of these methods are borrowed from HTTP but do not imply HTTP as the protocol (except Post. See also: [`cURLClient.Perform`](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Perform))
 
