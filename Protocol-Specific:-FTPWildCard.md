@@ -13,7 +13,7 @@ Since this class is a subclass of [EasyHandle](https://github.com/charonn0/RB-li
 
 ```vbnet
   Dim outputdir As FolderItem = SelectFolder()
-  Dim w As New FTPWildCard
+  Dim w As New libcURL.Protocols.FTPWildCard
   w.LocalRoot = outputdir
 
   Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
