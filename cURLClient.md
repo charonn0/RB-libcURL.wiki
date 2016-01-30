@@ -7,7 +7,7 @@
 ```
 
 ##Remarks
-This class is a simplified libcURL client. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
+This class is a simplified libcURL client which is based on the more generic/complex [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager) class. You may use an instance of `cURLClient` anywhere a `cURLManager` is expected. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
 * [`Get`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get) for downloading
 * [`Put`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put) for uploading
 * [`Head`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head) for a headers-only operation
