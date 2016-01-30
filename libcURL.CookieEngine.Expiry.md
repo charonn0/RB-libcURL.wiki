@@ -6,16 +6,16 @@
  Sub Expiry(Index As Integer, Assigns NewExpiry As Date)
 ```
 ##Parameters
-###`Value(Integer)`
+###`Expiry(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
-|Index|Integer|The index of the cookie to get. The first cookie is at Index `0`|
+|Index|Integer|The index of the cookie to query. The first cookie is at Index `0`|
 
-###`Value(Integer, String)`
+###`Expiry(Integer, Date)`
 |Name|Type|Comment|
 |----|----|-------|
-|Index|Integer|The index of the cookie to get. The first cookie is at Index `0`|
-|NewValue|String|The new expiration date for the cookie|
+|Index|Integer|The index of the cookie to modify. The first cookie is at Index `0`|
+|NewExpiry|Date|The new expiration date for the cookie|
 
 ##Return value
 The cookie expiry, or NIL if a session cookie.
