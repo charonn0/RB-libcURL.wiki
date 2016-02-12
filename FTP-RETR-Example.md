@@ -13,7 +13,7 @@ End If
 
 ##Wildcard-matching multi-download
 
-This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard) class to download all zip files in the remote directory:
+This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class to download all zip files in the remote directory:
 
 ```vbnet
   Dim outputdir As FolderItem = SelectFolder()

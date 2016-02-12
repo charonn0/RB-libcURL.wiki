@@ -32,8 +32,8 @@ See [this page](http://curl.haxx.se/libcurl/c/CURLOPT_WILDCARDMATCH.html#DESCRIP
 You may also implement custom pattern matching by setting `CustomMatch=True` and handling the `PatternMatch` event.
 
 ##Event Definitions
-* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.PatternMatch)
-* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.QueueFile)
+* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.PatternMatch)
+* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.QueueFile)
 
 ##Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
