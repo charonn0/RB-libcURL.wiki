@@ -1,4 +1,5 @@
-#[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard).OverwriteLocalFiles
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols).[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard).OverwriteLocalFiles
+
 ##Property Declaration
 ```vbnet
  Dim OverwriteLocalFiles As Boolean
