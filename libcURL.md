@@ -41,6 +41,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [Errors](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Errors)
 * [Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info)
 * [Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)
+* [Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols)
 * [Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version)
 
 
