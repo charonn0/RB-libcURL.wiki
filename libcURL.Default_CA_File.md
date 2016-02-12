@@ -13,7 +13,7 @@ The returned file contains the default CA list for Mozilla products. Pass the Fo
 
 To generate an updated Mozilla CA file use one of these two scripts:
 * [VBScript](https://github.com/bagder/curl/blob/master/lib/mk-ca-bundle.vbs)
-* [Perl](https://github.com/bagder/curl/blob/master/lib/mk-ca-bundle.pl)
+* [perl](https://github.com/bagder/curl/blob/master/lib/mk-ca-bundle.pl)
 
 ##License
 The default CA file is subject to the terms of the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/)
