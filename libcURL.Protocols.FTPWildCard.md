@@ -1,4 +1,5 @@
-# FTPWildCard
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols).FTPWildCard
+
 
 ##Class Declaration
 ```vbnet
@@ -51,6 +52,6 @@ You may also implement custom pattern matching by setting `CustomMatch=True` and
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
 
 ##Properties
-* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.CustomMatch)
-* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.OverwriteLocalFiles)
-* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/Protocol-Specific:-FTPWildCard.Remaining)
+* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
+* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.OverwriteLocalFiles)
+* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.Remaining)
