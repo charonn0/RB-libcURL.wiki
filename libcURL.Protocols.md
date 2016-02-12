@@ -11,5 +11,5 @@ Contains constants, classes, etc. relating to network protocols in general, or a
 
 ## Classes
 
-* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
+* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
 
