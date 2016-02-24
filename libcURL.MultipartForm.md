@@ -30,6 +30,7 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)
+* [FormAdd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.FormAdd)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Compare)
