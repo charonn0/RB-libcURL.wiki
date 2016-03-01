@@ -12,7 +12,9 @@ This class can perform both [**synchronous** and **asynchronous**](https://githu
 
 Synchronous requests will be performed on the calling thread; asynchronous requests will be performed on the main event loop. The event loop must be allowed to run in order for asynchronous transfers to operate.
 
-This class uses one [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) and one [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) to perform all transfers, and only one transfer can be processed at a time. The EasyHandle is configured with options that are not the defaults for EasyHandle:
+This class uses one [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) and one [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) to perform all transfers, and only one transfer can be processed at a time. Attempting to initiate a new transfer before the previous transfer completes will raise a [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException) with error number [`CURLM_ADDED_ALREADY` (7)](https://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLMADDEDALREADY).
+
+The EasyHandle is configured with options that are not the defaults for EasyHandle:
 * [FailOnServerError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError) is set to `True`
 * [FollowRedirects](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowRedirects) is set to `True`
 * [AutoReferer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoReferer) is set to `True`
