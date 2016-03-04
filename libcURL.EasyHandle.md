@@ -126,3 +126,6 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpenCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
 * [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSSLInitCallback)
+
+##See also
+* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
