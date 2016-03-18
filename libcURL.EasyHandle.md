@@ -88,6 +88,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [ConnectionTimeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)
 * [ConnectionType As libcURL.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
 * [CookieEngine As libcURL.CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
+* [CWDMethod As libcURL.CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CWDMethod)
 * [DownloadStream As Writeable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DownloadStream)
 * [FailOnServerError As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError)
 * [FollowRedirects As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowRedirects)
