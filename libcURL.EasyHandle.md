@@ -51,7 +51,6 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderReceived)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Progess)
 * [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekStream)
-* [SSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLInit)
 
 ##Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
@@ -81,7 +80,6 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [_curlOpen](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlOpen)
 * [_curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlProgress)
 * [_curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlRead)
-* [_curlSSLInit](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlSSLInit)
 * [_curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlSeek)
 * [_curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlWrite)
 
@@ -131,7 +129,6 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebugCallback)
 * [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpenCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
-* [cURLSSLInitCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSSLInitCallback)
 
 ##See also
 * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
