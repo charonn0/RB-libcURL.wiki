@@ -16,6 +16,8 @@ You should always specify a domain name when setting cookies, especially if you 
 
 Cookies may have an explicit expiration date; those without one expire at the [end of the session](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession). Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change it's expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
 
+The cookie engine can optionally load and store cookies in a text file. You may also share cookies among several instance of `EasyHandle` by using a [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).
+
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Count)
