@@ -1,4 +1,4 @@
-Connection reuse is on by default and will be used if the server supports it. Use the same EasyHandle when making multiple requests of the same server to take advantage of this feature.
+Connection reuse is on by default and will be used if the server and protocol both support it. Use the same EasyHandle when making multiple requests of the same server to take advantage of this feature.
 
 This example retrieves a web page and an image from the same website. If the server supports it then both transfers will use the same connection.
 
