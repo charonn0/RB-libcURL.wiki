@@ -8,7 +8,7 @@
 ##Remarks
 This class presents an interface to libcURL's cookie management subsystem (the "cookie engine"). Each instance of EasyHandle has its own cookie engine. To share cookies among several EasyHandles, refer to the [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle) class.
 
-The cookie engine works much like that in a web browser: automatically collecting cookies when they are received and then sending them back when appropriate. The cookie engine indexes cookies by name and domain. Cookies are only sent if the remote host matches the domain. 
+The cookie engine works much like that in a web browser: automatically collecting cookies when they are received, automatically then sending them back when appropriate. and deleting them when they expire or a new session is begun. The cookie engine indexes cookies by name and domain. Cookies are only sent if the remote host matches the domain. 
 
 You may set/update cookies by calling the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method. Existing cookies with the same name and domain are overwritten.
 
