@@ -6,7 +6,15 @@
 ```
 
 ##Remarks
-Gets and sets the CWD method to use with FTP.
+The CWD method is how libcURL will traverse FTP directory paths. 
+
+###libcURL.CWDMethod enum members
+
+|Name|Comment|
+|----|-------|
+|`CWDMethod.Multi`|Default, performs separate `CWD` commands for each subdirectory. This is the least efficient but most compatible method|
+|`CWDMethod.None`|Performs all commands by passing the complete path to each command. This is the most efficient but least compatible method|
+|`CWDMethod.Single`|Performs a single `CWD` command for using the complete path. This is a middle-ground between the other two methods|
 
 ##See also
 * [CURLOPT_FTP_FILEMETHOD in the libcURL documentation](https://curl.haxx.se/libcurl/c/CURLOPT_FTP_FILEMETHOD.html)
