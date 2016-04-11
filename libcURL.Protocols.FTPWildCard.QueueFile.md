@@ -13,7 +13,7 @@
 |IsDirectory|Boolean|If `True`, the file is actually a directory.|
 |UnixPerms|[Permissions](http://docs.xojo.com/index.php/Permissions)|The Unix-style permissions for the remote file, if available.|
 
-#Return value
+##Return value
 Return `True` to **skip** the file.
 
 ##Remarks
