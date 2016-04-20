@@ -15,7 +15,23 @@
 Returns `True` if the entire command line was parsed without error, otherwise returns False.
 
 ##Remarks
-Parses a curl command line and sets the corresponding options on the passed instance of cURLClient.
+Parses a curl command line and sets the corresponding options on the passed instance of cURLClient. Only those command line options which directly correspond to a libcURL API call are supported. Options which are implemented by curl but not libcURL (for example, `--limit-rate`) are not supported and will cause the parse operation to fail.
 
+If you specify the URL in the command line then you may pass the empty string as the URL parameter to the Get, Head, Put, Post, and Perform methods of the cURLClient instance. An empty string tells the cURLClient to re-use the most recently specified URL.
+
+Before parsing, all previously set options for the cURLClient instance will be [reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset) to their default values.
+
+##Example
+This example parses the curl command line `curl -L -H "X-Test-Header: testvalue" https://www.example.com/` then performs the transfer:
+
+```vbnet
+  Dim c As New cURLClient
+  If Not libcURL.ParseCommandLine("curl -k -L -H ""X-Test-Header: testvalue"" https://www.example.com/", c) Then
+    MsgBox("Error while parsing command line")
+  End If
+  
+  If Not c.Get("") Then Raise New libcURL.cURLException(c.EasyItem)
+  Dim data As String = c.GetDownloadedData
+```
 ##See also
 * The [`--libcurl`](http://curl.haxx.se/docs/manpage.html#--libcurl) command line argument in the cURL documentation.
