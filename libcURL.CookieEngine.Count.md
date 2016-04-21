@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-The number of unexpired cookies currently known by the cookie engine.
+The number of unexpired cookies currently known by the cookie engine. The index of the last cookie is `Count - 1`.
