@@ -14,7 +14,7 @@
 ###`Value(Integer, String)`
 |Name|Type|Comment|
 |----|----|-------|
-|Index|Integer|The index of the cookie to get. The first cookie is at Index `0`|
+|Index|Integer|The index of the cookie to set. The first cookie is at Index `0`|
 |NewValue|String|The new value for the cookie|
 
 ##Return value
