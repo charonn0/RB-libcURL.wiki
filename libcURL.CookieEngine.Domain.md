@@ -10,7 +10,7 @@
 |Index|Integer|The index of the cookie to get. The first cookie is at Index `0`|
 
 ##Return value
-Returns the domain name associated with the cookie at `Index`. 
+Returns the domain name associated with the cookie at `Index`. If no domain name was specified with the cookie then this method returns `"unknown"`.
 
 ##See also
 * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
