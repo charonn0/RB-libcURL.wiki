@@ -8,15 +8,15 @@
 ##Remarks
 This class presents an interface to libcURL's cookie management subsystem (the "cookie engine"). Each instance of [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) has its own cookie engine. To share cookies among several EasyHandles, refer to the [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle) class.
 
-The cookie engine works much like that in a web browser: automatically collecting cookies when they are received, automatically then sending them back when appropriate. and deleting them when they expire or a new session is begun. The cookie engine indexes cookies by name and domain. Cookies are only sent if the remote host matches the domain. 
+The cookie engine works much like that in a web browser: automatically collecting cookies when they are received, inserting them into subsequent requests when appropriate, and deleting them when they [expire](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) or a [new session](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession) is begun. The cookie engine indexes cookies by name and domain. Cookies are only sent if the remote host matches the domain. 
 
-You may set/update cookies by calling the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method. Existing cookies with the same name and domain are overwritten.
+You may add/update cookies by calling the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method. Existing cookies with the same name and domain are overwritten.
 
 You should always specify a domain name when setting cookies, especially if you are connecting to multiple domains. Cookies without a domain (`""`) will be sent to **all** hosts, will **not** be updated if a remote host uses the `Set-Cookie:` header, and will be sent **in addition** to any same-named cookies which do specify a domain.
 
-Cookies may have an explicit expiration date; those without one expire at the [end of the session](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession). Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change it's expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
+Cookies may have an explicit expiration date; those without one expire at the end of the session. Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change it's expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
 
-The cookie engine can optionally load and store cookies in a text file. 
+The cookie engine can optionally load and store cookies in a text file (Netscape cookiejar format). 
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
