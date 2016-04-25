@@ -1,4 +1,4 @@
-##Synchronicity?
+##Synchrony?
 A synchronous method completes its entire task before returning to the caller. An [asynchronous](https://en.wikipedia.org/wiki/Asynchronous_method_invocation) method starts the task in the background and returns to the caller immediately.
 
 ##Some methods are _more_ synchronous than others.
