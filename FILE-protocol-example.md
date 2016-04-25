@@ -1,24 +1,26 @@
-The `file:` protocol is a URI scheme for accessing files on the local system. libcURL supports this protocol even though it's not really a network protocol at all.
+##Remarks
+The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI scheme for accessing files on the local system. libcURL supports this protocol even though it's not really a network protocol at all.
 
-##Sychronous
+##Examples
+###Sychronous
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file read on the calling thread.
 
 ```vbnet
-Dim curl As New cURLClient
-Dim file As FolderItem ' assume a valid local file
-If curl.Get(file.URLPath) Then
-  Dim data As String = curl.GetDownloadedData()
-Else
-  MsgBox(libcURL.FormatError(curl.LastError))
-End If
+  Dim curl As New cURLClient
+  Dim file As FolderItem ' assume a valid local file
+  If curl.Get(file.URLPath) Then
+    Dim data As String = curl.GetDownloadedData()
+  Else
+    MsgBox(libcURL.FormatError(curl.LastError))
+  End If
 ```
-##Asychronous
+###Asychronous
 This example performs an asynchronous file read in a console application, and prints the output directly to the screen. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet
-Dim curl As New cURLClient
-Dim file As FolderItem ' assume a valid local file
-curl.Get(file.URLPath, stdout) ' stdout implements Writeable
+  Dim curl As New cURLClient
+  Dim file As FolderItem ' assume a valid local file
+  curl.Get(file.URLPath, stdout) ' stdout implements Writeable
   Do
     App.DoEvents() ' async transfers require an event loop!
   Loop Until curl.IsTransferComplete
