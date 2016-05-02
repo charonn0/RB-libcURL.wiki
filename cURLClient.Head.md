@@ -16,6 +16,8 @@ The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-As
 ##Remarks
 Performs a header-only operation using protocol-appropriate semantics (http `HEAD`, etc.) Once the transfer completes, you may access the headers by calling [cURLClient.GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders).
 
+If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL, if any, is reused.)
+
 #See also
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
