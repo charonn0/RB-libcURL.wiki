@@ -33,6 +33,8 @@ Upload the stream represented by `ReadFrom` or the data represented by `Data` us
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
 
+If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL, if any, is reused.)
+
 #See also
 * [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
