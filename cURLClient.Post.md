@@ -32,6 +32,8 @@ To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VAL
 
 To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
 
+If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL, if any, is reused.)
+
 ##See also
 * [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [EasyHandle.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
