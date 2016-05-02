@@ -16,3 +16,6 @@ Returns the string value of the cookie at `Index` using the format specified by 
 * `FORMAT_HTTP`: HTTP `Set-Cookie` header, for example: `Set-Cookie: CookieName=CookieValue; domain=example.com`
 
 Either format can be passed back to libcURL by using the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method.
+
+##Remarks
+If you attempt to access an `Index` that is not present in the list, an **OutOfBoundsException** will be raised. If there are no cookies in the list or the CookieEngine is not enabled, then a **NilObjectException** will be raised. If you specify an unknown `StringFormat` then an **UnsupportedFormatException** will be raised.
