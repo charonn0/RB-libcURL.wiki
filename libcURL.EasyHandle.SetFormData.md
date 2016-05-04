@@ -18,7 +18,7 @@
 
 
 ##Remarks
-To encode the form using `multipart/form-data`, pass a `MultipartForm` object. You may also pass a `Dictionary` of `NAME`:`VALUE` pairs to be [automatically converted](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert) into a `MultipartForm`. When passing a `Dictionary`, `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+To encode the form using `multipart/form-data`, pass a `MultipartForm` object. You may also pass a `Dictionary` of `NAME`:`VALUE` pairs to be [automatically converted](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert) into a `MultipartForm`
 
 To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements. The form will be encoded as `application/x-www-form-urlencoded`.
 
