@@ -106,6 +106,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [UploadStream As Readable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream)
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL)
 * [UseErrorBuffer As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseErrorBuffer)
+* [UseProgressEvent As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseProgressEvent)
 * [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName)
 * [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)
