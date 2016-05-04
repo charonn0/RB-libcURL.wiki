@@ -7,10 +7,10 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|dlTotal|UInt64|The total number of bytes libcURL expects to download in this transfer.|
-|dlNow|UInt64|The number of bytes downloaded so far.|
-|ulTotal|UInt64|The total number of bytes libcURL expects to upload in this transfer.|
-|ulNow|UInt64|The number of bytes uploaded so far.|
+|dlTotal|`Int64`|The total number of bytes libcURL expects to download in this transfer.|
+|dlNow|`Int64`|The number of bytes downloaded so far.|
+|ulTotal|`Int64`|The total number of bytes libcURL expects to upload in this transfer.|
+|ulNow|`Int64`|The number of bytes uploaded so far.|
 
 ##Return value
 Return `True` to **abort** the transfer.
