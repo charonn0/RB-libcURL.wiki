@@ -2,7 +2,7 @@
 
 ##Event Signature
 ```vbnet
- Event Function Progress(dlTotal As UInt64, dlnow As UInt64, ultotal As UInt64, ulnow As UInt64) As Boolean
+ Event Function Progress(dlTotal As UInt64, dlNow As UInt64, ulTotal As UInt64, ulNow As UInt64) As Boolean
 ```
 ##Parameters
 |Name|Type|Comment|
