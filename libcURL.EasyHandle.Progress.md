@@ -2,16 +2,16 @@
 
 ##Event Signature
 ```vbnet
- Event Function Progress(dlTotal As UInt64, dlnow As UInt64, ultotal As UInt64, ulnow As UInt64) As Boolean
+ Event Function Progress(dlTotal As Int64, dlNow As Int64, ulTotal As Int64, ulNow As Int64) As Boolean
 ```
 
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|`dltotal`|`UInt64`|total number of bytes libcurl expects to download in this transfer|
-|`dlnow`|`UInt64`|number of bytes downloaded so far|
-|`ultotal`|`UInt64`|total number of bytes libcurl expects to upload in this transfer. 
-|`ulnow`|`UInt64`|number of bytes uploaded so far|
+|`dltotal`|`Int64`|total number of bytes libcurl expects to download in this transfer|
+|`dlnow`|`Int64`|number of bytes downloaded so far|
+|`ultotal`|`Int64`|total number of bytes libcurl expects to upload in this transfer. 
+|`ulnow`|`Int64`|number of bytes uploaded so far|
 
 ##Return Value
 Return `True` to abort the transfer.

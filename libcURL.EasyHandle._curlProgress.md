@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Private Function _curlProgress(dlTotal As UInt64, dlnow As UInt64, ultotal As UInt64, ulnow As UInt64) As Integer
+ Private Function _curlProgress(dlTotal As Int64, dlNow As Int64, ulTotal As Int64, ulNow As Int64) As Integer
 ```
 
 ##Remarks
