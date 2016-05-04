@@ -2,7 +2,7 @@
 
 ##Event Signature
 ```vbnet
- Event Sub HeaderReceived(HeadersLine As String)
+ Event Sub HeaderReceived(HeaderLine As String)
 ```
 
 ##Remarks
