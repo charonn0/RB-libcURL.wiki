@@ -31,6 +31,9 @@ See [this page](http://curl.haxx.se/libcurl/c/CURLOPT_WILDCARDMATCH.html#DESCRIP
 
 You may also implement custom pattern matching by setting `CustomMatch=True` and handling the `PatternMatch` event.
 
+###Downloading to memory
+You may avoid writing downloaded data to disk by setting the `LocalRoot` to `Nil` and handling the `DataAvailable` event.
+
 ##Event Definitions
 * [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.PatternMatch)
 * [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.QueueFile)
