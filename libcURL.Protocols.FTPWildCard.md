@@ -35,6 +35,7 @@ You may also implement custom pattern matching by setting `CustomMatch=True` and
 You may avoid writing downloaded data to disk by setting the `LocalRoot` property (or the `LocalFile` parameter to the `QueueFile` event) to `Nil` and handling the `DataAvailable` event.
 
 ##Event Definitions
+* [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
 * [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.PatternMatch)
 * [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.QueueFile)
 
