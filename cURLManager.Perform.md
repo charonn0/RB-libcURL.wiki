@@ -10,7 +10,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate upon.|
-|ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)| Uploaded data (if any) will be read from this object.|
+|ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)| Uploaded data (if any) will be [read](http://docs.xojo.com/index.php/Readable.Read) from this object.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object.|
 
 ##Return value
