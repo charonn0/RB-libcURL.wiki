@@ -1,5 +1,5 @@
 #Remarks
-The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI scheme for accessing files on the local system. libcURL supports this protocol even though it's not really a network protocol at all.
+The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI scheme for reading and writing files on the local system. libcURL supports this protocol even though it's not really a network protocol at all.
 
 #Examples
 ##Reading a file
