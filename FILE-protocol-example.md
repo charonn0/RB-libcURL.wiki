@@ -8,7 +8,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 
 ```vbnet
   Dim curl As New cURLClient
-  Dim file As FolderItem ' assume a valid local file
+  Dim file As FolderItem  = SpecialFolder.Desktop.Child("test.txt")
   If curl.Get(file.URLPath) Then
     Dim data As String = curl.GetDownloadedData()
   Else
@@ -20,7 +20,7 @@ This example performs an asynchronous file read in a console application, and pr
 
 ```vbnet
   Dim curl As New cURLClient
-  Dim file As FolderItem ' assume a valid local file
+  Dim file As FolderItem = SpecialFolder.Desktop.Child("test.txt")
   curl.Get(file.URLPath, stdout) ' stdout implements Writeable
   Do
     App.DoEvents() ' async transfers require an event loop!
@@ -37,7 +37,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 
 ```vbnet  
   Dim curl As New cURLClient
-  Dim file As FolderItem = GetSaveFolderItem("", "")
+  Dim file As FolderItem = SpecialFolder.Desktop.Child("test.txt")
   If Not curl.Put(file.URLPath, "Hello, world!") Then
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
