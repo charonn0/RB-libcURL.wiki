@@ -17,3 +17,5 @@ This example retrieves a web page and an image from the same website. If the ser
 ```
 
 To disable connection reuse, set [EasyHandle.AutoDisconnect](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect) to `True`.
+
+Refer to the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class for HTTP [pipelining](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining) and [multiplexing](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPMultiplexing).
