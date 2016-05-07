@@ -38,6 +38,8 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.SetOption)
 
 ##Properties
+* [HTTPMultiplexing As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPMultiplexing)
+* [HTTPPipelining As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining)
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Instances)
 
 ##See also
