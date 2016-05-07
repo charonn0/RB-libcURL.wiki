@@ -6,7 +6,6 @@
 ```
 ##Remarks
 Get and sets whether two (or more) HTTP requests which are added to the same `MultiHandle` can be multiplexed over the same connection. libcURL must have been built with HTTP/2 support to use this option.
-  '
 
 ##See also
 * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[HTTPPipelining](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining)
