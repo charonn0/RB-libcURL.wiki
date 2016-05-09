@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the cookie to get.|
-|Domain|String|The domain of the cookie to get.|
+|Domain|String|The [domain](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine#domain-name-matching) of the cookie to get.|
 
 ##Return value
 The value of the cookie named `Name` set for host `Domain`, or the empty string ("") if no cookie is found.
