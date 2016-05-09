@@ -18,6 +18,21 @@ Cookies may have an explicit expiration date; those without one expire at the en
 
 The cookie engine can optionally load and store cookies in a text file (Netscape cookiejar format). 
 
+###Domain name matching
+Handling cookies correctly means understanding how libcurl decides to send a particular cookie to a given server. Each cookie is associated with a domain name. This domain name might be fully-qualified (e.g. `www.example.com` or it might omit some or all subdomains (e.g. `.example.com` or `example.com`). A cookie is sent if its domain "tail" matches the server's domain, for example the server at `www.example.com` would receive cookies for `.example.com` but not `api.example.com`.
+
+This table lists the result of several example comparisons:
+
+||`example.com`|`www.example.com`|`api.example.com`|`www.example.net`|
+|---|---|---|---|---|---|
+|`example.com`|True|True|True|False|
+|`www.example.com`|True|True|False|False|
+|`api.example.com`|True|False|True|False|
+|`www.example.net`|False|False|False|True|
+
+`example.com` is equivalent to `.example.com` for the purposes of comparison.
+
+
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Count)
