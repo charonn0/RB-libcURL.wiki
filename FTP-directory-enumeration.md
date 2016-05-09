@@ -6,19 +6,18 @@ This example is a console application that prints the name of every file and dir
 ```vbnet
 Class App
 Inherits ConsoleApplication
-		Event Function Run(args() as String) As Integer
-		  Dim w As New libcURL.Protocols.FTPWildCard
-		  AddHandler w.QueueFile, WeakAddressOf QueueFileHandler
-		  Dim c As New cURLClient(w)
-		  If Not c.Get("ftp://ftp.example.com/public/*") Then 
-                     Raise New libcURL.cURLException(w)
-                  End If
-		End Function
+     Event Function Run(args() as String) As Integer
+        Dim w As New libcURL.Protocols.FTPWildCard
+        AddHandler w.QueueFile, WeakAddressOf QueueFileHandler
+        Dim c As New cURLClient(w)
+        If Not c.Get("ftp://ftp.example.com/public/*") Then 
+           Raise New libcURL.cURLException(w)
+        End If
+     End Function
 
-		Private Function QueueFileHandler(Sender As libcURL.Protocols.FTPWildCard, RemoteName As String, ByRef LocalFile As FolderItem, IsDirectory As Boolean, UnixPerms As Permissions) As Boolean
-		  Print(RemoteName)
-		  Return True ' skip the download
-		End Function
+     Private Function QueueFileHandler(Sender As libcURL.Protocols.FTPWildCard, RemoteName As String, ByRef LocalFile As FolderItem, IsDirectory As Boolean, UnixPerms As Permissions) As Boolean
+        Print(RemoteName)
+        Return True ' skip the download
+     End Function
 End Class
-
 ```
