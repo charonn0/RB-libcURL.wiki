@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|OptionNumber|Integer|A cURL option number|
+|OptionNumber|Integer|A [cURL option number](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html)|
 |NewValue|Variant (see remarks)|The new value for the option|
 
 ##Return value
