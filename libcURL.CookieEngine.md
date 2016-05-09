@@ -12,26 +12,11 @@ The cookie engine works much like that in a web browser: automatically collectin
 
 You may add/update cookies by calling the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method. Existing cookies with the same name and domain are overwritten.
 
-You should always specify a domain name when setting cookies, especially if you are connecting to multiple domains. Cookies without a domain (`""`) will be sent to **all** hosts, will **not** be updated if a remote host uses the `Set-Cookie:` header, and will be sent **in addition** to any same-named cookies which do specify a domain.
+You should always specify a [domain name](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) when setting cookies, especially if you are connecting to multiple domains. Cookies without a domain (`""`) will be sent to **all** hosts, will **not** be updated if a remote host uses the `Set-Cookie:` header, and will be sent **in addition** to any same-named cookies which do specify a domain.
 
 Cookies may have an explicit expiration date; those without one expire at the end of the session. Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change it's expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
 
 The cookie engine can optionally load and store cookies in a text file (Netscape cookiejar format). 
-
-###Domain name matching
-Handling cookies correctly means understanding how libcurl decides to send a particular cookie to a given server. Each cookie is associated with a domain name. This domain name might be fully-qualified (e.g. `www.example.com` or it might omit some or all subdomains (e.g. `.example.com` or `example.com`). A cookie is sent if its domain "tail" matches the server's domain, for example the server at `www.example.com` would receive cookies for `.example.com` but not `api.example.com`.
-
-This table lists the result of several example comparisons:
-
-||`example.com`|`www.example.com`|`api.example.com`|`www.example.net`|
-|---|---|---|---|---|---|
-|`example.com`|True|True|True|False|
-|`www.example.com`|True|True|False|False|
-|`api.example.com`|True|False|True|False|
-|`www.example.net`|False|False|False|True|
-
-`example.com` is equivalent to `.example.com` for the purposes of comparison.
-
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
@@ -61,3 +46,4 @@ This table lists the result of several example comparisons:
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
 * [HTTP Cookie specification](http://curl.haxx.se/rfc/cookie_spec.html) in the libcURL documentation.
+* [HTTP Cookies Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example)
