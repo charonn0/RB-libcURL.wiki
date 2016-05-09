@@ -86,6 +86,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 
 ##Properties
 * [AutoDisconnect As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect)
+* [AutoReferer As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoReferer)
 * [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
 * [ConnectionTimeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)
 * [ConnectionType As libcURL.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
