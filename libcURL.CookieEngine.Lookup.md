@@ -8,7 +8,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |CookieName|String|The name of the cookie to locate|
-|CookieDomain|String|The [domain name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine#domain-name-matching) of the cookie to locate|
+|CookieDomain|String|The [domain name](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) of the cookie to locate|
 |StartWith|Integer|Optional. If specified, the index to begin searching at|
 |Strict|Boolean|Optional. If `False` then less-strict matching will be applied.|
 
