@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Item
+#[libcURL](httpsithub.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Item
 
 ##Method Signature
 ```vbnet
@@ -14,7 +14,7 @@
 A copy of the string at `Index`.
 
 ##Remarks
-If the list does not contain a string at `Index` (or the list is empty,) an **OutOfBoundsException** will be raised. If the next item it the list invalid, a **NilObjectException** will be raised.
+If the list does not contain a string at `Index` (or the list is empty,) an **OutOfBoundsException** will be raised. If the next item in the list is invalid, a **NilObjectException** will be raised.
 
 ###Performance considerations
 Each invocation traverses the list from `0` to `Index`. As such, the execution time to scan the entire list rises exponentially with the number of items. It is much, much faster to [convert the list into a string array](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert), and then use Xojo's built-in array manipulation methods to scan the list.
