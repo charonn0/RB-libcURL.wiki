@@ -1,6 +1,6 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).AddElement
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Function AddElement(Name As String, Value As String) As Boolean
  Function AddElement(Name As String, Value As FolderItem, ContentType As String = "") As Boolean
