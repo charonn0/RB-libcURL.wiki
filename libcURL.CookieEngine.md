@@ -14,7 +14,7 @@ You may add/update cookies by calling the [SetCookie](https://github.com/charonn
 
 You should always specify a [domain name](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) when setting cookies, especially if you are connecting to multiple domains. Cookies without a domain (`""`) will be sent to **all** hosts, will **not** be updated if a remote host uses the `Set-Cookie:` header, and will be sent **in addition** to any same-named cookies which do specify a domain.
 
-Cookies may have an explicit expiration date; those without one expire at the end of the session. Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change it's expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
+Cookies may have an explicit expiration date; those without one expire at the end of the session. Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change its expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
 
 The cookie engine can optionally load and store cookies in a text file (Netscape cookiejar format). 
 
