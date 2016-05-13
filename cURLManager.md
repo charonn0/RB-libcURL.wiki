@@ -31,7 +31,6 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
 * [Cookies](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Cookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
-* [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
 * [GetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetCookie)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetInfo)
@@ -45,6 +44,10 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
 * [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestMethod)
+
+##Properties
+* [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
+* [IsSSLCertOK](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsSSLCertOK)
 
 ##See also
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
