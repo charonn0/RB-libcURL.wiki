@@ -13,7 +13,7 @@
 Returns `True` on success.
 
 ##Remarks
-Flushes all cookies to a file. If no file is specified then the [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar) is used.
+Flushes all cookies to `CookieFile`. If no `CookieFile` is specified then the [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar) is used.
 
 ##Minimum version
 This method is not available to versions of libcURL prior to 7.17.1.
