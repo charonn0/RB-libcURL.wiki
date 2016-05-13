@@ -31,7 +31,6 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
 * [Cookies](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Cookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
-* [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
 * [Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
 * [GetCookie](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetCookie)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData)
@@ -49,6 +48,10 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
 * [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestMethod)
+
+##Properties
+* [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
+* [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.IsSSLCertOK)
 
 ##Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
