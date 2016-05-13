@@ -19,4 +19,4 @@ Finds the cookie matching the `Name` and `Domain` parameters. If `Domain` is `""
 ##See also
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
 * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
-  
+* [HTTP Cookies example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#read-a-cookie)
