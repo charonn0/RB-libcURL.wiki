@@ -10,7 +10,7 @@
 |CookieFile|FolderItem|Optional. If specified, the file to save cookies to.|
 
 ##Return value
-Returns `True` on success.
+Returns `True` on success. If this method returns false then check [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) on the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) that owns the CookieEngine instance.
 
 ##Remarks
 Flushes all cookies to `CookieFile`. If no `CookieFile` is specified then the [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar) is used.
