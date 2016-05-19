@@ -8,7 +8,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|List|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. If specified, the return value from a previous call to this method.|
+|List|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. If specified, the return value from a previous call to this method (or any existing list of headers.)|
 |Name|String|The header name. If the header already exists it will be replaced. Pass an empty string to clear all headers previously set by this function.|
 |Value|String|The header value. Pass an empty string to clear the named header|
 
