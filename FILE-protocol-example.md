@@ -3,7 +3,7 @@ The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI s
 
 #Examples
 ##Reading a file
-###Sychronous read
+###Synchronous read
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file read on the calling thread.
 
 ```vbnet
@@ -15,7 +15,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
-###Asychronous read
+###Asynchronous read
 This example performs an asynchronous file read in a console application, and prints the output directly to the screen. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet
@@ -32,7 +32,7 @@ This example performs an asynchronous file read in a console application, and pr
 ```
 
 ##Writing a file
-###Sychronous write
+###Synchronous write
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file write on the calling thread.
 
 ```vbnet  
@@ -42,7 +42,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
-###Asychronous write
+###Asynchronous write
 This example performs an asynchronous file write in a console application. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet
