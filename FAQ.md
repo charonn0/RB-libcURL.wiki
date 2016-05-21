@@ -1,7 +1,7 @@
 ##I found a bug!
 First, make sure you are using the latest revision of the master branch. If you have the latest revision and the bug persists, then you should [create a new issue](https://github.com/charonn0/RB-libcURL/issues) in the bug tracker.
 
-If you also know how to fix the bug, then please [create a pull request](https://github.com/charonn0/RB-libcURL/compare?expand=1) against the latest revision on the master branch in addition to creating an issue (and reference the issue number in your pull request.) [See below](https://github.com/charonn0/RB-libcURL/wiki/_new#style-guide) for the code style guide.
+If you also know how to fix the bug, then please [create a pull request](https://github.com/charonn0/RB-libcURL/compare?expand=1) against the latest revision on the master branch in addition to creating an issue (and reference the issue number in your pull request.) [See below](https://github.com/charonn0/RB-libcURL/wiki/FAQ#style-guide) for the code style guide.
 
 ##I need HALP!
 Unfortunately, Github doesn't offer any kind of user forum feature for projects. If you need help with using this project then you should post on the [Xojo forums](https://forum.xojo.com/). I regularly check the forums for interesting topics, and a topic about one of my projects will certainly catch my eye.
