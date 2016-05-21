@@ -5,3 +5,4 @@
 * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
 * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
 * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
+* [FAQ](https://github.com/charonn0/RB-libcURL/wiki/FAQ)
