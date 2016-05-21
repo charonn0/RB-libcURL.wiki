@@ -1,10 +1,24 @@
+##I just got here, where do I start?
+Use the cURLClient class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the examples section for some usage examples of the cURLClient class.
+
+
+##I need HALP!
+Unfortunately, Github doesn't offer any kind of user forum feature for projects. If you need help with using this project then you should post on the [Xojo forums](https://forum.xojo.com/). I regularly check the forums for interesting topics, and a topic about one of my projects will certainly catch my eye.
+
+##What are these `Readable` and `Writeable` parameters for?
+In many places in this project you will see methods that accept a [Readable](http://docs.xojo.com/index.php/Readable) and/or [Writeable](http://docs.xojo.com/index.php/Writeable) object as a parameter, for example [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get) or [MultipartForm.Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize),. If you're not very familiar with them then you might be confounded by what you're expected to do and why you can't just use a plain old string.
+
+By using these class interfaces we get several important benefits that are absent when passing strings around.
+
+For one, it means we can automatically support any class that implements these interfaces. This includes a number of built-in classes such as the BinaryStream, TCPSocket, IPCSocket, StdIn, StdErr, and StdOut.
+
+Another benefit is the dramatic performance boost. Strings are immutable in RB/Xojo, which means that any change involves allocating new memory and copying the old memory. Downloads and uploads might involve millions of small reads and writes and the size of the strings being copied can become exceedingly large (hundreds or thousands of MB).
+By eliminating the copying we can reduce CPU load and memory churn. This also minimizes the total memory use to (at most) the size of the data. ([more info](http://www.boredomsoft.org/string-building-in-realbasic.bs))
+
 ##I found a bug!
 First, make sure you are using the latest revision of the master branch. If you have the latest revision and the bug persists, then you should [create a new issue](https://github.com/charonn0/RB-libcURL/issues) in the bug tracker.
 
 If you also know how to fix the bug, then please [create a pull request](https://github.com/charonn0/RB-libcURL/compare?expand=1) against the latest revision on the master branch in addition to creating an issue (and reference the issue number in your pull request.) [See below](https://github.com/charonn0/RB-libcURL/wiki/FAQ#style-guide) for the code style guide.
-
-##I need HALP!
-Unfortunately, Github doesn't offer any kind of user forum feature for projects. If you need help with using this project then you should post on the [Xojo forums](https://forum.xojo.com/). I regularly check the forums for interesting topics, and a topic about one of my projects will certainly catch my eye.
 
 ##I have an idea!
 This is an open-source project so contributions are of course welcome. Even if you don't have any code to contribute, ideas and suggestions can be [submitted as issues](https://github.com/charonn0/RB-libcURL/issues) in the bug tracker using the "suggestion" tag.
