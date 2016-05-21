@@ -14,23 +14,25 @@ If you do have code to contribute then you should [create a pull request](https:
 ###Style Guide
 When contributing code, please make an effort to conform to these guidelines.
 
-1. All variables, constants, methods, etc. should have meaningful names, given in CamelCase. If a method performs an action then the method name should include the action name; methods themselves should be written such that their entire purpose can be summed up in one or two words (i.e. the method name) plus the names and types of the parameters and return value. This does not mean that names should be phrases describing the method: `CreateOrOpenFileAndMoveToEnd(Path As String)` is bad ; `OpenFile(Path As String, Create As Boolean, Position As Integer)` is good.
+1. All variables, constants, methods, etc. should have concise yet meaningful names, given in CamelCase. 
 
-2. Callback methods must explicitly declare their calling convention, even if it's not required. 
+1. If a method performs an action then the method name should include the action name; methods themselves should be written such that their entire purpose can be summed up in one or two words (i.e. the method name) plus the names and types of the parameters and return value. This does not mean that names should be phrases describing the method: `CreateOrOpenFileAndMoveToEnd(Path As String)` is bad ; `OpenFile(Path As String, Create As Boolean, Position As Integer)` is good.
 
-3. `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument.
+1. Callback methods must explicitly declare their calling convention, even if it's not required. 
 
-4. Destructor methods are always private.
+1. `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument.
 
-5. The lexical scope of any variable shall default to private. It can only be promoted to protected if you have a reason, and to public if your reason is good. Global scope requires a damned good reason.
+1. The lexical scope of any variable shall default to private. It can only be promoted to protected if you have a reason, and to public if your reason is good. Global scope requires a damned good reason. Destructor methods are always private.
 
-6. All variables, etc. should organized in the narrowest possible _logical_ scope. For example, a method that operates on a class should be defined in that class rather than in some "helpers" module.
+1. If a class has many Constructor methods, you should consider changing some of them into shared methods with more meaningful names. 
 
-7. `Operator_Convert() As PRIMITIVE` is forbidden. "PRIMITIVE" means any type that is not a class, array, structure, or enum.
+1. All variables, etc. should organized in the narrowest possible _logical_ scope. For example, a method that operates on a class should be defined in that class rather than in some "helpers" module.
 
-8. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
+1. `Operator_Convert() As PRIMITIVE` is forbidden. "PRIMITIVE" means any type that is not a class, array, structure, or enum.
 
-9. In accord with #6, the loop variable in a For loop should be declared withing the For statement. For example:
+1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
+
+1. In accord with #6, the loop variable in a For loop should be declared withing the For statement. For example:
 ```vbnet
  For i As Integer = 0 To 9
 ```
