@@ -77,6 +77,7 @@ RB-libcURL will raise a PlatformNotSupportedException when used if all required 
 * [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [HTTP TRACE](https://github.com/charonn0/RB-libcURL/wiki/HTTP-TRACE-Example)
 * [HTTP Cookies](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example)
+* [HTTP GET via a proxy server](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Via-Proxy-Example)
 * [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
 * [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
 * [FTP custom commands](https://github.com/charonn0/RB-libcURL/wiki/FTP-custom-commands)
