@@ -6,7 +6,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 
 ```vbnet
   Dim curl As New cURLClient
-  curl.Proxy.Address = "proxy.example.com" ' setting the address enables proxying
+  curl.Proxy.Address = "192.168.1.10" ' setting the address enables proxying
   curl.Proxy.Port = 1081 ' default is 1080
   curl.Proxy.Username = "foo" ' optional
   curl.Proxy.Password = "bar" ' optional
