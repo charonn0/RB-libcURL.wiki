@@ -48,7 +48,7 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. All variables, etc. should organized in the narrowest possible _logical_ scope. For example, a method that operates on a class should be defined in that class rather than in some "helpers" module.
 
-1.  "Helpers" modules are forbidden.
+1.  "Helpers" modules are forbidden except as private submodules (i.e., inaccessible to users.)
 
 1. `Operator_Convert() As PRIMITIVE` is forbidden. "PRIMITIVE" means any type that is not a class, array, structure, or enum.
 
