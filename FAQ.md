@@ -42,7 +42,7 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument.
 
-1. The lexical scope of any variable shall default to private. It can only be promoted to protected if you have a reason, and to public if your reason is good. Global scope requires a damned good reason. Destructor methods are always private.
+1. The lexical scope of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
 
 1. If a class has many Constructor methods, you should consider changing some of them into shared methods with more meaningful names. 
 
