@@ -54,7 +54,7 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
 
-1. In accord with #6, the loop variable in a For loop should be declared withing the For statement. For example:
+1. In accord with #7, the loop variable in a For loop should be declared withing the For statement. For example:
 ```vbnet
  For i As Integer = 0 To 9
 ```
