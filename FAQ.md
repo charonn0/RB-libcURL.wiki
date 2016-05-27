@@ -48,6 +48,8 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. All variables, etc. should organized in the narrowest possible _logical_ scope. For example, a method that operates on a class should be defined in that class rather than in some "helpers" module.
 
+1.  "Helpers" modules are forbidden.
+
 1. `Operator_Convert() As PRIMITIVE` is forbidden. "PRIMITIVE" means any type that is not a class, array, structure, or enum.
 
 1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
