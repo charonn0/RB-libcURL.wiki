@@ -1,5 +1,5 @@
 * [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL)
-    * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager)
+    * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager)
       * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
     * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)
       * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
