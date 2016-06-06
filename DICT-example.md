@@ -2,7 +2,7 @@
 The [DICT](https://en.wikipedia.org/wiki/DICT) protocol is for requesting the definition of words over the Internet. 
 
 ##Examples
-###Synchronoous
+###Synchronous
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) DICT request on the calling thread for the word "antediluvian":
 
 ```vbnet
