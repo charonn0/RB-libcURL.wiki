@@ -10,7 +10,7 @@
 ###`Serialize(Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|The serialized form will be written to this object.|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|A serialized representation of the form will be written to this object.|
 
 ##Return value
 ###`Serialize()`
