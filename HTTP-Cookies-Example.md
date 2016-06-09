@@ -40,3 +40,20 @@ Else
   MsgBox(libcURL.FormatError(curl.LastError))
 End If
 ```
+
+###Read multiple cookies
+This example gets the names and values of all the cookies set by `www.example.com`, and stores them in a Dictionary:
+```vbnet
+  Dim curl As New cURLClient
+  curl.Cookies.Enabled = True
+  If curl.Get("http://www.example.com/") Then
+    Dim cookies As New Dictionary
+    Dim i As Integer = -1
+    Do
+      i = curl.Cookies.Lookup("", "www.example.com", i + 1)
+      If i > -1 Then cookies.Value(curl.Cookies.Name(i)) = curl.Cookies.Value(i)
+    Loop Until i = -1
+    ' done
+  Else
+    MsgBox(libcURL.FormatError(curl.LastError))
+  End If
