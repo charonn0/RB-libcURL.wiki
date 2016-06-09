@@ -18,7 +18,7 @@ This table lists the result of several example comparisons:
 
 ##Examples
 ###Set a cookie
-This example sets a cookie named `foo` with the value `bar` for the domain name `.example.com`:
+This example sets a cookie named `foo` with the value `bar` for all domain names matching `.example.com`:
 ```vbnet
 Dim curl As New cURLClient
 curl.Cookies.Enabled = True
