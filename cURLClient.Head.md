@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).Head
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Head
 
 ##Method Signatures
 ```vbnet
@@ -14,11 +14,11 @@
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns `True` on success..
 
 ##Remarks
-Performs a header-only operation using protocol-appropriate semantics (http `HEAD`, etc.) Once the transfer completes, you may access the headers by calling [cURLClient.GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetResponseHeaders).
+Performs a header-only operation using protocol-appropriate semantics (http `HEAD`, etc.) Once the transfer completes, you may access the headers by calling [cURLClient.GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetResponseHeaders).
 
 If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3).)
 
 #See also
-* [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
-* [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
-* [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Put)
+* [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)
+* [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)
+* [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put)

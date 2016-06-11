@@ -1,5 +1,5 @@
 ##Remarks
-libcURL supports several proxy types, but basic use is the same for all of them. To enable proxying on an instance of EasyHandle or cURLClient, specify the proxy address, port, type, username, etc. to the appropriate instance of [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine) (e.g. [EasyHandle.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine), [cURLClient.Proxy](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Proxy)).
+libcURL supports several proxy types, but basic use is the same for all of them. To enable proxying on an instance of EasyHandle or cURLClient, specify the proxy address, port, type, username, etc. to the appropriate instance of [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine) (e.g. [EasyHandle.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine), [cURLClient.Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)).
 
 ##Example
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP GET request on the calling thread using a SOCKS5 proxy server.

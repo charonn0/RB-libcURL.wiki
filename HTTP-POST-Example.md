@@ -1,5 +1,5 @@
 ##Form encoding
-HTML forms may be encoded as either `multipart/form-data` ("multipart") or `application/x-www-form-urlencoded` ("URL encoded"). Multipart forms can contain files for upload whereas URL encoded forms can contain only `"Key=Value"` strings. As such, to have the `cURLClient` class use a URL encoded form pass a String array to the [`Post`](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post) method; to use a multipart form pass a [`Dictionary`](http://docs.xojo.com/index.php/Dictionary).
+HTML forms may be encoded as either `multipart/form-data` ("multipart") or `application/x-www-form-urlencoded` ("URL encoded"). Multipart forms can contain files for upload whereas URL encoded forms can contain only `"Key=Value"` strings. As such, to have the `cURLClient` class use a URL encoded form pass a String array to the [`Post`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post) method; to use a multipart form pass a [`Dictionary`](http://docs.xojo.com/index.php/Dictionary).
 
 ***
 

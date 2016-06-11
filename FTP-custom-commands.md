@@ -1,5 +1,5 @@
 ##Remarks
-libcURL can be used to send arbitrary FTP command sequences before and/or after an FTP transfer completes. This can be used to, for example, delete remote files or send server-specific setup or tear-down commands. The general idea is to tell libcURL to perform a [headers-only transfer](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head) on a FTP directory URL. libcURL will establish the FTP session, `CWD` into the remote directory specified in the URL, and then execute any custom commands.
+libcURL can be used to send arbitrary FTP command sequences before and/or after an FTP transfer completes. This can be used to, for example, delete remote files or send server-specific setup or tear-down commands. The general idea is to tell libcURL to perform a [headers-only transfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head) on a FTP directory URL. libcURL will establish the FTP session, `CWD` into the remote directory specified in the URL, and then execute any custom commands.
 
 Commands are formatted as a linked list of strings which will be passed verbatim to the server. Use the [`ListPtr`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr) class to construct the list:
 

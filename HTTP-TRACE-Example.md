@@ -1,5 +1,5 @@
 ##Synchronous
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP TRACE request on the calling thread. TRACE is semantically a download operation, so we use download semantics while overriding the default method (GET) by using [cURLClient.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestMethod).
+This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP TRACE request on the calling thread. TRACE is semantically a download operation, so we use download semantics while overriding the default method (GET) by using [cURLClient.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod).
 
 ```vbnet
   Dim curl As New cURLClient
@@ -11,7 +11,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
   End If
 ```
 ##Asynchronous
-This example performs an asynchronous HTTP TRACE request in a console application, and prints the output directly to the screen. TRACE is semantically a download operation, so we use download semantics while overriding the default method (GET) by using [cURLClient.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestMethod). The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
+This example performs an asynchronous HTTP TRACE request in a console application, and prints the output directly to the screen. TRACE is semantically a download operation, so we use download semantics while overriding the default method (GET) by using [cURLClient.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod). The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet
   Dim curl As New cURLClient

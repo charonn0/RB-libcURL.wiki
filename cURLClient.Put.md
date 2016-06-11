@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).Put
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Put
 
 ##Method Signatures
 ```vbnet
@@ -14,7 +14,7 @@
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put.|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
 
 ###`Put(String, Readable, Writeable)`
@@ -22,7 +22,7 @@
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put.|
 |ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)| Uploaded data will be [read](http://docs.xojo.com/index.php/Readable.Read) from this object.|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.GetDownloadedData).|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
 
 ##Return value
@@ -37,6 +37,6 @@ If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e.
 
 #See also
 * [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
-* [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get)
-* [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Head)
-* [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Post)
+* [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)
+* [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)
+* [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)

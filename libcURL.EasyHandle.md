@@ -7,7 +7,7 @@
 ```
 
 ##Remarks
-This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class to manage the EasyHandle for you. You can implement protocol-specific subclasses of EasyHandle and still use the cURLClient class to manage them (e.g. the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class.)
+This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to manage the EasyHandle for you. You can implement protocol-specific subclasses of EasyHandle and still use the cURLClient class to manage them (e.g. the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class.)
 
 ###Basic use
 Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.

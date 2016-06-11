@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).DebugMessage
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).DebugMessage
 
 ##Event Signature
 ```vbnet
@@ -15,4 +15,4 @@ This event is raised only if [EasyHandle](https://github.com/charonn0/RB-libcURL
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
-* [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient).[EasyItem](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.EasyItem)
+* [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[EasyItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)

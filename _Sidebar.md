@@ -1,6 +1,6 @@
 * [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL)
-    * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager)
-      * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient)
+    * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager)
+      * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)
     * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)
       * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
         * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)

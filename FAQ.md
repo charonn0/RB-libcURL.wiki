@@ -1,5 +1,5 @@
 ##I just got here, where do I start?
-Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some usage examples of the cURLClient class.
+Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some usage examples of the cURLClient class.
 
 
 ##I need HALP!
@@ -14,7 +14,7 @@ libcURL waits until the next transfer attempt before reading cookies from a file
 You must call [CookieEngine.Invalidate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Invalidate) to refresh the cookie list whenever cookies might be updated. If you're using the cURLClient class then this is done automatically after each transfer.
 
 ##What are these `Readable` and `Writeable` parameters for?
-In many places in this project you will see methods that accept a [Readable](http://docs.xojo.com/index.php/Readable) and/or [Writeable](http://docs.xojo.com/index.php/Writeable) object as a parameter, for example [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/cURLClient.Get) or [MultipartForm.Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize),. If you're not very familiar with them then you might be confounded by what you're expected to do and why you can't just use a plain old string.
+In many places in this project you will see methods that accept a [Readable](http://docs.xojo.com/index.php/Readable) and/or [Writeable](http://docs.xojo.com/index.php/Writeable) object as a parameter, for example [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get) or [MultipartForm.Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize),. If you're not very familiar with them then you might be confounded by what you're expected to do and why you can't just use a plain old string.
 
 By using these class interfaces we get several important benefits that are absent when passing strings around.
 

@@ -32,5 +32,5 @@ Generally, you should not create your own instances of this class. Instead use t
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager).[Proxy](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Proxy)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
 * [Proxy example](https://github.com/charonn0/RB-libcURL/wiki/Proxying-Example)

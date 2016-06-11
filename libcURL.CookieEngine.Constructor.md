@@ -11,4 +11,4 @@
 |Owner|EasyHandle|The EasyHandle whose cookies are to be manipulated|
 
 ##Remarks
-Generally, you should not construct instances of this class. Use the value returned from [EasyHandle.CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine) (or [cURLClient.Cookies](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Cookies)) instead.
+Generally, you should not construct instances of this class. Use the value returned from [EasyHandle.CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine) (or [cURLClient.Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Cookies)) instead.

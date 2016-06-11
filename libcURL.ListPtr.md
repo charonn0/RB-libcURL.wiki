@@ -37,5 +37,5 @@ The memory backing the `ListPtr` is allocated and owned by libcURL, but tied to 
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.SetRequestHeader)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
