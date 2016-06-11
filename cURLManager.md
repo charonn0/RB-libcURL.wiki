@@ -28,6 +28,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Progess)
 
 ##Methods
+* [Abort](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Abort)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Close)
 * [Cookies](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Cookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/cURLManager.Constructor)
