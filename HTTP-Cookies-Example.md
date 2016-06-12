@@ -34,7 +34,7 @@ This example gets the value of the cookie named `foo` set by `www.example.com`:
 Dim curl As New cURLClient
 curl.Cookies.Enabled = True
 If curl.Get("http://www.example.com/") Then
-  Dim cookievalue As String = curl.GetCookie("foo", ".example.com")
+  Dim cookievalue As String = curl.GetCookie("foo", "www.example.com")
   MsgBox(cookievalue)
 Else
   MsgBox(libcURL.FormatError(curl.LastError))
