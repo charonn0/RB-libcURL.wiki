@@ -1,3 +1,11 @@
+* [I just got here where do I start?](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-just-got-here-where-do-i-start)
+* [I need HALP!](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-need-halp)
+* [Common problems](https://github.com/charonn0/RB-libcURL/wiki/FAQ#common-problems)
+* [What are these Readable and Writeable parameters for?](https://github.com/charonn0/RB-libcURL/wiki/FAQ#what-are-these-readable-and-writeable-parameters-for)
+* [I found a bug!](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-found-a-bug)
+* [I have an idea!](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-have-an-idea)
+* [Style guide](https://github.com/charonn0/RB-libcURL/wiki/FAQ#style-guide)
+
 ##I just got here, where do I start?
 Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some usage examples of the cURLClient class.
 
