@@ -36,6 +36,8 @@ If you do have code to contribute then you should [create a pull request](https:
 ###Style Guide
 When contributing code, please make an effort to conform to these guidelines.
 
+1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after than version.
+
 1. All variables, constants, methods, etc. should have concise yet meaningful names, given in SentenceCase. 
 
 1. If a method performs an action then the method name should include the action name; methods themselves should be written such that their entire purpose can be summed up in one or two words (i.e. the method name) plus the names and types of the parameters and return value. This does not mean that names should be phrases describing the method: `CreateOrOpenFileAndMoveToEnd(Path As String)` is bad ; `OpenFile(Path As String, Create As Boolean, Position As Integer)` is good.
@@ -56,7 +58,7 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
 
-1. In accord with #7, the loop variable in a For loop should be declared within the For statement. For example:
+1. In accord with #8, the loop variable in a For loop should be declared within the For statement. For example:
 ```vbnet
  For i As Integer = 0 To 9
 ```
