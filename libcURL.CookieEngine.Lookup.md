@@ -21,4 +21,7 @@ Locates the index of the first/next cookie matching the `CookieName` and `Cookie
 If `CookieDomain` is the empty string (`""`) then all domains match. If `CookieName` is the empty string then all cookies for `CookieDomain` match. If both are the empty string then all cookies match.
 
 If `Strict` is `False`, then a cookie will match if the name and domain _contain_ the `CookieName` and `CookieDomain` parameters. 
+
+##See also
+* [HTTP Cookies Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example)
   
