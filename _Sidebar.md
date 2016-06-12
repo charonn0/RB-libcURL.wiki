@@ -15,3 +15,12 @@
   * [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods)
 * [FAQ](https://github.com/charonn0/RB-libcURL/wiki/FAQ)
 * [Examples](https://github.com/charonn0/RB-libcURL/wiki#examples)
+  * HTTP
+    * [GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
+    * [HEAD](https://github.com/charonn0/RB-libcURL/wiki/HTTP-HEAD-Example)
+    * [POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
+  * FTP
+    * [Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
+    * [Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
+    * [List](https://github.com/charonn0/RB-libcURL/wiki/FTP-directory-enumeration)
+    * [Other](https://github.com/charonn0/RB-libcURL/wiki/FTP-custom-commands)
