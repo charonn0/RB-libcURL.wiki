@@ -44,8 +44,8 @@ This example sends a synchronous HTTP `POST` request containing a URL encoded fo
 ```vbnet
   Dim curl As New cURLClient
   Dim form() As String
-  form.Append("Test1=TestValue1")
-  form.Append("Test2=TestValue2")
+  form.Append("Test1=Test%20Value%201")
+  form.Append("Test2=Test%20Value%202")
   If Not curl.Post("http://www.example.com/submit.php", form) Then
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
@@ -56,8 +56,8 @@ This example sends an asynchronous HTTP `POST` request containing a URL encoded 
 ```vbnet
   Dim curl As New cURLClient
   Dim form() As String
-  form.Append("Test1=TestValue1")
-  form.Append("Test2=TestValue2")
+  form.Append("Test1=Test%20Value%201")
+  form.Append("Test2=Test%20Value%202")
   curl.Post("http://www.example.com/submit.php", form)
   Do Until curl.IsTransferComplete
     App.DoEvents() 'async transfers require an event loop!
