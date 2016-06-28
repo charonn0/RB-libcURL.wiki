@@ -17,8 +17,8 @@
 * [Examples](https://github.com/charonn0/RB-libcURL/wiki#examples)
   * HTTP
     * [GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
-    * [HEAD](https://github.com/charonn0/RB-libcURL/wiki/HTTP-HEAD-Example)
     * [POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
+    * [HEAD](https://github.com/charonn0/RB-libcURL/wiki/HTTP-HEAD-Example)
     * [Other](https://github.com/charonn0/RB-libcURL/wiki/HTTP-TRACE-Example)
   * FTP
     * [Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
