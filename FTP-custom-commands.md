@@ -15,7 +15,7 @@ You then pass the list to [`EasyHandle`](https://github.com/charonn0/RB-libcURL/
 
 ##Examples
 ###FTP delete
-This example deletes a file from a FTP server. This is accomplished by telling libcURL to do a directory listing of the remote parent directory (URL path ends in a `/` indicating a directory; [cURLClient.HEAD](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head) sets the `NOBODY` option to True) and sending custom FTP commands after the transfer finishes (i.e. the commands specified by `POSTQUOTE`).
+This example deletes a file from a FTP server. This is accomplished by telling libcURL to do a directory listing of the remote parent directory (using [cURLClient.HEAD](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head) on a URL in which the path ends in a `/` indicating a directory) and sending custom FTP commands after the transfer finishes (i.e. the commands specified by `POSTQUOTE`).
 
 ```vbnet
   Dim Server As String = "ftp://ftp.example.com/directory/subdirectory/"
