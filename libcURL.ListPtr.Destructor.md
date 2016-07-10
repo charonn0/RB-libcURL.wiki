@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Calls [ListPtr.Free](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Free)
+Frees the list.
