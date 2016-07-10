@@ -2,6 +2,7 @@
 
 ##Method Signature
 ```vbnet
+ Protected Sub ParseCommandLine(cURLCommandLine As String, Client As libcURL.cURLClient)
  Protected Function ParseCommandLine(cURLCommandLine As String, Client As libcURL.cURLClient) As Boolean
 ```
 
@@ -12,7 +13,7 @@
 |Client|[`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)|The `cURLClient` whose options will be set according to the command line|
 
 ##Return value
-Returns `True` if the entire command line was parsed without error, otherwise returns False.
+The version of this method that returns a value will return `True` if the entire command line was parsed without error, otherwise returns False. The version that does not return a value will raise an exception on parse error.
 
 ##Remarks
 Parses a curl command line and sets the corresponding options on the passed instance of cURLClient. Only those command line options which directly correspond to a libcURL API call are supported. Options which are implemented by curl but not libcURL (for example, `--limit-rate`) are not supported and will cause the parse operation to fail.
@@ -32,6 +33,20 @@ This example parses the curl command line `curl -L -H "X-Test-Header: testvalue"
   
   If Not c.Get("") Then Raise New libcURL.cURLException(c.EasyItem)
   Dim data As String = c.GetDownloadedData
+```
+
+This example uses the version that raises an exception to give more details about a failure:
+
+```vbnet
+  Try
+    libcURL.ParseCommandLine(CmdLine.Text, Self.Client)
+  Catch Err
+    Call MsgBox(Err.Message, 16, "Unable to parse!")
+    Return
+  End Try
+  If Not c.Get("") Then Raise New libcURL.cURLException(c.EasyItem)
+  Dim data As String = c.GetDownloadedData
+
 ```
 ##See also
 * The [`--libcurl`](http://curl.haxx.se/docs/manpage.html#--libcurl) command line argument in the cURL documentation.
