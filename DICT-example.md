@@ -6,9 +6,11 @@ The [DICT](https://en.wikipedia.org/wiki/DICT) protocol is for requesting the de
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) DICT request on the calling thread for the word "antediluvian":
 
 ```vbnet
-  Dim c As New cURLClient
-  If Not c.Get("dict://dict.org/d:antediluvian") Then Raise New libcURL.cURLException(c.EasyItem)
-  Dim definition As String = c.GetDownloadedData
+  Dim curl As New cURLClient
+  If Not curl.Get("dict://dict.org/d:antediluvian") Then 
+    MsgBox("curl error: " + Str(curl.LastError)
+  End If
+  Dim definition As String = curl.GetDownloadedData
 ```
 
 ###Asynchronous
