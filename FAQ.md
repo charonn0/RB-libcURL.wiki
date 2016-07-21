@@ -44,7 +44,7 @@ If you do have code to contribute then you should [create a pull request](https:
 ###Style Guide
 When contributing code, please make an effort to conform to these guidelines.
 
-1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after than version.
+1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after that version.
 
 1. All variables, constants, methods, etc. should have concise yet meaningful names, given in SentenceCase. 
 
