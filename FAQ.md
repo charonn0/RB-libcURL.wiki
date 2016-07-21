@@ -56,6 +56,8 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. The lexical scope of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
 
+1. Introspection may not be used to violate lexical scope, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
+
 1. If a class has many Constructor methods, you should consider changing some of them into shared methods with more meaningful names. 
 
 1. All variables, etc. should organized in the narrowest possible _logical_ scope. For example, a method that operates on a class should be defined in that class rather than in some "helpers" module.
@@ -66,12 +68,4 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
 
-1. In accord with #8, the loop variable in a For loop should be declared within the For statement. For example:
-```vbnet
- For i As Integer = 0 To 9
-```
-Not:
-```vbnet
- Dim i As Integer
- For i = 0 To 9
-```
+1. The loop variable in a For loop should be declared within the For statement unless there's a reason that the variable should exist outside of the loop's scope. 
