@@ -20,8 +20,6 @@ Parses a curl command line and sets the corresponding options on the passed inst
 
 If you specify the URL in the command line then you may pass the empty string as the URL parameter to the Get, Head, Put, Post, and Perform methods of the cURLClient instance. An empty string tells the cURLClient to re-use the most recently specified URL.
 
-Before parsing, all previously set options for the cURLClient instance will be [reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset) to their default values.
-
 ##Example
 This example parses the curl command line `curl -L -H "X-Test-Header: testvalue" https://www.example.com/` then performs the transfer:
 
