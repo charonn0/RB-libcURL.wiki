@@ -26,6 +26,9 @@ You may also [convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Multi
 
 You **must** maintain a reference to this object for the entire duration of all associated transfers. If the object goes out of scope and is destroyed then the underlying memory allocated by libcURL will be freed; doing this while libcURL is still using it will lead to failure.
 
+##Event Definitions
+* [SerializePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.SerializePart)
+
 ##Methods
 * [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
