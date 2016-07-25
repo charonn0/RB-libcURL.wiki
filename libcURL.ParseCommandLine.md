@@ -36,8 +36,9 @@ This example parses the curl command line `curl -L -H "X-Test-Header: testvalue"
 This example uses the version that raises an exception to give more details about a failure:
 
 ```vbnet
+  Dim c As New cURLClient
   Try
-    libcURL.ParseCommandLine(CmdLine.Text, Self.Client)
+    libcURL.ParseCommandLine("curl -k -L -H ""X-Test-Header: testvalue"" https://www.example.com/", c)
   Catch Err
     Call MsgBox(Err.Message, 16, "Unable to parse!")
     Return
