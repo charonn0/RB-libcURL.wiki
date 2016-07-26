@@ -52,6 +52,8 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 ##Properties
 * [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.IsSSLCertOK)
+* [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)
+* [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username)
 
 ##Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
