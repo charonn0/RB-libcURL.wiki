@@ -14,7 +14,7 @@ Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLCli
 Unfortunately, Github doesn't offer any kind of user forum feature for projects. If you need help with using this project then you should post on the [Xojo forums](https://forum.xojo.com/). I regularly check the forums for interesting topics, and a topic about one of my projects will certainly catch my eye.
 
 ###Common problems
-1. **PlatformNotSupportedException on launch**
+1. **PlatformNotSupportedException on first use**
 This means that [libcURL could not be loaded](https://github.com/charonn0/RB-libcURL#how-to-incorporate-libcurl-into-your-realbasicxojo-project) at runtime, or that the loaded version is [too old](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable). 
 1. **Cookies from a file aren't read immediately**
 libcURL waits until the next transfer attempt before reading cookies from a file. After loading a cookie file you must attempt a transfer before querying the CookieEngine.
