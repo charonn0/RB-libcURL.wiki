@@ -56,7 +56,7 @@ When contributing code, please make an effort to conform to these guidelines.
 
 1. The lexical scope of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
 
-1. Introspection may not be used to violate lexical scope, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
+1. Introspection shall not be used to violate lexical scope, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
 
 1. If a class has many Constructor methods, you should consider changing some of them into shared methods with more meaningful names. 
 
