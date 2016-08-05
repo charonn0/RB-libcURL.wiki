@@ -1,6 +1,6 @@
-libcurl has extensive and robust support for performing two or more independent transfers simultaneously, in fact that is one of its greatest strengths. However, the cURLClient class can only handle one transfer at a time and doesn't share handles. For this reason, it is recommended that you forego using the cURLClient class if you need to accommodate large numbers of transfers.
+libcurl has extensive and robust support for performing two or more independent transfers simultaneously, in fact that is one of its greatest strengths. However, the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class can only handle one transfer at a time and doesn't share handles. For this reason, it is recommended that you forego using the `cURLClient` class if you need to accommodate large numbers of transfers.
 
-This example downloads 3 files over HTTP. Notice how the MultiHandle class is used to manage the individual transfers (represented by the EasyHandle class):
+This example downloads 3 files over HTTP. Notice how the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class is used to manage the individual transfers (represented by the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class):
 
 ```vbnet
   Dim transfer1 As New libcURL.EasyHandle
@@ -37,3 +37,4 @@ This example downloads 3 files over HTTP. Notice how the MultiHandle class is us
 
 ```
 
+The `MultiHandle` class can handle any number of instances of `EasyHandle` (or its subclasses), and using any mix of protocols, hosts, and options. The `MultiHandle` class also supports [pipelining multiple HTTP requests](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining) to the same host over one connection.
