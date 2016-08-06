@@ -8,7 +8,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 ```vbnet
   Dim curl As New cURLClient
   If Not curl.Get("dict://dict.org/d:antediluvian") Then 
-    MsgBox("curl error: " + Str(curl.LastError)
+    MsgBox("curl error: " + Str(curl.LastError))
   End If
   Dim definition As String = curl.GetDownloadedData
 ```
