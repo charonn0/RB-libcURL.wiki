@@ -25,7 +25,8 @@ This example parses the curl command line `curl -L -H "X-Test-Header: testvalue"
 
 ```vbnet
   Dim c As New cURLClient
-  If Not libcURL.ParseCommandLine("curl -k -L -H ""X-Test-Header: testvalue"" https://www.example.com/", c) Then
+  Dim cmdline As String = "curl -k -L -H ""X-Test-Header: testvalue"" https://www.example.com/"
+  If Not libcURL.ParseCommandLine(cmdline, c) Then
     MsgBox("Error while parsing command line")
   End If
   
