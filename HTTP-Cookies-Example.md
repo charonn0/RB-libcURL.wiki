@@ -42,7 +42,7 @@ End If
 ```
 
 ###Read multiple cookies
-This example gets the names and values of all the cookies set by `www.example.com`, and stores them in a Dictionary:
+This example uses [CookieEngine.Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup) to get the names and values of all the cookies set by `www.example.com`, and stores them in a Dictionary:
 ```vbnet
   Dim curl As New cURLClient
   curl.Cookies.Enabled = True
@@ -51,7 +51,12 @@ This example gets the names and values of all the cookies set by `www.example.co
     Dim i As Integer = -1
     Do
       i = curl.Cookies.Lookup("", "www.example.com", i + 1)
-      If i > -1 Then cookies.Value(curl.Cookies.Name(i)) = curl.Cookies.Value(i)
+      If i > -1 Then
+        Dim n, v As String
+        n = curl.Cookies.Name(i)
+        v = curl.Cookies.Value(i)
+        cookies.Value(n) = v
+      End If
     Loop Until i = -1
     ' done
   Else
