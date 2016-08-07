@@ -2,11 +2,11 @@
 
 ##Method Signature
 ```vbnet
- Protected Shared Sub InitCallbacks(Sender As libcURL.EasyHandle)
+ Protected Sub InitCallbacks()
 ```
 
 ##Remarks
-Sets up all callback methods for the passed instance.
+Sets up default callback methods for the EasyHandle. If a subclass overrides this method then the override method will be called automatically from `EasyHandle.Constructor`. Override methods therefore MUST call `Super.InitCallbacks` to properly initialize all callbacks.
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
