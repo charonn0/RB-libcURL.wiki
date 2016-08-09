@@ -1,8 +1,8 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)._curlClose
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlClose
 
 ##Method Signature
 ```vbnet 
- Private Sub _curlClose(Socket As Integer)
+ Private Sub curlClose(Socket As Integer)
 ```
 
 |Name|Type|Comment|

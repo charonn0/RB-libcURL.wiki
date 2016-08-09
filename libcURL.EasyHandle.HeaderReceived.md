@@ -10,6 +10,6 @@ This event handles the [CURLOPT_HEADERFUNCTION](http://curl.haxx.se/libcurl/c/CU
 Not all supported protocols use headers.
 
 ##See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlHeader)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeader)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlHeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeaderCallback)

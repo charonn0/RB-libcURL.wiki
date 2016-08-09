@@ -18,6 +18,6 @@ This event is raised when libcURL creates a new socket and is about to attempt a
 This event will be raised one or more times during a transfer, depending on the protocol and the semantics of the request. For example, most transfers over FTP will require two or more sockets.
 
 ##See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlOpen](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlOpen)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlOpen](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpen)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[OpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.OpenCallback)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLOpenCallback)

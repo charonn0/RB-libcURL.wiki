@@ -20,5 +20,5 @@ This event handles the [SEEKFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_SEEK
 The `Origin` parameter is the same as would be passed to the `fseek` or `lseek` functions of the C standard library. However, libcURL will only send `SEEK_SET`, indicating that the `origin` is the beginning of the stream. 
 
 ##See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlSeek)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSeek)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekCallback)

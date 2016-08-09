@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)._curlRead
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlRead
 
 ##Method Signature
 ```vbnet
- Private Function _curlRead(char As Ptr, size As Integer, nmemb As Integer) As Integer
+ Private Function curlRead(char As Ptr, size As Integer, nmemb As Integer) As Integer
 ```
 
 ##Remarks

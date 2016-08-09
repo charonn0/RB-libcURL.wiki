@@ -21,6 +21,6 @@ This event handles either the [CURLOPT_XFERINFOFUNCTION](http://curl.haxx.se/lib
 This event will be raised at a varying but frequent interval. If you don't need it then you should consider disabling progress callbacks by setting the [UseProgressEvent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseProgressEvent) property to `False`. This can provide a modest performance boost.
 
 ##See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[_curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle._curlProgress)
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[UseProgressEvent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseProgressEvent)

@@ -1,8 +1,8 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)._curlOpen
+#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlOpen
 
 ##Method Signature
 ```vbnet
- Private Function _curlOpen(SocketType As Integer, Socket As Ptr) As Integer
+ Private Function curlOpen(SocketType As Integer, Socket As Ptr) As Integer
 ```
 
 ##Remarks

@@ -1,8 +1,8 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)._curlDebug
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlDebug
 
 ##Method Signature
 ```vbnet
- Private Function _curlDebug(info As curl_infotype, data As Ptr, Size As Integer) As Integer
+ Private Function curlDebug(info As curl_infotype, data As Ptr, Size As Integer) As Integer
 ```
 
 ##Remarks
