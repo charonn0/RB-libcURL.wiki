@@ -4,16 +4,16 @@ libcURL provides an optional cookie management system (the "Cookie Engine") whic
 ###Domain name matching
 Handling cookies correctly means understanding how libcurl decides to send a particular cookie to a given server. Each cookie is associated with a domain name. This domain name might be fully-qualified (e.g. `www.example.com`) or it might omit some or all subdomains (e.g. `.example.com` or `example.com`). A cookie is sent if its domain "tail" matches the server's domain, for example the server at `www.example.com` would receive cookies for `.example.com` but not `api.example.com`.
 
-This table lists the result of several example comparisons:
+This table lists the result of several example comparisons, where `True` means the names match:
 
-||`example.com`|`www.example.com`|`api.example.com`|`www.example.net`|
+||`example.com`|`www.example.com`|`api.example.com`|`ww.wexample.com`|
 |---|---|---|---|---|---|
 |`example.com`|True|True|True|False|
 |`www.example.com`|True|True|False|False|
 |`api.example.com`|True|False|True|False|
-|`www.example.net`|False|False|False|True|
+|`ww.wexample.com`|False|False|False|True|
 
-`example.com` is equivalent to `.example.com` for the purposes of comparison.
+`example.com` is treated as `.example.com` for the purposes of comparison. 
 
 
 ##Examples
