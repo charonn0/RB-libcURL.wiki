@@ -14,7 +14,7 @@
 |Domain|String|The [domain](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) of the cookie.|
 |Expires|Date|Optional. If specified, the expiration date of the cookie.|
 |Path|String|Optional. If specified, the remote path of the cookie.|
-|HTTPOnly|Boolean|Optional. If specified, the HTTP only attribute of the cookie.|
+|HTTPOnly|Boolean|Optional. If `True`, the HTTP-only attribute of the cookie is set.|
 ###`SetCookie(String)`
 |Name|Type|Comment|
 |----|----|-------|
