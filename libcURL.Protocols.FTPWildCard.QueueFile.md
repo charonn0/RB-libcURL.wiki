@@ -10,7 +10,7 @@
 |----|----|-------|
 |RemoteName|String|The name of the remote file which is about to be downloaded.|
 |LocalFile|FolderItem|Passed by reference, the proposed destination for the download.|
-|IsDirectory|Boolean|If `True`, the file is actually a directory.|
+|Type|Integer|The type of entry|
 |UnixPerms|[Permissions](http://docs.xojo.com/index.php/Permissions)|The Unix-style permissions for the remote file, if available.|
 
 ##Return value
