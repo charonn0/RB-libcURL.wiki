@@ -15,7 +15,7 @@ Inherits ConsoleApplication
         End If
      End Function
 
-     Private Function QueueFileHandler(Sender As libcURL.Protocols.FTPWildCard, RemoteName As String, ByRef LocalFile As FolderItem, IsDirectory As Boolean, UnixPerms As Permissions) As Boolean
+     Private Function QueueFileHandler(Sender As libcURL.Protocols.FTPWildCard, RemoteName As String, ByRef LocalFile As FolderItem, Type As Integer, UnixPerms As Permissions) As Boolean
         Print(RemoteName)
         Return True ' skip the download
      End Function
