@@ -27,7 +27,7 @@ Once all desired options have been set the transfer is ready to begin. The EasyH
 
 During a transfer, libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
 
-If a `DownloadStream` and/or `UploadStream` properties supersede the `DataAvailable` and/or `DataNeeded` events. If you define a stream you **must** remember to set it back to `Nil` (or overwrite with a new stream reference) when the stream is closed.
+The `DownloadStream` and/or `UploadStream` properties supersede the `DataAvailable` and/or `DataNeeded` events. If you define a stream you **must** remember to set it back to `Nil` (or overwrite with a new stream reference) when the stream is closed.
 
 ##Example
 This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) downloads a URL directly into a file on the user's desktop: 
