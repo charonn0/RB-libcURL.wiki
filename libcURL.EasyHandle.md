@@ -12,11 +12,11 @@ This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.
 ###Basic use
 Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.
 
-For example, this snippet enables [automatic decompression of HTTP](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html) using all supported encodings(gzip, deflate, etc.):
+For example, this snippet enables [automatic gzip decompression of HTTP](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html):
 
 ```vbnet
 Dim cURL As New libcURL.EasyHandle
-If Not cURL.SetOption(libcURL.Opts.ACCEPT_ENCODING, "") Then
+If Not cURL.SetOption(libcURL.Opts.ACCEPT_ENCODING, "gzip") Then
     MsgBox("cURL error: " + Str(cURL.LastError))
 End If
 ```
