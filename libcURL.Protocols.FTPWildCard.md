@@ -50,10 +50,8 @@ You may avoid writing downloaded data to disk by setting the `LocalRoot` propert
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset)
 * [Resume](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Resume)
-* [SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
 * [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
-* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
 
 ##Properties
 * [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
