@@ -45,6 +45,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
 * [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod)
+* [SetUploadData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetUploadData)
 
 ##Properties
 * [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
