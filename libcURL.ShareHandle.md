@@ -41,9 +41,9 @@ This example creates two instances of EasyHandle and then adds both of them to a
   Dim mb1 As New MemoryBlock(0)
   Dim b1 As New BinaryStream(mb1)
   d.DownloadStream = b1
+
   Dim mb2 As New MemoryBlock(0)
   Dim b2 As New BinaryStream(mb2)
-  
   easy2.DownloadStream = b2
   
   Call easy1.Perform()
