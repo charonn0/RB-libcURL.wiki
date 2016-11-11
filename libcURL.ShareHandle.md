@@ -31,7 +31,7 @@ This example creates two instances of EasyHandle and then adds both of them to a
   easy1.CookieEngine.Enabled = True
   easy2.CookieEngine.Enabled = True
   
-  share.ShareCookies = True // must enable the share type first
+  share.ShareCookies = True ' must enable the share type before adding EasyHandles
   Call share.AddItem(easy1)
   Call share.AddItem(easy2)
   
