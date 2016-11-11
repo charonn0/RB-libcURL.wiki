@@ -21,5 +21,39 @@ This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-shar
 * [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.SetOption)
 
+##Example
+This example creates two instances of EasyHandle and then adds both of them to a ShareHandle that is configured to share cookies only:
+
+```vbnet
+  Dim share As New libcURL.ShareHandle
+  Dim easy1 As New libcURL.EasyHandle
+  Dim easy2 As New libcURL.EasyHandle
+  easy1.CookieEngine.Enabled = True
+  easy2.CookieEngine.Enabled = True
+  
+  share.ShareCookies = True // must enable the share type first
+  Call share.AddItem(easy1)
+  Call share.AddItem(easy2)
+  
+  d.URL = "www.example.com/file.html"
+  e.URL = "www.example.com/image.png"
+  
+  Dim mb1 As New MemoryBlock(0)
+  Dim b1 As New BinaryStream(mb1)
+  d.DownloadStream = b1
+  Dim mb2 As New MemoryBlock(0)
+  Dim b2 As New BinaryStream(mb2)
+  
+  easy2.DownloadStream = b2
+  
+  Call easy1.Perform()
+  Call easy2.Perform()
+  b1.Close
+  b2.Close
+  
+  Call share.RemoveItem(easy1)
+  Call share.RemoveItem(easy2)
+```
+
 ##See also
 * [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 
