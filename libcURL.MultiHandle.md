@@ -42,5 +42,37 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [HTTPPipelining As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining)
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Instances)
 
+##Example
+This example creates two instances of EasyHandle and then adds both of them to a MultiHandle:
+```vbnet
+  Dim multi As New libcURL.MultiHandle
+  Dim easy1 As New libcURL.EasyHandle
+  Dim easy2 As New libcURL.EasyHandle
+  
+  Call multi.AddItem(easy1)
+  Call multi.AddItem(easy2)
+  
+  easy1.URL = "www.example.com/file.html"
+  easy2.URL = "www.example.com/image.png"
+  
+  Dim mb1 As New MemoryBlock(0)
+  Dim b1 As New BinaryStream(mb1)
+  easy1.DownloadStream = b1
+  
+  Dim mb2 As New MemoryBlock(0)
+  Dim b2 As New BinaryStream(mb2)
+  easy2.DownloadStream = b2
+  
+  Call multi.AddItem(easy1)
+  Call multi.AddItem(easy2)
+  
+  Do Until Not multi.PerformOnce()
+    App.YieldToNextThread
+  Loop
+  
+  b1.Close
+  b2.Close
+```
+
 ##See also
 * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
