@@ -5,7 +5,9 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 Dim curl As New cURLClient
 Dim file As FolderItem = GetOpenFolderItem("")
 Dim upload As BinaryStream = BinaryStream.Open(file)
-If curl.Put("ftp://User:Pass@ftp.example.com/bin/" + file.Name, upload) Then
+curl.Username = "username"
+curl.Password = "seekrit"
+If curl.Put("ftp://ftp.example.com/bin/" + file.Name, upload) Then
   MsgBox("Upload complete.")
 Else
   MsgBox(libcURL.FormatError(curl.LastError))
@@ -47,6 +49,8 @@ End Function
 Usage:
 ```vbnet
 Dim c As New cURLClient
+c.Username = "username"
+c.Password = "seekrit"
 Dim root As FolderItem ' the directory to upload
 Dim err As Integer = FTPUpload(c, root, "ftp://user:pass@ftp.example.com/public_html/")
 ```
