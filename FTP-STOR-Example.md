@@ -52,5 +52,5 @@ Dim c As New cURLClient
 c.Username = "username"
 c.Password = "seekrit"
 Dim root As FolderItem ' the directory to upload
-Dim err As Integer = FTPUpload(c, root, "ftp://user:pass@ftp.example.com/public_html/")
+Dim err As Integer = FTPUpload(c, root, "ftp://ftp.example.com/public_html/")
 ```
