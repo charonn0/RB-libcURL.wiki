@@ -29,7 +29,7 @@ Function FTPUpload(cURL As cURLClient, Directory As FolderItem, FTPURL As String
     Dim item As FolderItem = Directory.Item(i)
     If Not item.Directory Then
       Dim bs As BinaryStream = BinaryStream.Open(item)
-      If Not cURL.Put(FTPURL + item.Name, bs) Then err = cURL.LastError
+      If Not cURL.Put(FTPURL + item.Name, bs) Then err = cURL.LastError ' upload the file
       bs.Close
       
     Else
