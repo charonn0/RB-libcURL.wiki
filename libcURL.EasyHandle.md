@@ -55,7 +55,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 ##Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
 * [ConnectionCount](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionCount)
-* [ClearSessionCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
+* [~~ClearSessionCookies~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
 * [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer)
