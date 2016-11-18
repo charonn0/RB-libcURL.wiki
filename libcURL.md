@@ -11,12 +11,15 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 
 ## Classes
 
-* [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
-* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)
-* [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
-* [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
-* [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
+* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager)
+  * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)
+* [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)
+  * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
+    * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
+  * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)
+  * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
+  * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
+  * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
 * [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException)
 * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)
 * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine)
