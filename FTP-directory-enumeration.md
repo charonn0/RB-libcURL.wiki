@@ -10,7 +10,7 @@ Inherits ConsoleApplication
         Dim w As New libcURL.Protocols.FTPWildCard
         AddHandler w.QueueFile, WeakAddressOf QueueFileHandler
         Dim c As New cURLClient(w)
-        If Not c.Get("ftp://ftp.example.com/public/*") Then 
+        If Not c.Get("ftp://ftp.example.com/public/*") Then ' use a pattern in the URL
            Raise New libcURL.cURLException(w)
         End If
      End Function
