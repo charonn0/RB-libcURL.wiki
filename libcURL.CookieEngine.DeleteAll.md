@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-Deletes all cookies.
+Deletes all cookies from memory.
