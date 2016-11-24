@@ -18,9 +18,9 @@ e.g.
 Dim frm As New libcURL.MultipartForm
 Call frm.AddElement("username", "Bob")
 Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
-Dim sock As New EasyHandle
-Call sock.SetOption(libcURL.Opts.HTTPPOST, frm)
-Call sock.Perform("http://www.example.com/submit.php", 5)
+Dim curl As New EasyHandle
+Call curl.SetOption(libcURL.Opts.HTTPPOST, frm)
+Call curl.Perform("http://www.example.com/submit.php", 5)
 ```
 You may also [convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert) a Dictionary into a new MultipartForm. If you pass a Dictionary to a method that expects a MultipartForm, then the Dictionary will be converted automatically.
 
