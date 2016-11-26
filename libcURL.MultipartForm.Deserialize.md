@@ -3,7 +3,7 @@
 ##Method Signatures
 ```vbnet
  Shared Function Deserialize(FormData As String) As libcURL.MultipartForm
- Shared Function Deserialize(FormData As Readable) As libcURL.MultipartFor
+ Shared Function Deserialize(FormData As Readable) As libcURL.MultipartForm
 ```
 ##Parameters
 |Name|Type|Comment|
