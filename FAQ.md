@@ -20,6 +20,10 @@ This means that [libcURL could not be loaded](https://github.com/charonn0/RB-lib
 libcURL waits until the next transfer attempt before reading cookies from a file. After loading a cookie file you must attempt a transfer before querying the CookieEngine.
 1. **The CookieEngine doesn't see updates to cookies**
 You must call [CookieEngine.Invalidate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Invalidate) to refresh the cookie list whenever cookies might be updated. If you're using the cURLClient class then this is done automatically after each transfer.
+1. **Transfers complete with one of these [curl error codes](https://curl.haxx.se/libcurl/c/libcurl-errors.html)**:
+     * **CURLE_WRITE_ERROR** (23) Downloaded data could not be written. Ensure that either `EasyHandle.DataAvailable` is being handled or that `EasyHandle.DownloadStream` is a valid `Writeable` stream.
+     * **CURLE_READ_ERROR** (26) Upload data could not be read. Ensure that either `EasyHandle.DataNeeded` is being handled or that `EasyHandle.UploadStream` is a valid `Readable` stream.
+     * **CURLE_ABORTED_BY_CALLBACK** (42) You returned `True` from `Easyhandle.Progress`, or `CURL_READFUNC_ABORT` from `Easyhandle.DataNeeded`, causing the transfer to abort.
 
 ##What are these `Readable` and `Writeable` parameters for?
 In many places in this project you will see methods that accept a [Readable](http://docs.xojo.com/index.php/Readable) and/or [Writeable](http://docs.xojo.com/index.php/Writeable) object as a parameter, for example [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get) or [MultipartForm.Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize),. If you're not very familiar with them then you might be confounded by what you're expected to do and why you can't just use a plain old string.
