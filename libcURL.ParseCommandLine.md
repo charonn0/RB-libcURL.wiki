@@ -1,6 +1,6 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseCommandLine
 
-##Method Signature
+##Method Signatures
 ```vbnet
  Protected Sub ParseCommandLine(cURLCommandLine As String, Client As libcURL.cURLClient)
  Protected Function ParseCommandLine(cURLCommandLine As String, Client As libcURL.cURLClient) As Boolean
