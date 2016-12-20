@@ -4,7 +4,9 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 
 ```vbnet
 Dim curl As New cURLClient
-If curl.Get("ftp://UserName:Password@ftp.example.com/bin/file.zip") Then
+curl.Username = "username"
+curl.Password = "seekrit"
+If curl.Get("ftp://ftp.example.com/bin/file.zip") Then
   Dim filedata As String = curl.GetDownloadedData()
 Else
   MsgBox(libcURL.FormatError(curl.LastError))
@@ -21,8 +23,9 @@ This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/
   w.LocalRoot = outputdir
 
   Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
-
-  If Not c.Get("ftp://UserName:Password@ftp.example.com/bin/*.zip") Then ' use a pattern in the URL
+  curl.Username = "username"
+  curl.Password = "seekrit"
+  If Not c.Get("ftp://ftp.example.com/bin/*.zip") Then ' use a pattern in the URL
     MsgBox("Error: " + Str(c.LastError))
   Else
     MsgBox("Success!")
