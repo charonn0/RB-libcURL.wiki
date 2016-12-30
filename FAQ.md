@@ -7,7 +7,7 @@
 * [Style guide](https://github.com/charonn0/RB-libcURL/wiki/FAQ#style-guide)
 
 ##I just got here, where do I start?
-Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some usage examples of the cURLClient class.
+Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some demonstrations of the cURLClient class.
 
 
 ##I need HALP!
