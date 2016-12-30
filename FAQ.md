@@ -46,32 +46,4 @@ This is an open-source project so contributions are of course welcome. Even if y
 If you do have code to contribute then you should [create a pull request](https://github.com/charonn0/RB-libcURL/compare?expand=1) against the latest revision on the master branch; if your code addresses a bug then reference the issue number in your pull request.
 
 ###Style Guide
-When contributing code, please make an effort to conform to these guidelines.
-
-1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after that version.
-
-1. All variables, constants, methods, etc. should have concise yet meaningful names, given in SentenceCase. 
-
-1. If a method performs an action then the method name should include the action name; methods themselves should be written such that their entire purpose can be summed up in one or two words (i.e. the method name) plus the names and types of the parameters and return value. This does not mean that names should be phrases describing the method: `CreateOrOpenFileAndMoveToEnd(Path As String)` is bad ; `OpenFile(Path As String, Create As Boolean, Position As Integer)` is good.
-
-1. Callback methods must explicitly declare their calling convention, even if it's not required. 
-
-1. Callback methods must not raise or propagate runtime exceptions (more specifically, exceptions must not cross foreign stack frames.)
-
-1. All classes have at least one Constructor method (which need not be Public.) `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument. Any other Constructors create a new instance of `Foo` using the characteristics specified by the arguments.
-
-1. The lexical scope of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
-
-1. Introspection shall not be used to violate lexical scope, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
-
-1. If a class has many Constructor methods, you should consider changing some of them into shared methods with more meaningful names. 
-
-1. All variables, etc. should organized in the narrowest possible _logical_ scope. For example, a method that operates on a class should be defined in that class rather than in some "helpers" module.
-
-1.  "Helpers" modules are forbidden except as private submodules (i.e., inaccessible to users.)
-
-1. `Operator_Convert() As PRIMITIVE` is forbidden. "PRIMITIVE" means any type that is not a class, array, structure, or enum.
-
-1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
-
-1. The loop variable in a For loop should be declared within the For statement unless the variable should exist outside of the loop's scope. 
+When contributing code, please make an effort to conform to [these guidelines](https://github.com/charonn0/RB-libcURL/wiki/Coding-Style-Guide).
