@@ -10,8 +10,8 @@ This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/S
 ```vbnet
   Dim curl As New cURLClient
   Dim form As New Dictionary
-  form.Value("Test1") = "TestValue1"
-  form.Value("Test2") = "TestValue2"
+  form.Value("Test1") = "Test Value 1"
+  form.Value("Test2") = "Test Value 2"
   form.Value("file") = GetOpenFolderItem("")
   If Not curl.Post("http://www.example.com/submit.php", form) Then
     MsgBox(libcURL.FormatError(curl.LastError))
@@ -23,8 +23,8 @@ This example sends an asynchronous HTTP `POST` request containing a multipart fo
 ```vbnet
   Dim curl As New cURLClient
   Dim form As New Dictionary
-  form.Value("Test1") = "TestValue1"
-  form.Value("Test2") = "TestValue2"
+  form.Value("Test1") = "Test Value 1"
+  form.Value("Test2") = "Test Value 2"
   form.Value("file") = GetOpenFolderItem("")
   curl.Post("http://www.example.com/submit.php", form)
   Do Until curl.IsTransferComplete
