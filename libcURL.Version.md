@@ -17,8 +17,8 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 * [SSLProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSLProviderName)
 
 ## Properties
-* [ASYNCDNS](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.ASYNCDNS)
-* [CONV](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.CONV)
+* [ASYNCDNS As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.ASYNCDNS)
+* [CONV As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.CONV)
 * [CURLDEBUG As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.CURLDEBUG)
 * [GSSNEGOTIATE As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.GSSNEGOTIATE)
 * [HTTP2 As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.HTTP2)
