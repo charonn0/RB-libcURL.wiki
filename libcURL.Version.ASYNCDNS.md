@@ -9,4 +9,4 @@
 If `True`, libcURL supports asynchronous DNS resolution.
 
 ##See also
-* [CURLVERSIONASYNCHDNS](https://curl.haxx.se/libcurl/c/curl_version_info.html#CURLVERSIONASYNCHDNS) in the libcURL documentation
+* [CURL_VERSION_ASYNCHDNS](https://curl.haxx.se/libcurl/c/curl_version_info.html#CURLVERSIONASYNCHDNS) in the libcURL documentation
