@@ -89,6 +89,7 @@ RB-libcURL will raise a PlatformNotSupportedException when used if all required 
 * [FTP custom commands](https://github.com/charonn0/RB-libcURL/wiki/FTP-custom-commands)
 * [FTP directory enumeration](https://github.com/charonn0/RB-libcURL/wiki/FTP-directory-enumeration)
 * [SMTP Send](https://github.com/charonn0/RB-libcURL/wiki/SMTP-Example)
+* [POP3 examples](https://github.com/charonn0/RB-libcURL/wiki/POP3-Examples)
 * [DNS control](https://github.com/charonn0/RB-libcURL/wiki/DNS-Example)
 * [DICT lookup example](https://github.com/charonn0/RB-libcURL/wiki/DICT-example)
 * [FILE protocol example](https://github.com/charonn0/RB-libcURL/wiki/FILE-protocol-example)
