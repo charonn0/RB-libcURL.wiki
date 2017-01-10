@@ -18,6 +18,7 @@ If the option was set this method returns `True`. If it returns `False` the opti
 Call this method with a curl option number and a value that is acceptable for that option. `SetOption` does not check that a value is valid for a particular option (except Nil,) however it does enforce type safety of the value and will raise an exception if an unsupported type is passed.
 
 `NewValue` may be of one of the following datatypes: 
+* `Nil` (if explicitly permitted for the `OptionNumber`)
 * `Boolean`
 * `Integer`
 * `Ptr`
