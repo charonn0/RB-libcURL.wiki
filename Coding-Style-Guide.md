@@ -1,6 +1,8 @@
 1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after that version.
 
-1. Variable, classe, and method names should be unabbreviated, correctly-spelled, and given in SentenceCase. Prefixes and suffixes (i.e. Hungarian notation) are not allowed. Underscores and non-ASCII characters should be avoided.
+1. A subclass implements a superset of the parent class functionality, not a subset. [Refused Bequests](https://sourcemaking.com/refactoring/smells/refused-bequest) are forbidden.
+
+1. Variable, class, and method names should be unabbreviated, correctly-spelled, and given in SentenceCase. Prefixes and suffixes (i.e. Hungarian notation) are not allowed. Underscores and non-ASCII characters should be avoided.
 
 1. Names of constants should be in CONSTANT_CASE: all uppercase letters, with words separated by underscores. 
 
@@ -27,3 +29,5 @@
 1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
 
 1. The loop variable in a For loop should be declared within the For statement unless the variable should exist outside of the loop's scope. 
+
+1. The `IsA` operator shall be used only to determine the type of Variants and WeakRefs. It may not be used to distinguish a subclass from a superclass. The `Is` operator shall be used only to test for `Nil` in an `Operator_Compare` method.
