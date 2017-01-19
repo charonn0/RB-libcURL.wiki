@@ -1,12 +1,14 @@
 1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after that version.
 
-1. All variables, constants, methods, etc. should have concise yet unabbreviated and correctly-spelled names, given in SentenceCase.
+1. Variable, classe, and method names should be unabbreviated, correctly-spelled, and given in SentenceCase. Prefixes and suffixes (i.e. Hungarian notation) are not allowed. Underscores and non-ASCII characters should be avoided.
+
+1. Names of constants should be in CONSTANT_CASE: all uppercase letters, with words separated by underscores. 
 
 1. If a method performs an action then the method name should include the action name; methods themselves should be written such that their entire purpose can be summed up in one or two words (i.e. the method name) plus the names and types of the parameters and return value. This does not mean that names should be phrases describing the method: `CreateOrOpenFileAndMoveToEnd(Path As String)` is bad ; `OpenFile(Path As String, Create As Boolean, Position As Integer)` is good.
 
 1. Callback methods must explicitly declare their calling convention, even if it's not required. 
 
-1. Callback methods must not raise or propagate runtime exceptions (more specifically, exceptions must not cross foreign stack frames.)
+1. Callback methods must not raise or propagate runtime exceptions (more specifically, exceptions must not cross foreign stack frames.) Instead callbacks should return an appropriate libcURL error code to signal an unhandled exception.
 
 1. All classes have at least one Constructor method (which need not be Public.) `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument. Any other Constructors create a new instance of `Foo` using the characteristics specified by the arguments.
 
