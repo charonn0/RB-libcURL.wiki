@@ -8,5 +8,17 @@
 ##Remarks
 Gets and sets the SSL version to use.
 
+###SSLVersion enum members
+
+|Name|Comment|
+|----|-------|
+|`SSLVersion.Default`|Let libcURL decide which SSL version to use.|
+|`SSLVersion.TLSv1`|TLS version 1.x|
+|`SSLVersion.TLSv1_0`|TLS version 1.0 only|
+|`SSLVersion.TLSv1_1`|TLS version 1.1 only|
+|`SSLVersion.TLSv1_2`|TLS version 1.2 only|
+|`SSLVersion.SSLv2`|SSL version 2.x|
+|`SSLVersion.SSLv3`|SSL version 3.x|
+
 ##See also
 * [CURLOPT_SSLVERSION](http://curl.haxx.se/libcurl/c/CURLOPT_SSLVERSION.html) in the libcURL documentation.
