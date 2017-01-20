@@ -7,7 +7,8 @@
 |**HTTP(S)**|Yes|Yes|Yes|
 |**Cookie management**|Yes|No|Yes|
 |**SSL Certificate validation**|Yes|No|Yes|
-|**Asynchronous**|Yes|No<sup>3</sup>|Yes|
+|**Synchronous**|Yes|No<sup>3</sup>|Yes|
+|**Asynchronous**|Yes|Yes|Yes|
 |**Threading (cooperative)**|Yes|Yes|Yes|
 |**Threading (preemptive)**|Yes|No|No|
 |**HTTP decompression**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
@@ -21,7 +22,7 @@
 |**POP3(S)**|Yes|Yes|Yes|
 
 ###Footnotes
-1. Includes all built-in Xojo socket types (HTTPSocket, HTTPSecureSocket, SMTPSocket, etc.)
+1. Includes "classic" Xojo socket types (HTTPSocket, HTTPSecureSocket, SMTPSocket, etc.)
 2. Both static linking and dynamic linking have advantages and disadvantages, but dynamic linking means you don't have to recompile your app or wait for the plugin maintainer in order to update libcURL.
 3. For now, though this will probably change eventually.
 4. The Xojo HTTPSocket is a modified HTTP/1.0 client, not a true HTTP/1.1 client.
