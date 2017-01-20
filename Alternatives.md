@@ -1,0 +1,28 @@
+##How this project compares to the alternatives
+
+|       |CURLSMBS   |Xojo<sup>1</sup>      |RB-libcURL |
+|-------|-----------|-----------|-----------|
+|**License**|Proprietary|Proprietary|Open Source|
+|**libcURL is linked<sup>2</sup>**|Statically|N/A|Dynamically|
+|**HTTP(S)**|Yes|Yes|Yes|
+|**Cookie management**|Yes|No|Yes|
+|**SSL Certificate validation**|Yes|No|Yes|
+|**Asynchronous**|Yes|No<sup>3</sup>|Yes|
+|**Threading (cooperative)**|Yes|Yes|Yes|
+|**Threading (preemptive)**|Yes|No|No|
+|**HTTP decompression**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
+|**HTTP/1.1**|Yes|No<sup>4</sup> |Yes|
+|**HTTP/1.1 Pipelining**|Yes|No|Yes|
+|**HTTP/2**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
+|**HTTP/2 Multiplexing**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
+|**FTP(S)**|Yes|No|Yes|
+|**SFTP**|Yes|No|Yes|
+|**SMTP(S)**|Yes|Yes|Yes|
+|**POP3(S)**|Yes|Yes|Yes|
+
+###Footnotes
+1. Includes all built-in Xojo socket types (HTTPSocket, HTTPSecureSocket, SMTPSocket, etc.)
+2. Both static linking and dynamic linking have advantages and disadvantages, but dynamic linking means you're not tied to a specific version of libcURL until the plugin maintainer updates.
+3. For now, though this will probably change eventually.
+4. The Xojo HTTPSocket is a modified HTTP/1.0 client, not a true HTTP/1.1 client.
+5. Depends on a build-time decision and a minimum version of libcURL
