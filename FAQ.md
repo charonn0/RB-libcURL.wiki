@@ -1,3 +1,4 @@
+* [How does this project compare to the alternatives?](https://github.com/charonn0/RB-libcURL/wiki/FAQ#how-does-this-project-compare-to-the-alternatives)
 * [I just got here where do I start?](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-just-got-here-where-do-i-start)
 * [I need HALP!](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-need-halp)
 * [Common problems](https://github.com/charonn0/RB-libcURL/wiki/FAQ#common-problems)
@@ -5,6 +6,9 @@
 * [I found a bug!](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-found-a-bug)
 * [I have an idea!](https://github.com/charonn0/RB-libcURL/wiki/FAQ#i-have-an-idea)
 * [Style guide](https://github.com/charonn0/RB-libcURL/wiki/FAQ#style-guide)
+
+##How does this project compare to the alternatives?
+Xojo comes with a suite of socket classes that provide basic HTTP(S) and POP3/SMTP support, and for a long time now Xojo developers who needed more than the built-in classes provide have turned to MonkeyBread software's CURLSMBS plugin for the Xojo IDE. You can refer to [this feature-comparison](https://github.com/charonn0/RB-libcURL/wiki/Alternatives) to help you decide which one is most appropriate for your project.
 
 ##I just got here, where do I start?
 Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some demonstrations of the cURLClient class.
