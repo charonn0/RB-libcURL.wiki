@@ -18,7 +18,7 @@
 |NewExpiry|Date|The new expiration date for the cookie|
 
 ##Return value
-The cookie expiry, or NIL if a session cookie.
+The cookie expiry, or `Nil` if a session cookie.
 
 ##Remarks
 Gets and sets the expiration date of the cookie at `Index`. To make a cookie become a session cookie pass `Nil` as the `NewExpiry`.
