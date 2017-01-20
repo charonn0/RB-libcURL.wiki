@@ -22,7 +22,7 @@
 
 ###Footnotes
 1. Includes all built-in Xojo socket types (HTTPSocket, HTTPSecureSocket, SMTPSocket, etc.)
-2. Both static linking and dynamic linking have advantages and disadvantages, but dynamic linking means you're not tied to a specific version of libcURL until the plugin maintainer updates.
+2. Both static linking and dynamic linking have advantages and disadvantages, but dynamic linking means you don't have to wait for the plugin maintainer to update libcURL.
 3. For now, though this will probably change eventually.
 4. The Xojo HTTPSocket is a modified HTTP/1.0 client, not a true HTTP/1.1 client.
 5. Depends on a build-time decision and a minimum version of libcURL
