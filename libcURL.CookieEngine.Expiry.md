@@ -21,7 +21,7 @@
 The cookie expiry, or NIL if a session cookie.
 
 ##Remarks
-Gets and sets the expiration date of the cookie at `Index`.
+Gets and sets the expiration date of the cookie at `Index`. To make a cookie become a session cookie pass `Nil` as the `NewExpiry`.
 
 ##See also
 * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
