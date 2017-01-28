@@ -4,7 +4,7 @@
 |-------|-----------|-----------|-----------|
 |**License**|Proprietary|Proprietary|Open Source|
 |**libcURL is linked<sup>2</sup>**|Statically|N/A|Dynamically|
-|**HTTP(S)**|Yes|Yes|Yes|
+|**HTTP(S)/1.0**|Yes|Yes|Yes|
 |**Cookie management**|Yes|No|Yes|
 |**SSL Certificate validation**|Yes|No|Yes|
 |**Synchronous**|Yes|No<sup>3</sup>|Yes|
@@ -12,8 +12,8 @@
 |**Threading (cooperative)**|Yes|Yes|Yes|
 |**Threading (preemptive)**|Yes|No|No|
 |**HTTP decompression**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
-|**HTTP/1.1**|Yes|No<sup>4</sup> |Yes|
-|**HTTP/1.1 Pipelining**|Yes|No|Yes|
+|**HTTP(S)/1.1**|Yes|No<sup>4</sup> |Yes|
+|**HTTP(S)/1.1 Pipelining**|Yes|No|Yes|
 |**HTTP/2**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
 |**HTTP/2 Multiplexing**|Yes<sup>5</sup>|No|Yes<sup>5</sup>|
 |**FTP(S)**|Yes|No|Yes|
