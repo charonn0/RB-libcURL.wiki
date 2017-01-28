@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-Gets and [sets](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) whether libcURL will write additional debug info to an application-provided buffer.
+Gets and [sets](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) whether libcURL will write additional debug info to an application-provided buffer. By default this option is set to `False`.
 
 ##See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer).
