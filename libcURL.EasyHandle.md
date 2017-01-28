@@ -130,6 +130,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.WriteCallback)
 
 ##Delegate Methods
+These delegate types cannot be instantiated directly. Rather, these are used to differentiate among, and enforce type safety for, anonymous delegates passed into the `SetOption` method. `SetOption` will automatically marshal delegates matching these signatures and reject all others. You aren't expected to understand this unless you're overriding the default callback methods.
 * [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlIOCallback)
 * [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlCloseCallback)
 * [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebugCallback)
