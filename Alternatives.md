@@ -14,8 +14,8 @@
 |**HTTP decompression**|Yes|No|Yes<sup>5</sup>|
 |**HTTP(S)/1.1**|Yes|No<sup>4</sup> |Yes|
 |**HTTP(S)/1.1 Pipelining**|Yes|No|Yes|
-|**HTTP/2**|Yes|No|Yes<sup>5</sup>|
-|**HTTP/2 Multiplexing**|Yes|No|Yes<sup>5</sup>|
+|**HTTP/2**|No|No|Yes<sup>5</sup>|
+|**HTTP/2 Multiplexing**|No|No|Yes<sup>5</sup>|
 |**International Domain Names**|Yes|No|Yes<sup>5</sup>|
 |**FTP(S)**|Yes|No|Yes|
 |**SFTP**|Yes|No|Yes|
