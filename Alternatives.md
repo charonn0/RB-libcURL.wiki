@@ -5,6 +5,8 @@
 |**License**|Proprietary|Proprietary|Open Source|
 |**libcURL is linked<sup>2</sup>**|Statically|N/A|Dynamically|
 |**HTTP(S)/1.0**|Yes|Yes|Yes|
+|**HTTP forms (URL Encoded)**|Yes|Yes|Yes|
+|**HTTP forms (Multipart Encoded)**|Yes|No|Yes|
 |**Cookie management**|Yes|No|Yes|
 |**SSL Certificate validation**|Yes|No|Yes|
 |**Synchronous**|Yes|No<sup>3</sup>|Yes|
