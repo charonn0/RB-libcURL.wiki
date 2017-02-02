@@ -31,7 +31,7 @@ This example sends an asynchronous HTTP `POST` request containing a multipart fo
     App.DoEvents() 'async transfers require an event loop!
   Loop
   If curl.LastError <> 0 Then
-    MsgBox(libcURL.FormatError(curl.LastError))
+    Print(libcURL.FormatError(curl.LastError))
   End If
 ```
 
@@ -63,6 +63,6 @@ This example sends an asynchronous HTTP `POST` request containing a URL encoded 
     App.DoEvents() 'async transfers require an event loop!
   Loop
   If curl.LastError <> 0 Then
-    MsgBox(libcURL.FormatError(curl.LastError))
+    Print(libcURL.FormatError(curl.LastError))
   End If
 ```
