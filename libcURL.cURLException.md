@@ -11,7 +11,7 @@ This exception type will be raised if a required libcURL function call returns a
 
 |Name|Number|Comment|
 |----|------|-------|
-|INIT_FAILED|`-3`|Unknown failure while constructing a libcURL handle. This error means that libcURL was unable to create the requested handle, and indicates a deeper problem.|
+|INIT_FAILED|`-3`|Unknown failure while constructing a libcURL handle. This error means that libcURL was unable to create the requested handle, and indicates a deep, dark problem.|
 |FEATURE_UNAVAILABLE|`-4`|The requested feature is not available in the installed version of libcURL.|
 |NOT_INITIALIZED|`-5`|libcURL has not yet been initialized.|
 |CALL_LOOP_DETECTED|`-6`|[MultiHandle.PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) was called from an EasyHandle or MultiHandle event.|
