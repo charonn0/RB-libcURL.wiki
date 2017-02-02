@@ -12,9 +12,9 @@ This exception type will be raised if a required libcURL function call returns a
 |Name|Number|Comment|
 |----|------|-------|
 |INIT_FAILED|`-3`|Unknown failure while constructing a libcURL handle. This error means that libcURL was unable to create the requested handle, and indicates a deep, dark problem.|
-|FEATURE_UNAVAILABLE|`-4`|The requested feature is not available in the installed version of libcURL.|
-|NOT_INITIALIZED|`-5`|libcURL has not yet been initialized.|
-|CALL_LOOP_DETECTED|`-6`|[MultiHandle.PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) was called from an EasyHandle or MultiHandle event.|
+|FEATURE_UNAVAILABLE|`-4`|The requested feature is not available in the installed version of libcURL. This has an identical meaning to curl error code `CURLE_NOT_BUILT_IN`(4). Using a separate code makes it possible to determine who is saying the feature is unavailable: the wrapper or libcURL itself. This error code is also used if the wrapper knows that a feature is only available in a newer version of libcURL, rather than more generic errors like `CURLE_UNKNOWN_OPTION` (48) that libcURL would emit.|
+|NOT_INITIALIZED|`-5`|libcURL has not yet been initialized. This is the default value of the `cURLHandler.LastError` property, which is inherited by all subclasses. It gets overwritten by the Constructor, so encountering this error means something weird is going on (probably in `Operator_Convert`.)|
+|CALL_LOOP_DETECTED|`-6`|[MultiHandle.PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) was called from the context of an EasyHandle or MultiHandle event handler. Don't do that.|
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curlException.Constructor)
