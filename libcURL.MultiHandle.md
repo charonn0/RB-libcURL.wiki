@@ -76,3 +76,4 @@ This example creates two instances of EasyHandle and then adds both of them to a
 
 ##See also
 * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
+* [Multiple simultaneous downloads example](https://github.com/charonn0/RB-libcURL/wiki/Multiple-Simultaneous-Transfers)
