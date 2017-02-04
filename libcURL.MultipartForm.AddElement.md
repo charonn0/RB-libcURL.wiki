@@ -26,8 +26,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
-|ValueCallbackHandler|FolderItem|A file to encode in the form|
-|ContentType|EasyHandle|The EasyHandle whose DataNeeded event will be raised when the form part is needed|
+|ValueCallbackHandler|EasyHandle|A file to encode in the form|
 |ValueSize|Integer|The total number of bytes to read via the DataAvailable event.|
 
 ##Return value
