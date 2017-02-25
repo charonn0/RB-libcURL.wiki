@@ -3,7 +3,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 
 ```vbnet
   Dim curl As New cURLClient
-  If Not curl.SetRequestMethod("TRACE") Then MsgBox(libcURL.FormatError(curl.LastError))
+  Call curl.SetRequestMethod("TRACE")
   If curl.Get("http://www.example.com/") Then ' download semantics
     Dim tracereply As String = curl.GetDownloadedData()
   Else
@@ -15,7 +15,7 @@ This example performs an asynchronous HTTP TRACE request in a console applicatio
 
 ```vbnet
   Dim curl As New cURLClient
-  If Not curl.SetRequestMethod("TRACE") Then MsgBox(libcURL.FormatError(curl.LastError))
+  Call curl.SetRequestMethod("TRACE")
   curl.Get("http://www.example.com/", stdout) ' stdout implements Writeable
   Do
     App.DoEvents() ' async transfers require an event loop!
