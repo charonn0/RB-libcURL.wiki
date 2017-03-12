@@ -10,7 +10,5 @@ Resets the cURLManager to a pristine state. All options that were previously set
 
 It is not necessary to call this method between transfers. 
 
-To return the EasyHandle to basic retrieval semantics without resetting all other options you may call the [EasyHandle.ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) method instead.
-
 ##See also
 * [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) method
