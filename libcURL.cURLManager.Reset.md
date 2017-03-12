@@ -11,4 +11,4 @@ Resets the cURLManager to a pristine state. All options that were previously set
 It is not necessary to call this method between transfers. 
 
 ##See also
-* [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) method
+* [EasyHandle.Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Reset) method
