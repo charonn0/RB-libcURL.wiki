@@ -46,6 +46,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)
 * [Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
 * [Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put)
+* [Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Reset)
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetOption)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
