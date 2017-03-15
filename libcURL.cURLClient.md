@@ -1,12 +1,12 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLClient
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Global Class cURLClient
  Inherits libcURL.cURLManager
 ```
 
-##Remarks
+## Remarks
 This class is a general purpose libcURL client derived from the [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager) class. You may use an instance of `cURLClient` anywhere a `cURLManager` is [expected](https://en.wikipedia.org/wiki/Liskov_substitution_principle). 
 
 No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
@@ -23,13 +23,13 @@ Synchronous requests will be performed on the calling thread and will occasional
 
 Each instance of cURLClient can process one transfer at a time. Attempting to initiate a new transfer before the previous transfer completes will raise a [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException) with error number [`CURLM_ADDED_ALREADY` (7)](https://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLMADDEDALREADY).
 
-##Event Definitions
+## Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.DebugMessage)
 * [Error](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Error)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Progess)
 * [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.TransferComplete)
 
-##Methods
+## Methods
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Close)
 * [Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Cookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Constructor)
@@ -53,17 +53,17 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod)
 * [SetUploadData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetUploadData)
 
-##Properties
+## Properties
 * [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.IsSSLCertOK)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username)
 
-##Examples
+## Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
 * [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
 * [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
 
-##See also
+## See also
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager)

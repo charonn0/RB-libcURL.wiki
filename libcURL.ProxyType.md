@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyType
 
-##Enum Declaration
+## Enum Declaration
 ```vbnet
 Protected Enum ProxyType
 HTTP
@@ -12,5 +12,5 @@ SOCKS5_HOSTNAME
 ```
 
 
-##Remarks
+## Remarks
 Used in the [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine) class to indicate the [type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type) of proxy being used.

@@ -1,14 +1,14 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).SetOnly
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub SetOnly(AuthMethod As libcURL.CURLAUTH)
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |AuthMethod|[CURLAUTH](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CURLAUTH)|The authentication method to exclusively enable.
 
-##Remarks
+## Remarks
 A convenience method that enables only the specified authentication method; all others are disabled.

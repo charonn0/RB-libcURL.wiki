@@ -1,10 +1,10 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).Progress
 
-##Event Signature
+## Event Signature
 ```vbnet
  Event Function Progress(dlTotal As Int64, dlNow As Int64, ulTotal As Int64, ulNow As Int64) As Boolean
 ```
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |dlTotal|`Int64`|The total number of bytes libcURL expects to download in this transfer.|
@@ -12,8 +12,8 @@
 |ulTotal|`Int64`|The total number of bytes libcURL expects to upload in this transfer.|
 |ulNow|`Int64`|The number of bytes uploaded so far.|
 
-##Return value
+## Return value
 Return `True` to **abort** the transfer.
 
-##Remarks
+## Remarks
 This event may be raised at a varying but frequent interval.

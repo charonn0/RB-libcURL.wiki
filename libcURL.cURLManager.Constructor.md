@@ -1,13 +1,13 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).Constructor
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Sub Constructor()
  Sub Constructor(ExistingEasy As libcURL.EasyHandle) 
  Sub Constructor(CopyOpts As libcURL.cURLManager) '(Deprecated)
 ```
 
-##Parameters
+## Parameters
 ###`Constructor()`
 Passing no parameters will create a brand-new instance with default values.
 
@@ -21,7 +21,7 @@ Passing no parameters will create a brand-new instance with default values.
 |----|----|-------|
 |CopyOpts|`cURLManager`|An instance of `cURLManager` whose options should be copied. This method has been deprecated; to duplicate an instance of cURLManager, [duplicate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor) its [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem) and pass the duplicate to `cURLManager.Constructor(EasyHandle)` instead.|
 
-##Remarks
+## Remarks
 Creates a new instance of a cURLManager. If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
 If you pass an instance of cURLManager then the new instance will clone its options.

@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ConnectionType
 
-##Enum Declaration
+## Enum Declaration
 ```vbnet
 Protected Enum ConnectionType
 NoSSL
@@ -9,7 +9,7 @@ SSLControlConnectionOnly
 SSLForceAll
 ```
 
-##Remarks
+## Remarks
 Used in the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class to control the use of SSL/TLS.
 
 |ConnectionType|Comment|

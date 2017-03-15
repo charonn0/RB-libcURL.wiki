@@ -1,28 +1,28 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Operator_Convert
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Sub Operator_Convert(From() As String)
  Function Operator_Convert() As String()
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |From|String array|An ordered array of strings|
 
-##Return value
+## Return value
 An ordered array of strings
 
-##Remarks
+## Remarks
 This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a string array and a `ListPtr`. 
 
 String elements are _copied_ from the source to the destination. When converting from a string array the ListPtr will be emptied first.
 
-##Syntax example
+## Syntax example
 ```vbnet
  Dim lst As libcURL.ListPtr = Array("PWD", "CWD Foo", "DELE bar.bat")
  Dim contents() As String = lst
 ```
-##See also
+## See also
 * [ListPtr.Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Compare)

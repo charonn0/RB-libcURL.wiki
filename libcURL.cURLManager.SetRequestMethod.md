@@ -1,19 +1,19 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetRequestMethod
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function SetRequestMethod(RequestMethod As String) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |RequestMethod|String|The literal method name to use in lieu of the default (e.g. `TRACE`)|
 
-##Return value
+## Return value
 Returns `True` on success.
 
-##Remarks
+## Remarks
 Overrides the request method used by libcurl. The behavior of this feature depends on which protocol is being used, and not all protocols are supported. Refer to the [libcurl documentation](http://curl.haxx.se/libcurl/c/CURLOPT_CUSTOMREQUEST.html#DESCRIPTION) for details. 
 
 To reset the default method, pass the empty string (`""`).

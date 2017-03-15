@@ -1,12 +1,12 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MultiHandle
 
-##Class Declaration
+## Class Declaration
 ```vbnet 
  Public Class MultiHandle
  Inherits libcURL.cURLHandle
 ```
 
-##Remarks
+## Remarks
 This class wraps the [curl_multi API](http://curl.haxx.se/libcurl/c/libcurl-multi.html). A curl_multi "stack" can manage one or more
 [`EasyHandles`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle), with each `EasyHandle` corresponding to a single transfer. Once all desired transfers have been added, you may call `MultiHandle.Perform` (instead of `EasyHandle.Perform`) to begin the transfer(s).
 
@@ -20,10 +20,10 @@ events in response to libcURL callback functions, but without blocking the threa
 
 Using a multistack allows single-threaded apps (like RB apps) to use libcURL in a non-blocking manner.
 
-##Event Definitions
+## Event Definitions
 * [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.TransferComplete)
 
-##Methods
+## Methods
 * [AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddItem)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Constructor)
@@ -37,12 +37,12 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveItem)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.SetOption)
 
-##Properties
+## Properties
 * [HTTPMultiplexing As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPMultiplexing)
 * [HTTPPipelining As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining)
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Instances)
 
-##Example
+## Example
 This example creates two instances of EasyHandle and then adds both of them to a MultiHandle:
 ```vbnet
   Dim multi As New libcURL.MultiHandle
@@ -74,6 +74,6 @@ This example creates two instances of EasyHandle and then adds both of them to a
   b2.Close
 ```
 
-##See also
+## See also
 * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
 * [Multiple simultaneous downloads example](https://github.com/charonn0/RB-libcURL/wiki/Multiple-Simultaneous-Transfers)

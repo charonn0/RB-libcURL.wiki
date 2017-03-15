@@ -1,12 +1,12 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Post ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post))
 
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function Post(FormData As Dictionary, URL As String, TimeOut As Integer, ByRef Headers As InternetHeaders, ByRef StatusCode As Integer, Username As String = "", Password As String = "") As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |FormData|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTML form.|
@@ -17,10 +17,10 @@
 |Username|`String`|Optional. If specified, the username to be used to complete the transfer.|
 |Password|`String`|Optional. If specified, the password to be used to complete the transfer.|
 
-##Return value
+## Return value
 Returns a `MemoryBlock` containing any downloaded data.
 
-##Remarks
+## Remarks
 This method has been deprecated in favor of [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.

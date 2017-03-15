@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CURLAUTH
 
-##Enum Declaration
+## Enum Declaration
 ```vbnet
 Protected Enum CURLAUTH
 BASIC
@@ -12,5 +12,5 @@ NTLM_WB
 ANY
 ```
 
-##Remarks
+## Remarks
 Used in the [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods) class to set authentication methods.

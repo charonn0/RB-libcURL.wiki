@@ -1,11 +1,11 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).ConnectionType
 
-##Property Declaration
+## Property Declaration
 ```vbnet
  Dim ConnectionType As libcURL.ConnectionType
 ```
 
-##Remarks
+## Remarks
 By default, libcURL will decide when to use SSL based on the URL and other heuristics. Use this property to explicitly request or require upgrading to SSL. This feature is only available when using a protocol that allows upgrading to SSL during an already-established session, e.g. using the STARTTLS command (FTP, SMTP, POP3, IMAP. etc.) Set this to a member of the [libcURL.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ConnectionType) enum.
 
 |ConnectionType|Comment|
@@ -21,13 +21,13 @@ Not all supported protocols, notably HTTP, can upgrade existing sessions. For th
 
 If SSL was required but is not available, the transfer will fail with error number `CURLE_USE_SSL_FAILED` (64).
 
-##Example
+## Example
 This example sets the EasyHandle to use SSL for all connections:
 ```vbnet
  Dim curl As New libcURL.EasyHandle
  curl.ConnectionType = libcURL.ConnectionType.SSLForceAll
 ```
 
-##See also
+## See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
 * [CURLOPT_USE_SSL](http://curl.haxx.se/libcurl/c/CURLOPT_USE_SSL.html) in the libcURL documentation.

@@ -1,6 +1,6 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Put
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean 
  Function Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
@@ -8,7 +8,7 @@
  Sub Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil)
 ```
 
-##Parameters
+## Parameters
 ###`Put(String, MemoryBlock, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -25,10 +25,10 @@
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
 
-##Return value
+## Return value
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) versions of this method return `True` on success..
 
-##Remarks
+## Remarks
 Upload the stream represented by `ReadFrom` or the data represented by `Data` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 

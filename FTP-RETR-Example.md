@@ -1,4 +1,4 @@
-##Single file
+## Single file
 
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) FTP RETR request on the calling thread.
 
@@ -13,7 +13,7 @@ Else
 End If
 ```
 
-##Wildcard-matching multi-download
+## Wildcard-matching multi-download
 
 This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class to download all zip files in the remote directory:
 

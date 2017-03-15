@@ -1,4 +1,4 @@
-##Synchronous
+## Synchronous
 This example [_synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs an HTTP HEAD request. 
 
 ```vbnet
@@ -9,7 +9,7 @@ This example [_synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synch
   End If
 ```
 
-##Asynchronous
+## Asynchronous
 This example asynchronously performs an HTTP HEAD request. 
 ```vbnet
   Dim curl As New cURLClient

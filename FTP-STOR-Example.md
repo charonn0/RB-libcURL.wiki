@@ -1,4 +1,4 @@
-##Upload a single file
+## Upload a single file
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) FTP upload request on the calling thread.
 
 ```vbnet
@@ -15,7 +15,7 @@ End If
 upload.Close
 ```
 
-##Upload a directory tree
+## Upload a directory tree
 This recursive function [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) uploads a directory using FTP. Remote sub-directories will be created automatically thanks to the [`libcURL.Opts.FTP_CREATE_MISSING_DIRS`](http://curl.haxx.se/libcurl/c/CURLOPT_FTP_CREATE_MISSING_DIRS.html) option.
 
 ```vbnet

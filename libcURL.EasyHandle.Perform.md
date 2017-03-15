@@ -1,25 +1,25 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Perform
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Perform(URL As String = "", Timeout As Integer = 0) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |URL|String|Optional. If specified, the [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate on.|
 |Timeout|Integer|Optional. If specified, the connection timeout in seconds.|
 
-##Return value
+## Return value
 Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
-##Remarks
+## Remarks
 Calls [curl_easy_perform](http://curl.haxx.se/libcurl/c/curl_easy_perform.html). Pass an optional URL to automatically set the URL options, and/or an optional timeout period.
 
 This method will block your application until it returns regardless of the thread context. REALbasic/Xojo threads are not pre-emptive and, for the purposes of libcURL, aren't considered threads at all. For non-blocking transfers use a [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) stack.
 
 If you specify a timeout period, libcURL will abort the attempt if no connection is established before time expires. If a connection is aborted due to the timeout elapsing [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) will be `libcURL.Errors.TIMEOUT` (28). A timeout of zero means no timeout (wait forever) and is the default.
 
-##See also
+## See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)

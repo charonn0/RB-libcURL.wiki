@@ -1,4 +1,4 @@
-##Remarks
+## Remarks
 libcURL can be used to send arbitrary FTP command sequences before and/or after an FTP transfer completes. This can be used to, for example, delete remote files or send server-specific setup or tear-down commands. The general idea is to tell libcURL to perform a [headers-only transfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head) on a FTP directory URL. libcURL will establish the FTP session, `CWD` into the remote directory specified in the URL, and then execute any custom commands.
 
 Commands are formatted as a linked list of strings which will be passed verbatim to the server. Use the [`ListPtr`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr) class to construct the list:
@@ -13,8 +13,8 @@ Commands are formatted as a linked list of strings which will be passed verbatim
 
 You then pass the list to [`EasyHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) with option numbers [`libcURL.Opts.QUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_QUOTE.html), [`libcURL.Opts.PREQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_PREQUOTE.html), or [`libcURL.Opts.POSTQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_POSTQUOTE.html).
 
-##Examples
-###FTP delete
+## Examples
+### FTP delete
 This example deletes a file from a FTP server. This is accomplished by telling libcURL to do a directory listing of the remote parent directory (using [cURLClient.HEAD](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head) on a URL in which the path ends in a `/` indicating a directory) and sending custom FTP commands after the transfer finishes (i.e. the commands specified by `POSTQUOTE`).
 
 ```vbnet
@@ -28,7 +28,7 @@ This example deletes a file from a FTP server. This is accomplished by telling l
   End If
 ```
 
-###FTP rename
+### FTP rename
 This example renames the remote file by sending the `RNFR` and `RNTO` FTP verbs.
 ```vbnet
   Dim Server As String = "ftp://ftp.example.com/directory/subdirectory/"

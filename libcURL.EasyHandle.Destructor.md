@@ -1,12 +1,12 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Destructor
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Private Sub Destructor()
 ```
 
-##Remarks
+## Remarks
 Cleans up the EasyHandle. 
 
-##See also
+## See also
 * [curl_easy_cleanup](http://curl.haxx.se/libcurl/c/curl_easy_cleanup.html) in the libcURL documentation.

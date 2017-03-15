@@ -1,11 +1,11 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CookieEngine
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class CookieEngine
 ```
 
-##Remarks
+## Remarks
 This class presents an interface to libcURL's cookie management subsystem (the "cookie engine"). Each instance of [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) has its own cookie engine. To share cookies among several EasyHandles, refer to the [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle) class.
 
 The cookie engine works much like that in a web browser: automatically collecting cookies when they are received, inserting them into subsequent requests when appropriate, and deleting them when they [expire](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) or a [new session](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession) is begun. The cookie engine indexes cookies by name and domain. Cookies are only sent if the remote host matches the domain. 
@@ -18,7 +18,7 @@ Cookies may have an explicit expiration date; those without one expire at the en
 
 The cookie engine can optionally load and store cookies in a text file (Netscape cookiejar format). 
 
-##Methods
+## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Count)
 * [DeleteAll](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.DeleteAll)
@@ -37,11 +37,11 @@ The cookie engine can optionally load and store cookies in a text file (Netscape
 * [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.StringValue)
 * [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Value)
 
-##Properties
+## Properties
 * [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar)
 * [Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
 
-##See also
+## See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)

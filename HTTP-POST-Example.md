@@ -1,10 +1,10 @@
-##Form encoding
+## Form encoding
 HTML forms may be encoded as either `multipart/form-data` ("multipart") or `application/x-www-form-urlencoded` ("URL encoded"). Multipart forms can contain files for upload whereas URL encoded forms can contain only `"Key=Value"` strings. As such, to have the `cURLClient` class use a URL encoded form pass a String array to the [`Post`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post) method; to use a multipart form pass a [`Dictionary`](http://docs.xojo.com/index.php/Dictionary).
 
 ***
 
 #Using a multipart form
-##Synchronous
+## Synchronous
 This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP `POST` request containing a multipart form with two string elements and one file element.
 
 ```vbnet
@@ -17,7 +17,7 @@ This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/S
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
-##Asynchronous
+## Asynchronous
 This example sends an asynchronous HTTP `POST` request containing a multipart form  with two string elements and one file element.
 
 ```vbnet
@@ -38,7 +38,7 @@ This example sends an asynchronous HTTP `POST` request containing a multipart fo
 ***
 
 #Using a URL encoded form
-##Synchronous
+## Synchronous
 This example sends a synchronous HTTP `POST` request containing a URL encoded form with two elements.
 
 ```vbnet
@@ -50,7 +50,7 @@ This example sends a synchronous HTTP `POST` request containing a URL encoded fo
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
-##Asynchronous
+## Asynchronous
 This example sends an asynchronous HTTP `POST` request containing a URL encoded form with two elements.
 
 ```vbnet

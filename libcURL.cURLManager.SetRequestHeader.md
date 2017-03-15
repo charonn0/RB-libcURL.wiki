@@ -1,23 +1,23 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetRequestHeader
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function SetRequestHeader(Name As String, Value As String) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The header name. Pass an empty string to clear all previously set headers|
 |Value|String|The header value. Pass an empty string to clear the named header|
 
-##Return value
+## Return value
 Returns `True` on success. 
 
-##Remarks
+## Remarks
 Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.
 
-##Syntax example
+## Syntax example
 ```vbnet
  Dim curl As New cURLClient
  Call curl.SetRequestHeader("X-Example-Header", "Example Value") ' sets a header
@@ -26,5 +26,5 @@ Subsequent calls to this method will append the header to the previously set hea
  Call curl.SetRequestHeader("", "") ' clears all headers and resets defaults
 ```
 
-##See also
+## See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)

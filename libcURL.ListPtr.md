@@ -1,12 +1,12 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ListPtr
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class ListPtr
  Inherits libcURL.cURLHandle
 ```
 
-##Remarks
+## Remarks
 This class represents a singly-linked list of strings that is managed by libcURL. It underpins other data objects that are used with libcURL such as headers, cookies, FTP command sequences, and more. Use the [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append) method to add a string to the list.
 
 Once the list is constructed you can pass it to the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method.
@@ -23,7 +23,7 @@ Call curlget.Perform("http://www.example.com/", 5)
 
 The memory backing the `ListPtr` is allocated and owned by libcURL, but tied to the lifetime of the `ListPtr` object. Once the `ListPtr` is destroyed the memory is freed: you **must** maintain a reference to a `ListPtr` object for the entire duration of all associated transfers. If the object is destroyed while libcURL is still using the memory then the application will crash hard.
 
-##Methods
+## Methods
 * [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Count)
@@ -35,7 +35,7 @@ The memory backing the `ListPtr` is allocated and owned by libcURL, but tied to 
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert)
 
-##See also
+## See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.

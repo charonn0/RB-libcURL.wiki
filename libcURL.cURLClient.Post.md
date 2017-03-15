@@ -1,13 +1,13 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Post
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
  Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil)
  Sub Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil)
 ```
-##Parameters
+## Parameters
 ###`Post(String, Dictionary, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -22,10 +22,10 @@
 |PostFields|`String` array|An HTML form which will be encoded as `application/x-www-form-urlencoded`.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
-##Return value
+## Return value
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) versions of this method return `True` on success.
 
-##Remarks
+## Remarks
 `POST` the passed HTML form via HTTP(S), using either `multipart/form-data` or `application/x-www-form-urlencoded`.
 
 To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
@@ -37,7 +37,7 @@ If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e.
 ###`Expect: 100-Continue`
 When using HTTP/1.1, libcURL will send a `Expect: 100-Continue` header and then wait briefly for the server to respond. This allows HTTP/1.1 servers to reject the operation before the (potentially large) form payload is transferred. Not all servers support this feature, and libcURL will continue normally if no intermediate reply comes from the server. You may disable this feature by [deleting the `Expect` header](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader).
 
-##See also
+## See also
 * [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [EasyHandle.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)

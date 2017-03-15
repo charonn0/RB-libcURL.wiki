@@ -1,10 +1,10 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Lookup
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Lookup(CookieName As String, CookieDomain As String, StartWith As Integer = 0, Strict As Boolean = True) As Integer
 ```
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |CookieName|String|The name of the cookie to locate|
@@ -12,16 +12,16 @@
 |StartWith|Integer|Optional. If specified, the index to begin searching at|
 |Strict|Boolean|Optional. If `False` then less-strict matching will be applied.|
 
-##Return value
+## Return value
 The index of the first matching cookie, or `-1` if no cookies match.
 
-##Remarks
+## Remarks
 Locates the index of the first/next cookie matching the `CookieName` and `CookieDomain` parameters. To continue searching from a previous index specify the `StartWith` parameter.
 
 If `CookieDomain` is the empty string (`""`) then all domains match. If `CookieName` is the empty string then all cookies for `CookieDomain` match. If both are the empty string then all cookies match.
 
 If `Strict` is `False`, then a cookie will match if the name and domain _contain_ the `CookieName` and `CookieDomain` parameters. 
 
-##See also
+## See also
 * [HTTP Cookies Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example)
   

@@ -1,20 +1,20 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Get
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function Get(URL As String, WriteTo As Writeable = Nil) As Boolean
  Sub Get(URL As String, WriteTo As Writeable = Nil)
 ```
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
-##Return value
+## Return value
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns `True` on success..
 
-##Remarks
+## Remarks
 Performs a download using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 

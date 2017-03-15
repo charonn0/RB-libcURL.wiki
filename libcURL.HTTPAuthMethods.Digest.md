@@ -1,9 +1,9 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Digest
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim Digest As Boolean
 ```
 
-##Remarks
+## Remarks
 Sets/clears the bit to enable HTTP Digest authentication.

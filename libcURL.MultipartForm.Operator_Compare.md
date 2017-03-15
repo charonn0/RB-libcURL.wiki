@@ -1,24 +1,24 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Operator_Compare
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Operator_Compare(OtherForm As MultipartForm) As Integer
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OtherForm|`MultipartForm`|The `MultipartForm` being compared to `Self`.|
 
-##Return value
+## Return value
 |Value|Meaning|
 |-----|-------|
 |`Zero`  |Self and `OtherForm` refer to the same handle|
 |`Non-zero`|Self and `OtherForm` refer to different handles|
 
-##Remarks
+## Remarks
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MultipartForm`. 
 
 
-##See also
+## See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)

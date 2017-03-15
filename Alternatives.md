@@ -1,4 +1,4 @@
-##How this project compares to the alternatives
+## How this project compares to the alternatives
 
 |       |CURLSMBS   |Xojo<sup>1</sup>      |RB-libcURL |
 |-------|-----------|-----------|-----------|
@@ -24,7 +24,7 @@
 |**SMTP(S)**|Yes|Yes|Yes|
 |**POP3(S)**|Yes|Yes|Yes|
 
-###Footnotes
+### Footnotes
 1. Includes "classic" and new framework Xojo socket types (HTTPSocket, HTTPSecureSocket, SMTPSocket, etc.)
 2. Both static linking and dynamic linking have advantages and disadvantages, but dynamic linking means you don't have to recompile your app or wait for the plugin maintainer in order to update libcURL.
 3. Applies to the new framework only.

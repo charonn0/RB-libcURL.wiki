@@ -1,13 +1,13 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).AddElement
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Function AddElement(Name As String, Value As String) As Boolean
  Function AddElement(Name As String, Value As FolderItem, ContentType As String = "") As Boolean
  Function AddElement(Name As String, ValueCallbackHandler As libcURL.EasyHandle, ValueSize As Integer) As Boolean
 ```
 
-##Parameters
+## Parameters
 ###`AddElement(String, String)`
 |Name|Type|Comment|
 |----|----|-------|
@@ -29,11 +29,11 @@
 |ValueCallbackHandler|EasyHandle|The EasyHandle whose DataAvailable event should be raised whenever the form element contents are needed.|
 |ValueSize|Integer|The total number of bytes to read via the DataAvailable event.|
 
-##Return value
+## Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
 
-##Remarks
+## Remarks
 Pass a string to set a string element or a folderitem to set a file upload element. You may also pass an instance of EasyHandle to have libcURL raise its DataAvailable event whenever the form element contents are needed.
 
-##See also
+## See also
 * [`curl_formadd` function in libcURL documentation](http://curl.haxx.se/libcurl/c/curl_formadd.html)

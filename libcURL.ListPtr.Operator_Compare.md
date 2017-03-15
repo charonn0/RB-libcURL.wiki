@@ -1,26 +1,26 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Operator_Compare
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Operator_Compare(OtherList As ListPtr) As Integer
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OtherList|`ListPtr`|The `ListPtr` that is being compared to `Self`.|
 
-##Return value
+## Return value
 |Value|Meaning|
 |-----|-------|
 |`zero`|`Self` and `OtherList` refer to the same list|
 |`non-zero`|`Self` and `OtherList` refer to different lists|
 
-##Remarks
+## Remarks
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ListPtr`. 
 
 Empty lists are equal to one another, but not to Nil.
 
-##See also
+## See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
 * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).[Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert)

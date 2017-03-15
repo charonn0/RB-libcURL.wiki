@@ -1,12 +1,12 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).MaxRedirects
 
-##Property Declaration
+## Property Declaration
 ```vbnet
  Dim MaxRedirects As Integer
 ```
 
-##Remarks
+## Remarks
 Gets and sets the maximum number of redirects to follow.
 
-##See also
+## See also
 * [CURLOPT_MAXREDIRS](http://curl.haxx.se/libcurl/c/CURLOPT_MAXREDIRS.html) in the libcURL documentation.

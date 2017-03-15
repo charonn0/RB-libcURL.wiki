@@ -1,11 +1,11 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Secure
 
-##Property Declaration
+## Property Declaration
 ```vbnet
  Dim Secure As Boolean
 ```
 
-##Remarks
+## Remarks
 This property controls whether libcURL validates SSL certificates before establishing the connection. It does **not** affect whether SSL will be used in the first place (use [ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType) for that).
 
 If set to `True` (the default), libcURL will verify that certificates are both valid for the remote server _and_ signed by an authority listed in [`CA_ListFile`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile); if `CA_ListFile` is not set then all SSL connections will fail. 
@@ -14,6 +14,6 @@ If the remote hostname does not match the hostname on the SSL certificate, then 
 
 If set to `False` then libcURL will not verify SSL certificates when establishing an SSL connection.
 
-##See also
+## See also
 * [CURLOPT_SSL_VERIFYPEER](http://curl.haxx.se/libcurl/c/CURLOPT_SSL_VERIFYPEER.html) in the libcURL documentation.
 * [CURLOPT_SSL_VERIFYHOST](http://curl.haxx.se/libcurl/c/CURLOPT_SSL_VERIFYHOST.html) in the libcURL documentation.

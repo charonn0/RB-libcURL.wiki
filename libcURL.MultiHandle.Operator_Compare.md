@@ -1,24 +1,24 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).Operator_Compare
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Operator_Compare(OtherMulti As MultiHandle) As Integer
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OtherMulti|`MultiHandle`|The `MultiHandle` being compared to `Self`.|
 
-##Return value
+## Return value
 |Value|Meaning|
 |-----|-------|
 |`Zero`|`Self` and `OtherMulti` refer to the same handle|
 |`Non-zero`|`Self` and `OtherMulti` refer to different handles|
 
-##Remarks
+## Remarks
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MultiHandle`. 
 
 
-##See also
+## See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)

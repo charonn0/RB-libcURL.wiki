@@ -1,19 +1,19 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Append
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Append(Data As String) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Data|String|The string to be appended to the list|
 
-##Return value
+## Return value
 Returns `True` if the operation succeeded. This method does not update [`LastError`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
-##Remarks
+## Remarks
 Adds a string to the list of strings. For example, the HTTP header `Connection: close` would be added like this:
 ```vbnet
    Dim lst As New libcURL.ListPtr

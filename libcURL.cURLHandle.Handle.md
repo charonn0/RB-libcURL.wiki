@@ -1,12 +1,12 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Handle
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Handle() As Integer
 ```
 
-##Remarks
+## Remarks
 Gets the libcURL handle value of the instance.
 
-##See also
+## See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Flags](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Flags)

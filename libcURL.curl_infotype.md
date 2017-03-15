@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).curl_infotype
 
-##Enum Declaration
+## Enum Declaration
 ```vbnet
 Protected Enum curl_infotype
    text
@@ -14,8 +14,8 @@ Protected Enum curl_infotype
 ```
 
 
-##Remarks
+## Remarks
 Used in curl debug messages to indicate the type of message.
 
-##See also
+## See also
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)

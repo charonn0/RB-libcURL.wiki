@@ -1,23 +1,23 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Operator_Compare
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Operator_Compare(OtherEasy As EasyHandle) As Integer
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |OtherEasy|`EasyHandle`|The `EasyHandle` being compared to `Self`.|
 
-##Return value
+## Return value
 |Value|Meaning|
 |-----|-------|
 |`Zero`  |`Self` and `OtherEasy` refer to the same handle|
 |`Non-zero`|`Self` and `OtherEasy` refer to different handles|
 
-##Remarks
+## Remarks
 This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `EasyHandle`. 
 
-##See also
+## See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)

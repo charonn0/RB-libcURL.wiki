@@ -1,12 +1,12 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Get ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get))
 
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function Get(URL As String, TimeOut As Integer, ByRef Headers As InternetHeaders, ByRef StatusCode As Integer, Username As String = "", Password As String = "") As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
@@ -16,10 +16,10 @@
 |Username|`String`|Optional. If specified, the username to be used to complete the transfer.|
 |Password|`String`|Optional. If specified, the password to be used to complete the transfer.|
 
-##Return value
+## Return value
 Returns a `MemoryBlock` containing any downloaded data.
 
-##Remarks
+## Remarks
 This method has been deprecated in favor of [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 

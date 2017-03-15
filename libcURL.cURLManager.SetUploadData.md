@@ -1,11 +1,11 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetUploadData
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub SetUploadData(UploadData As MemoryBlock)
 ```
 
-##Remarks
+## Remarks
 Sets a `MemoryBlock` containing all data to be uploaded during the next transfer. If you pass a `Readable` object to any of the transfer methods (get, post, put, perform) then the data passed to this method will be discarded. 
 
 Setting the upload data using this method is incompatible with using the [Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put) transfer method of the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) subclass; call [cURLManager.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Perform) instead.

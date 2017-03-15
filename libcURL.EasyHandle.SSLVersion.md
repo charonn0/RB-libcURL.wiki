@@ -1,14 +1,14 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SSLVersion
 
-##Property Declaration
+## Property Declaration
 ```vbnet
  Dim SSLVersion As libcURL.SSLVersion
 ```
 
-##Remarks
+## Remarks
 Gets and sets the SSL version to use.
 
-###SSLVersion enum members
+### SSLVersion enum members
 
 |Name|Comment|
 |----|-------|
@@ -21,5 +21,5 @@ Gets and sets the SSL version to use.
 |`SSLVersion.SSLv2`|SSL version 2.x|
 |`SSLVersion.SSLv3`|SSL version 3.x|
 
-##See also
+## See also
 * [CURLOPT_SSLVERSION](http://curl.haxx.se/libcurl/c/CURLOPT_SSLVERSION.html) in the libcURL documentation.

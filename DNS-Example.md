@@ -1,8 +1,8 @@
-##Remarks
+## Remarks
 libcURL supports custom DNS servers and overriding the DNS resolver for specific hostnames.
 
-##Example
-###Override the resolver
+## Example
+### Override the resolver
 This example specifies a custom IP address that will be used instead of a DNS lookup for a specific hostname.
 
 ```vbnet
@@ -17,7 +17,7 @@ This example specifies a custom IP address that will be used instead of a DNS lo
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
-###Custom DNS server
+### Custom DNS server
 This example specifies a list of custom DNS server addresses that will be used instead of the default DNS:
 
 ```vbnet

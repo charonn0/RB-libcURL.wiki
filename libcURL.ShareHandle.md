@@ -1,17 +1,17 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ShareHandle
 
-##Class Declaration
+## Class Declaration
 ```vbnet 
  Public Class ShareHandle
  Inherits libcURL.cURLHandle
 ```
 
-##Remarks
+## Remarks
 This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). 
 
 `EasyHandles` that are added to a `ShareHandle` instance may share SSL session data, DNS caches, and/or HTTP cookies. By default nothing is shared. You must enable the share options you want **before** adding any EasyHandles to the share. Doing so after will raise an error (`CURLSHE_IN_USE` (2))
 
-##Methods
+## Methods
 * [AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Constructor)
@@ -21,7 +21,7 @@ This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-shar
 * [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.SetOption)
 
-##Example
+## Example
 This example creates two instances of EasyHandle and then adds both of them to a ShareHandle that is configured to share cookies only:
 
 ```vbnet
@@ -55,5 +55,5 @@ This example creates two instances of EasyHandle and then adds both of them to a
   Call share.RemoveItem(easy2)
 ```
 
-##See also
+## See also
 * [`CURLOPT_SHARE`](http://curl.haxx.se/libcurl/c/CURLOPT_SHARE.html) in the libcURL documentation 

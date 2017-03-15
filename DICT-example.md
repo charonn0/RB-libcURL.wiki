@@ -1,8 +1,8 @@
-##Remarks
+## Remarks
 The [DICT](https://en.wikipedia.org/wiki/DICT) protocol is for requesting the definition of words over the Internet. 
 
-##Examples
-###Synchronous
+## Examples
+### Synchronous
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) DICT request on the calling thread for the word "antediluvian":
 
 ```vbnet
@@ -13,7 +13,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
   Dim definition As String = curl.GetDownloadedData
 ```
 
-###Asynchronous
+### Asynchronous
 This example performs an asynchronous DICT lookup request in a console application, and prints the output directly to the screen. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet

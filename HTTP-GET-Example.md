@@ -1,9 +1,9 @@
-##Remarks
+## Remarks
 HTTP/1.1 GET semantics are the default for all requests made through libcURL. As such, HTTP/1.1 GET requests are the simplest kinds of transfer that can be done using libcURL.
 
-##Examples
+## Examples
 
-###Synchronous
+### Synchronous
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP GET request on the calling thread.
 
 ```vbnet
@@ -14,7 +14,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
-###Asynchronous
+### Asynchronous
 This example performs an asynchronous HTTP GET in a console application, and prints the output directly to `stdout`. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```vbnet

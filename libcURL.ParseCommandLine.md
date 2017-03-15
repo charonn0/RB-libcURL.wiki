@@ -1,26 +1,26 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseCommandLine
 
-##Method Signatures
+## Method Signatures
 ```vbnet
  Protected Sub ParseCommandLine(cURLCommandLine As String, Client As libcURL.cURLClient)
  Protected Function ParseCommandLine(cURLCommandLine As String, Client As libcURL.cURLClient) As Boolean
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |cURLCommandLine|String|The [curl command line](http://curl.haxx.se/docs/manpage.html) to parse|
 |Client|[`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)|The `cURLClient` whose options will be set according to the command line|
 
-##Return value
+## Return value
 The version of this method that returns a value will return `True` if the entire command line was parsed without error, otherwise returns False. The version that does not return a value will raise an exception on parse error.
 
-##Remarks
+## Remarks
 Parses a curl command line and sets the corresponding options on the passed instance of cURLClient. Only those command line options which directly correspond to a libcURL API call are supported. Options which are implemented by curl but not libcURL (for example, `--limit-rate`) are not supported and will cause the parse operation to fail.
 
 If you specify the URL in the command line then you may pass the empty string as the URL parameter to the Get, Head, Put, Post, and Perform methods of the cURLClient instance. An empty string tells the cURLClient to re-use the most recently specified URL.
 
-##Example
+## Example
 This example parses the curl command line `curl -L -H "X-Test-Header: testvalue" https://www.example.com/` then performs the transfer:
 
 ```vbnet
@@ -48,5 +48,5 @@ This example uses the version that raises an exception to give more details abou
   Dim data As String = c.GetDownloadedData
 
 ```
-##See also
+## See also
 * The [`--libcurl`](http://curl.haxx.se/docs/manpage.html#--libcurl) command line argument in the cURL documentation.

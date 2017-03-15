@@ -1,4 +1,4 @@
-##Remarks
+## Remarks
 libcURL can be used to enumerate a remote directory over FTP. To do so, use the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class and handle the [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.QueueFile) event. By Returning `True` from this event you can skip the download operation while still getting the remote filename, permissions, and directory/file status. Refer to the [FTP download example](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example#wildcard-matching-multi-download) for a demonstration of wildcard downloading.
 
 This example is a console application that prints the name of every file and directory in a remote FTP directory:

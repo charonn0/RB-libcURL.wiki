@@ -1,12 +1,12 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MultipartForm
 
-##Class Declaration
+## Class Declaration
 ```vbnet 
  Public Class MultipartForm
  Inherits libcURL.cURLHandle
 ```
 
-##Remarks
+## Remarks
 This class represents a linked list of form elements that are managed by libcURL.
 Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement) method to add an element to the form. Form elements may be either strings or folderitems (for uploading)
 
@@ -26,10 +26,10 @@ You may also [convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Multi
 
 You **must** maintain a reference to this object for the entire duration of all associated transfers. If the object goes out of scope and is destroyed then the underlying memory allocated by libcURL will be freed; doing this while libcURL is still using it will lead to failure.
 
-##Event Definitions
+## Event Definitions
 * [SerializePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.SerializePart)
 
-##Methods
+## Methods
 * [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)
@@ -40,5 +40,5 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert)
 * [Serialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize)
 
-##Shared methods
+## Shared methods
 * [Deserialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Deserialize)

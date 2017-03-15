@@ -1,8 +1,8 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).SetAll
-##Method Signature
+## Method Signature
 ```vbnet
  Sub SetAll()
 ```
 
-##Remarks
+## Remarks
 A convenience method that enables all authentication methods.

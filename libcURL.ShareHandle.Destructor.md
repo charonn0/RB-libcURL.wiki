@@ -1,8 +1,8 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).Destructor
 
-##Method Signature
+## Method Signature
 ```vbnet
  Private Sub Destructor() 
 ```
-##Remarks
+## Remarks
 Calls [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Close) method, then cleans up the share.

@@ -1,15 +1,15 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).EasyHandle
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class EasyHandle
  Inherits libcURL.cURLHandle
 ```
 
-##Remarks
+## Remarks
 This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to manage the EasyHandle for you. You can implement protocol-specific subclasses of EasyHandle and still use the cURLClient class to manage them (e.g. the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class.)
 
-###Basic use
+### Basic use
 Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.
 
 For example, this snippet enables [automatic gzip decompression of HTTP](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html):
@@ -29,7 +29,7 @@ During a transfer, libcURL will communicate through the `EasyHandle` by invoking
 
 The `DownloadStream` and/or `UploadStream` properties supersede the `DataAvailable` and/or `DataNeeded` events. If you define a stream you **must** remember to set it back to `Nil` (or overwrite with a new stream reference) when the stream is closed.
 
-##Example
+## Example
 This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) downloads a URL directly into a file on the user's desktop: 
 
 ```vbnet
@@ -42,7 +42,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
   c.DownloadStream = Nil ' always set to nil when complete
 ```
 
-##Event Definitions
+## Event Definitions
 * [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CreateSocket)
 * [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
 * [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded)
@@ -52,7 +52,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Progess)
 * [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekStream)
 
-##Methods
+## Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
 * [ConnectionCount](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionCount)
 * [~~ClearSessionCookies~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
@@ -84,7 +84,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSeek)
 * [curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlWrite)
 
-##Properties
+## Properties
 * [AutoDisconnect As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect)
 * [AutoReferer As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoReferer)
 * [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
@@ -117,10 +117,10 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName)
 * [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)
 
-##Shared Properties
+## Shared Properties
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances)
 
-##Shared Methods
+## Shared Methods
 * [CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CloseCallback)
 * [DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugCallback)
 * [HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
@@ -129,7 +129,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekCallback)
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.WriteCallback)
 
-##Delegate Methods
+## Delegate Methods
 These delegate types cannot be instantiated directly. Rather, these are used to differentiate among, and enforce type safety for, anonymous delegates passed into the `SetOption` method. `SetOption` will automatically marshal delegates matching these signatures and reject all others. You aren't expected to understand this unless you're overriding the default callback methods.
 * [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlIOCallback)
 * [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlCloseCallback)
@@ -137,5 +137,5 @@ These delegate types cannot be instantiated directly. Rather, these are used to 
 * [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpenCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
 
-##See also
+## See also
 * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)

@@ -1,11 +1,11 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Put ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put))
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function Put(File As FolderItem, URL As String, TimeOut As Integer, ByRef Headers As InternetHeaders, ByRef StatusCode As Integer, Username As String = "", Password As String = "") As MemoryBlock
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |File|`FolderItem`|The file to upload.|
@@ -16,10 +16,10 @@
 |Username|`String`|Optional. If specified, the username to be used to complete the transfer.|
 |Password|`String`|Optional. If specified, the password to be used to complete the transfer.|
 
-##Return value
+## Return value
 Returns a `MemoryBlock` containing any downloaded data.
 
-##Remarks
+## Remarks
 This method has been deprecated in favor of [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) uploads the passed FolderItem using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) The protocol is inferred from the URL; explicitly specify the protocol in the URL to avoid bad guesses. The path part of the URL specifies the remote directory and file name to store the file under. 

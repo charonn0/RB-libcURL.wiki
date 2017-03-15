@@ -1,14 +1,14 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).CWDMethod
 
-##Property Declaration
+## Property Declaration
 ```vbnet
  Dim CWDMethod As libcURL.CWDMethod
 ```
 
-##Remarks
+## Remarks
 The CWD method is how libcURL will traverse FTP directory paths. 
 
-###libcURL.CWDMethod enum members
+### libcURL.CWDMethod enum members
 
 |Name|Comment|
 |----|-------|
@@ -16,5 +16,5 @@ The CWD method is how libcURL will traverse FTP directory paths.
 |`CWDMethod.None`|Performs all commands by passing the complete path to each command. This is the most efficient but least compatible method|
 |`CWDMethod.Single`|Performs a single `CWD` command for using the complete path. This is a middle-ground between the other two methods|
 
-##See also
+## See also
 * [CURLOPT_FTP_FILEMETHOD in the libcURL documentation](https://curl.haxx.se/libcurl/c/CURLOPT_FTP_FILEMETHOD.html)

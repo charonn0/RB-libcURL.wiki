@@ -1,11 +1,11 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLManager
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Class cURLManager
 ```
 
-##Remarks
+## Remarks
 This class is a generic libcURL client. Use one of the overloaded [`Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Perform) methods to begin processing a transfer. 
 
 This class can perform both [**synchronous** and **asynchronous**](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) requests, depending on which version of `Perform` is called. Synchronous versions return `True` on success. Asynchronous methods do not return a value.
@@ -21,13 +21,13 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile) is set to [libcURL.Default_CA_File](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File)
 * If zlib is available then HTTP requests will [request compression](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html).
 
-##Event Definitions
+## Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.DebugMessage)
 * [Error](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Error)
 * [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.TransferComplete)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Progess)
 
-##Methods
+## Methods
 * [Abort](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Abort)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Close)
 * [Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Cookies)
@@ -48,11 +48,11 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod)
 * [SetUploadData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetUploadData)
 
-##Properties
+## Properties
 * [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.IsSSLCertOK)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username)
 
-##See also
+## See also
 * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)

@@ -1,7 +1,7 @@
-##Remarks
+## Remarks
 libcURL provides an optional cookie management system (the "Cookie Engine") which works much like that in a web browser: automatically collecting cookies when they are received and then sending them back when appropriate. The [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine) class is the primary means of managing cookies collected by libcURL; you will almost never have cause to manually set cookie headers.
 
-###Domain name matching
+### Domain name matching
 Handling cookies correctly means understanding how libcurl decides to send a particular cookie to a given server. Each cookie is associated with a domain name. This domain name might be fully-qualified (e.g. `www.example.com`) or it might omit some or all subdomains (e.g. `.example.com` or `example.com`). A cookie is sent if its domain "tail" matches the server's domain, for example the server at `www.example.com` would receive cookies for `.example.com` but not `api.example.com`.
 
 This table lists the result of several example comparisons, where `True` means the names match:
@@ -16,8 +16,8 @@ This table lists the result of several example comparisons, where `True` means t
 `example.com` is treated as `.example.com` for the purposes of comparison. 
 
 
-##Examples
-###Set a cookie
+## Examples
+### Set a cookie
 This example sets a cookie named `foo` with the value `bar` for all domain names matching `.example.com`:
 ```vbnet
 Dim curl As New cURLClient
@@ -28,7 +28,7 @@ If Not curl.Get("http://www.example.com/") Then
 End If
 ```
 
-###Read a cookie
+### Read a cookie
 This example gets the value of the cookie named `foo` set by `www.example.com`:
 ```vbnet
 Dim curl As New cURLClient
@@ -41,7 +41,7 @@ Else
 End If
 ```
 
-###Read multiple cookies
+### Read multiple cookies
 This example uses [CookieEngine.Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup) to get the names and values of all the cookies set by `www.example.com`, and stores them in a Dictionary:
 ```vbnet
   Dim curl As New cURLClient

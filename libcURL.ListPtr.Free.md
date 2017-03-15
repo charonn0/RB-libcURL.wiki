@@ -1,11 +1,11 @@
 #[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Free ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Destructor))
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub Free()
 ```
 
-##Remarks
+## Remarks
 This method has been deprecated in favor of [ListPtr.Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Destructor)
 
 Frees the list without destroying the object. Once the list has been freed it can no longer be used. To begin a new list, call the [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append) method. This method is called automatically by the [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Destructor).
