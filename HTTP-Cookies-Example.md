@@ -6,12 +6,47 @@ Handling cookies correctly means understanding how libcurl decides to send a par
 
 This table lists the result of several example comparisons, where `True` means the names match:
 
-||`example.com`|`www.example.com`|`api.example.com`|`ww.wexample.com`|
-|---|---|---|---|---|---|
-|`example.com`|True|True|True|False|
-|`www.example.com`|True|True|False|False|
-|`api.example.com`|True|False|True|False|
-|`ww.wexample.com`|False|False|False|True|
+
+Result (click "Generate" to refresh)
+Copy to clipboard
+
+<table>
+  <tr>
+    <th></th>
+    <th>example.com<br></th>
+    <th>www.example.com</th>
+    <th>api.example.com</th>
+    <th>ww.wexample.com</th>
+  </tr>
+  <tr>
+    <td>example.com</td>
+    <td>True</td>
+    <td>True</td>
+    <td>True</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>www.example.com</td>
+    <td>True</td>
+    <td>True</td>
+    <td>False</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>api.example.com</td>
+    <td>True</td>
+    <td>False</td>
+    <td>True</td>
+    <td>False</td>
+  </tr>
+  <tr>
+    <td>ww.wexample.com</td>
+    <td>False</td>
+    <td>False</td>
+    <td>False</td>
+    <td>True</td>
+  </tr>
+</table>
 
 `example.com` is treated as `.example.com` for the purposes of comparison. 
 
