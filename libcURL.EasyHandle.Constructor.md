@@ -7,13 +7,13 @@
 ```
 
 ## Parameters
-####`Constructor(Integer)`
+#### `Constructor(Integer)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL_*` constant with which to initialize libcURL.|
 
-####`Constructor(libcURL.EasyHandle)`
+#### `Constructor(libcURL.EasyHandle)`
 
 |Name|Type|Comment|
 |----|----|-------|

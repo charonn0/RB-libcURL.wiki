@@ -7,19 +7,19 @@
 ```
 
 ## Parameters
-###`ParseDate(String, Date)`
+### `ParseDate(String, Date)`
 |Name|Type|Comment|
 |----|----|-------|
 |RawDate|String|The [date string](http://curl.haxx.se/libcurl/c/curl_getdate.html#EXAMPLES) to parse|
 |Parsed|[`Date`](http://docs.xojo.com/index.php/Date)|Passed by reference, the `Date` object to parse the `RawDate` into|
 
-###`ParseDate(Date)`
+### `ParseDate(Date)`
 |Name|Type|Comment|
 |----|----|-------|
 |DateItem|[`Date`](http://docs.xojo.com/index.php/Date)|A `Date` object to convert to a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#section-3.3)|
 
 ## Return value
-###`ParseDate(String, Date)`
+### `ParseDate(String, Date)`
 Returns `True` if the date was parsed, otherwise returns False.
 
 ### `ParseDate(Date)`
@@ -28,10 +28,10 @@ A string containing a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#se
 ## Remarks
 This pair of methods convert between Date objects and strings containing a corresponding timestamp. Valid for dates between `Thu, 01 Jan 1970 00:00:00 GMT` and `Tue, 19 Jan 2038 03:14:07 GMT`.
 
-###`ParseDate(String, Date)`
+### `ParseDate(String, Date)`
 Parses the passed date string into the referenced Date object. If parsing was successful, returns True and instantiates the passed date reference; else, returns false.
 
-###`ParseDate(Date)`
+### `ParseDate(Date)`
 Converts the Date object into a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#section-3.3)
 
 ## See also

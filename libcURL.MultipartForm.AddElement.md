@@ -8,13 +8,13 @@
 ```
 
 ## Parameters
-###`AddElement(String, String)`
+### `AddElement(String, String)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
 |Value|String|The content of the element|
 
-###`AddElement(String, FolderItem, String)`
+### `AddElement(String, FolderItem, String)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
@@ -22,7 +22,7 @@
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 
 
-###`AddElement(String, libcURL.EasyHandle, Integer)`
+### `AddElement(String, libcURL.EasyHandle, Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|

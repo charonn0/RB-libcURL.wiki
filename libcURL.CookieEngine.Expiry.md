@@ -6,12 +6,12 @@
  Sub Expiry(Index As Integer, Assigns NewExpiry As Date)
 ```
 ## Parameters
-###`Expiry(Integer)`
+### `Expiry(Integer)`
 |Name|Type|Comment|
 |----|----|-------|
 |Index|Integer|The index of the cookie to query. The first cookie is at Index `0`|
 
-###`Expiry(Integer, Date)`
+### `Expiry(Integer, Date)`
 |Name|Type|Comment|
 |----|----|-------|
 |Index|Integer|The index of the cookie to modify. The first cookie is at Index `0`|

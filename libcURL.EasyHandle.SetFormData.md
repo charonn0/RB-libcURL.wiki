@@ -7,11 +7,11 @@
 ```
 
 ## Parameters
-###`SetFormData(Dictionary)`
+### `SetFormData(Dictionary)`
 |Name|Type|Comment|
 |----|----|-------|
 |FormData|[`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTML form.|
-###`SetFormData(String())`
+### `SetFormData(String())`
 |Name|Type|Comment|
 |----|----|-------|
 |FormData|`String` array|An HTML form.|

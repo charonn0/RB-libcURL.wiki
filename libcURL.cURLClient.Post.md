@@ -8,14 +8,14 @@
  Sub Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil)
 ```
 ## Parameters
-###`Post(String, Dictionary, Writeable)`
+### `Post(String, Dictionary, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
 |FormData|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTML form which will be encoded as `multipart/form-data`.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
-###`Post(String, String(), Writeable)`
+### `Post(String, String(), Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
@@ -34,7 +34,7 @@ To encode the form using `application/x-www-form-urlencoded`, pass an array of U
 
 If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3).)
 
-###`Expect: 100-Continue`
+### `Expect: 100-Continue`
 When using HTTP/1.1, libcURL will send a `Expect: 100-Continue` header and then wait briefly for the server to respond. This allows HTTP/1.1 servers to reject the operation before the (potentially large) form payload is transferred. Not all servers support this feature, and libcURL will continue normally if no intermediate reply comes from the server. You may disable this feature by [deleting the `Expect` header](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader).
 
 ## See also

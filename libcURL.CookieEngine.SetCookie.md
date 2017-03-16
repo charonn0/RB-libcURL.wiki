@@ -6,7 +6,7 @@
  Function SetCookie(RawCookie As String) As Boolean
 ```
 ## Parameters
-###`SetCookie(String, String, String, Date, String, Boolean)`
+### `SetCookie(String, String, String, Date, String, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the cookie.|
@@ -15,7 +15,7 @@
 |Expires|Date|Optional. If specified, the expiration date of the cookie.|
 |Path|String|Optional. If specified, the remote path of the cookie.|
 |HTTPOnly|Boolean|Optional. If `True`, the HTTP-only attribute of the cookie is set.|
-###`SetCookie(String)`
+### `SetCookie(String)`
 |Name|Type|Comment|
 |----|----|-------|
 |RawCookie|String|A raw cookie string.|

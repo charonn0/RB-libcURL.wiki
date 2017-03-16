@@ -8,15 +8,15 @@
 ```
 
 ## Parameters
-###`Constructor()`
+### `Constructor()`
 Passing no parameters will create a brand-new instance with default values.
 
-###`Constructor(ExistingEasy As libcURL.EasyHandle)`
+### `Constructor(ExistingEasy As libcURL.EasyHandle)`
 |Name|Type|Comment|
 |----|----|-------|
 |ExistingEasy|`EasyHandle`|An instance of `EasyHandle` to be used directly (i.e. not duplicated)|
 
-###`Constructor(CopyOpts As libcURL.cURLManager)` (Deprecated)
+### `Constructor(CopyOpts As libcURL.cURLManager)` (Deprecated)
 |Name|Type|Comment|
 |----|----|-------|
 |CopyOpts|`cURLManager`|An instance of `cURLManager` whose options should be copied. This method has been deprecated; to duplicate an instance of cURLManager, [duplicate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor) its [EasyItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem) and pass the duplicate to `cURLManager.Constructor(EasyHandle)` instead.|

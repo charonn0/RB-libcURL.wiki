@@ -7,16 +7,16 @@
 ```
 
 ## Parameters
-###`Serialize(Writeable)`
+### `Serialize(Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|A serialized representation of the form will be written to this object. Pass `Nil` to raise the [`SerializePart`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.SerializePart) event instead.|
 
 ## Return value
-###`Serialize()`
+### `Serialize()`
 A serialized representation of the form.
 
-###`Serialize(Writeable)`
+### `Serialize(Writeable)`
 If `True` the operation succeeded. Otherwise, check [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for details.
 
 ## Remarks
