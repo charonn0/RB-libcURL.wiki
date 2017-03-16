@@ -2,7 +2,7 @@
 
 Contains curl error number constants.
 
-##  Constants
+## Constants
 ```vbnet
        Protected Const ABORTED_BY_CALLBACK = 42
        Protected Const AGAIN = 81

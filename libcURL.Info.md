@@ -5,7 +5,7 @@ Contains Info number constants for [EasyHandle](https://github.com/charonn0/RB-l
 ## See also
 [curl_easy_getinfo](https://curl.haxx.se/libcurl/c/curl_easy_getinfo.html#AVAILABLE) in the libcurl documentation.
 
-##  Constants
+## Constants
 ```vbnet
        Protected Const APPCONNECT_TIME = 3145761
        Protected Const CERTINFO = 4194338

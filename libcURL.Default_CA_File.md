@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Default_CA_File
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Default_CA_File
 
 ## Method Signature
 ```vbnet

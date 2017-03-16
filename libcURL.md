@@ -9,7 +9,7 @@
 
 Contains all methods, properties, classes, etc. relating to libcURL.
 
-##  Classes
+## Classes
 
 * [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager)
   * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)
@@ -25,7 +25,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine)
 * [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods)
 
-##  Methods
+## Methods
 
 * [Default_CA_File](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File)
 * [FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
@@ -40,7 +40,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [URLDecode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLDecode)
 * [URLEncode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLEncode)
 
-##  Modules
+## Modules
 * [Errors](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Errors)
 * [Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info)
 * [Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts)

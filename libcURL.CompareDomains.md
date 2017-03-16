@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CompareDomains
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CompareDomains
 
 ## Method Signature
 ```vbnet

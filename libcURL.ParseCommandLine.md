@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseCommandLine
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseCommandLine
 
 ## Method Signatures
 ```vbnet

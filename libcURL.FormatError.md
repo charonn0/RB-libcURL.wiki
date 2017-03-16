@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatError
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatError
 
 ## Method Signature
 ```vbnet

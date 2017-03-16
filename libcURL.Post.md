@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Post ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post))
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Post ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post))
 
 
 ## Method Signature

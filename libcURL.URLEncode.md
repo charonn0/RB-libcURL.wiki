@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLEncode
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLEncode
 
 ## Method Signature
 ```vbnet

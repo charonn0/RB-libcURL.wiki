@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Put ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put))
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Put ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put))
 
 ## Method Signature
 ```vbnet

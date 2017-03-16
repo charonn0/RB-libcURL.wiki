@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatMultiError
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatMultiError
 
 ## Method Signature
 ```vbnet

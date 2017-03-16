@@ -9,7 +9,7 @@
 
 Contains methods, properties, etc. for querying the installed version of LibZ.
 
-##  Methods
+## Methods
 
 * [IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ.IsAtLeast)
 * [IsAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ.IsAvailable)

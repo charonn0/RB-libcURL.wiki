@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IsAvailable
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IsAvailable
 
 ## Method Signature
 ```vbnet

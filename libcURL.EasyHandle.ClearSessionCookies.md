@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).ClearSessionCookies ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession))
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).ClearSessionCookies ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession))
 
 
 ## Method Signature

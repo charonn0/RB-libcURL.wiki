@@ -1,4 +1,4 @@
-#[libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseDate
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseDate
 
 ## Method Signatures
 ```vbnet
@@ -22,7 +22,7 @@
 ###`ParseDate(String, Date)`
 Returns `True` if the date was parsed, otherwise returns False.
 
-###  `ParseDate(Date)`
+### `ParseDate(Date)`
 A string containing a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#section-3.3). For example, `Sun, 06 Nov 1994 08:49:37 GMT`. This value may be used in HTTP headers, etc. that call for a timestamp. 
 
 ## Remarks

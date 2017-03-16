@@ -8,7 +8,7 @@
 ## Remarks
 Contains methods, properties, etc. for querying the installed version of libcURL.
 
-##  Methods
+## Methods
 * [IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast)
 * [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Name)
 * [Platform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Platform)
@@ -16,7 +16,7 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 * [SSHProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSHProviderName)
 * [SSLProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSLProviderName)
 
-##  Properties
+## Properties
 * [ASYNCDNS As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.ASYNCDNS)
 * [CONV As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.CONV)
 * [CURLDEBUG As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.CURLDEBUG)
@@ -33,5 +33,5 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 * [SSPI As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSPI)
 * [TLS_SRP As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.TLS_SRP)
 
-##  Modules
+## Modules
 * [LibZ](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ)
