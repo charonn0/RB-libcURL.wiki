@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|NewData|MemoryBlock|The data that are available.|
+|NewData|MemoryBlock|The data that is available.|
 
 ## Return value
 The number of bytes successfully consumed which should be equal to the number of bytes provided. You may also return `CURL_WRITEFUNC_PAUSE` to consume _no_ data and pause the download; resume the download by calling [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Resume](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Resume).
