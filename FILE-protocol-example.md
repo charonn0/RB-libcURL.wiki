@@ -1,7 +1,7 @@
-#Remarks
+# Remarks
 The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI scheme for reading and writing files on the local system. libcURL supports this protocol even though it's not really a network protocol at all.
 
-#Examples
+# Examples
 ## Reading a file
 ### Synchronous read
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file read on the calling thread.
