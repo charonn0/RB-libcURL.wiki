@@ -3,7 +3,7 @@ HTML forms may be encoded as either `multipart/form-data` ("multipart") or `appl
 
 ***
 
-#Using a multipart form
+# Using a multipart form
 ## Synchronous
 This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP `POST` request containing a multipart form with two string elements and one file element.
 
@@ -37,7 +37,7 @@ This example sends an asynchronous HTTP `POST` request containing a multipart fo
 
 ***
 
-#Using a URL encoded form
+# Using a URL encoded form
 ## Synchronous
 This example sends a synchronous HTTP `POST` request containing a URL encoded form with two elements.
 
