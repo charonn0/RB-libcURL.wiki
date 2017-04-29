@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Get ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get))
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Get ([Removed](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get))
 
 
 ## Method Signature
@@ -20,7 +20,7 @@
 Returns a `MemoryBlock` containing any downloaded data.
 
 ## Remarks
-This method has been deprecated in favor of [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get).
+This method was **deprecated** in favor of [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get) in [commit 14df196](https://github.com/charonn0/RB-libcURL/commit/14df196c40db73b1880068fcb0db88216f9a9941) and **removed** in [commit 702dce6](https://github.com/charonn0/RB-libcURL/commit/702dce624e6a72b12a8f41c547b03160fa7eb96f).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs a retrieval using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
 
