@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Post ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post))
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Post ([Removed](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post))
 
 
 ## Method Signature
@@ -21,7 +21,7 @@
 Returns a `MemoryBlock` containing any downloaded data.
 
 ## Remarks
-This method has been deprecated in favor of [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post).
+This method was **deprecated** in favor of [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post) in [commit 14df196](https://github.com/charonn0/RB-libcURL/commit/14df196c40db73b1880068fcb0db88216f9a9941) and **removed** in [commit 702dce6](https://github.com/charonn0/RB-libcURL/commit/702dce624e6a72b12a8f41c547b03160fa7eb96f).
 
 [_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
 
@@ -29,6 +29,6 @@ Pass a connection `TimeOut` interval (in seconds), or 0 to wait forever.
 
 Pass an `InternetHeaders` instance and an `Integer` by reference to contain the response headers (if any) and final result code (if any). `Headers` and `StatusCode` are mandatory and MUST NOT be Nil. Pass a `username` or `password` if a username and/or password will be required to complete the transfer. 
 
-#See also
+## See also
 * [libcURL.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Get)
 * [libcURL.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Put)
