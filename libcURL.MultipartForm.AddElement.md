@@ -4,7 +4,7 @@
 ```vbnet
  Function AddElement(Name As String, Value As String) As Boolean
  Function AddElement(Name As String, Value As FolderItem, ContentType As String = "") As Boolean
- Function AddElement(Name As String, ValueCallbackHandler As libcURL.EasyHandle, ValueSize As Integer, Filename As String = "") As Boolean
+ Function AddElement(Name As String, ValueCallbackHandler As libcURL.EasyHandle, ValueSize As Integer, Filename As String = "", ContentType As String = "") As Boolean
 ```
 
 ## Parameters
@@ -22,13 +22,14 @@
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 
 
-### `AddElement(String, libcURL.EasyHandle, Integer)`
+### `AddElement(String, libcURL.EasyHandle, Integer, String, String)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
 |ValueCallbackHandler|EasyHandle|The EasyHandle whose [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded) event should be raised whenever the form element contents are needed.|
 |ValueSize|Integer|The total number of bytes to read via the `DataNeeded` event.|
 |Filename|String|Optional. If specified then the form element is encoded as a file element.|
+|ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
 
 ## Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
