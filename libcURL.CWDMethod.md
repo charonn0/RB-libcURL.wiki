@@ -9,7 +9,7 @@ Protected Enum CWDMethod
 ```
 
 ## Remarks
-The CWD method is how libcURL will traverse FTP directory paths. 
+The CWD method controls how libcURL will traverse FTP directory paths. 
 
 |CWDMethod|Comment|
 |----|-------|
