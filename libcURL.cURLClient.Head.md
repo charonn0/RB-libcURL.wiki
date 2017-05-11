@@ -18,7 +18,7 @@ Performs a header-only operation using protocol-appropriate semantics (http `HEA
 
 If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3).)
 
-#See also
+## See also
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)
 * [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)
 * [cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put)
