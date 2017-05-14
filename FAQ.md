@@ -11,7 +11,7 @@
 Xojo comes with a suite of socket classes that provide basic HTTP(S) and POP3/SMTP support, and for a long time now Xojo developers who needed more than the built-in classes provide have turned to MonkeyBread software's CURLSMBS plugin for the Xojo IDE. You can refer to [this feature-comparison](https://github.com/charonn0/RB-libcURL/wiki/Alternatives) to help you decide which one is most appropriate for your project.
 
 ## I just got here, where do I start?
-Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLCLient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some demonstrations of the cURLClient class.
+Use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class. It uses sane defaults and handles all of the boilerplate code for you. You can drop a cURLClient onto a window or create one purely in code. Refer to the [examples section](https://github.com/charonn0/RB-libcURL/wiki#examples) for some demonstrations of the cURLClient class.
 
 
 ## I need HALP!
