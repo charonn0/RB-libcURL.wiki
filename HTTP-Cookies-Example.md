@@ -7,9 +7,6 @@ Handling cookies correctly means understanding how libcurl decides to send a par
 This table lists the result of several example comparisons, where `True` means the names match:
 
 
-Result (click "Generate" to refresh)
-Copy to clipboard
-
 <table>
   <tr>
     <th></th>
