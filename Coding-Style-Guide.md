@@ -33,3 +33,5 @@
 1. The `IsA` operator shall be used only to determine the type of Variants and WeakRefs. It may not be used to distinguish a subclass from a superclass. The `Is` operator shall be used only to test for `Nil` in an `Operator_Compare` method.
 
 1. The `RaiseEvent` keyword is mandatory, even when not needed to disambiguate an event from a method of the same name.
+
+1. External methods (AKA "declares") should be private members of a module. Inline declares are discouraged.
