@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|CookieFile|FolderItem|A file to save cookies into. Specify `Nil` to flush cookies to the most recently specified file.|
+|CookieFile|FolderItem|A file to save cookies into. Specify `Nil` to reload all previously specified files.|
 
 ## Return value
 Returns true if the operation succeeded; if it returns false then check EasyHandle.LastError.
