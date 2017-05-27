@@ -2,15 +2,15 @@
 
 ## Method Signatures
 ```vbnet
- Function Reload(CookieFile As FolderItem = Nil) As Boolean
+ Function Reload() As Boolean
 ```
-## Parameters
-|Name|Type|Comment|
-|----|----|-------|
-|CooikieFile|FolderItem|Optional. The cookie file to reload.|
-
 ## Return value
 Returns true if the operation succeeded; if it returns false then check EasyHandle.LastError.
 
 ## Remarks
-Reloads the cookie list from the `CookieFile`. If no `CookieFile` is specified then the [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar) is used.
+Reloads the cookie list from the files previously specified to `ReadCookies`. 
+
+## See also
+* [CookieEngine.Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
+* [CookieEngine.ReadCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.ReadCookies)
+* [CURLOPT_COOKIELIST](http://curl.haxx.se/libcurl/c/CURLOPT_COOKIELIST.html) in the libcURL documentation.
