@@ -8,14 +8,14 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|CookieFile|FolderItem|A file to save cookies into. Specify `Nil` to reload all previously specified files.|
+|CookieFile|FolderItem|A file to save cookies into.|
 
 ## Return value
 Returns true if the operation succeeded; if it returns false then check EasyHandle.LastError.
 
 
 ## Remarks
-Reads cookies from a file and adds them to the cookie list. Calling this multiple times simply adds more cookies. To write the cookie list to a file, use the WriteCookies method.
+Reads cookies from a file and adds them to the cookie list. Calling this multiple times simply adds more cookies. To write the cookie list to a file, use the `WriteCookies` method.
 
 ## See also
 * [CookieEngine.Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
