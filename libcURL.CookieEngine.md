@@ -22,23 +22,22 @@ The cookie engine can optionally load and store cookies in a text file (Netscape
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Count)
 * [DeleteAll](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.DeleteAll)
-* [DeleteSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.DeleteSession)
 * [Domain](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Domain)
 * [Expiry](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry)
-* [Flush](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Flush)
 * [HTTPOnly](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.HTTPOnly)
 * [Invalidate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Invalidate)
 * [Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
 * [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Name)
 * [NewSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.NewSession)
 * [Path](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Path)
+* [ReadCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.ReadCookies)
 * [Reload](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Reload)
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie)
 * [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.StringValue)
 * [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Value)
+* [WriteCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.WriteCookies)
 
 ## Properties
-* [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar)
 * [Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
 
 ## See also
