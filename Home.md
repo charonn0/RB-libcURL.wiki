@@ -98,5 +98,3 @@ RB-libcURL will raise a PlatformNotSupportedException when used if all required 
 * [Multiple Simultaneous Transfers](https://github.com/charonn0/RB-libcURL/wiki/Multiple-Simultaneous-Transfers)
 
 ![Powered by libcURL](https://raw.githubusercontent.com/wiki/charonn0/RB-libcURL/powered_by_curl7.gif)
-
-Copyright ©2014-17 Andrew Lambert
