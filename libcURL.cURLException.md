@@ -16,6 +16,8 @@ This exception type will be raised if a required libcURL function call returns a
 |NOT_INITIALIZED|`-5`|libcURL has not yet been initialized. This is the default value of the `cURLHandler.LastError` property, which is inherited by all subclasses. It gets overwritten by the Constructor, so encountering this error means something weird is going on (probably in `Operator_Convert`.)|
 |CALL_LOOP_DETECTED|`-6`|[MultiHandle.PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) was called from the context of an EasyHandle or MultiHandle event handler. Don't do that.|
 
+If an `EasyHandle` with [UseErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseErrorBuffer) set to `True` is passed to the `Constructor` then the contents of the error buffer are copied to the `Message` property.
+
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curlException.Constructor)
 
