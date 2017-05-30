@@ -19,7 +19,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
-|Value|FolderItem|A file to encode in the form|
+|Value|FolderItem|The file to encode in the form|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 
 
@@ -27,7 +27,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
-|ValueCallbackHandler|EasyHandle|The EasyHandle whose [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded) event should be raised whenever the form element contents are needed.|
+|ValueCallbackHandler|EasyHandle|The EasyHandle whose [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded) event should be raised when the form element contents are actually needed.|
 |ValueSize|Integer|The total number of bytes to read via the `DataNeeded` event.|
 |Filename|String|Optional. If specified then the form element is encoded as a file element.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
