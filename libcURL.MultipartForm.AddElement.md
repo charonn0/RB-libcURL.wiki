@@ -44,7 +44,7 @@
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
 
 ## Remarks
-Pass a string to set a string element or a folderitem to set a file upload element. You may also pass an instance of EasyHandle to have libcURL raise its `DataNeeded` event whenever the form element contents are needed, or a pointer to a buffer that contains file data.
+Pass a string to set a string element or a folderitem to set a file upload element. You may also pass an instance of EasyHandle to have libcURL raise its `DataNeeded` event whenever the form element contents are needed, or a pointer to a memory buffer that already contains file data.
 
 ## See also
 * [`curl_formadd` function in libcURL documentation](http://curl.haxx.se/libcurl/c/curl_formadd.html)
