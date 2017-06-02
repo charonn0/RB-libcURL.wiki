@@ -38,7 +38,7 @@
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
 |Value|MemoryBlock|A pointer to a memory block containing the value. Must remain valid for the duration of all transfers.|
 |Filename|String|The file name to use. While not an optional parameter, you may pass the empty string if the element should not be encoded as a file element.|
-|ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) Ignored if `Filename=""`|
+|ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is the empty string.|
 
 ## Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
