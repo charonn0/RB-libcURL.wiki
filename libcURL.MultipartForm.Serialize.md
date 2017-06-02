@@ -24,6 +24,7 @@ Serializes the form structure into a multipart/form-data string. The serialized 
 
 Serialized forms can be reconstituted by using the [Deserialize](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Deserialize) method.
 
+Form elements whose value is an instance of `EasyHandle` raise the [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded) event of the `EasyHandle`, but only when the form is actually about to be sent to the server. As such, these elements will be _empty_ if you call `Serialize` before the form is sent to a server.
 
 ## Example
 ```vbnet
