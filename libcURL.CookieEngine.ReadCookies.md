@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|CookieFile|FolderItem|A file to save cookies into.|
+|CookieFile|FolderItem|A file to read cookies from.|
 
 ## Return value
 Returns true if the operation succeeded; if it returns false then check EasyHandle.LastError.
