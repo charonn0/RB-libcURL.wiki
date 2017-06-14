@@ -31,3 +31,4 @@ At least 1 and up to 6 pairs of arguments may be passed at once. Refer the to th
 
 ## See also
 * [MultipartForm.AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
+* [MultipartForm.FormAddPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.FormAddPtr)
