@@ -19,7 +19,7 @@
 
 
 ## Return value
-If you specify the name this method returns the index of the first element with that name, or `-1` if no element matches the name. If you pass the index then this method returns a reference to the MultipartFormElement at that index; if the index is out of bounds then an OutOfBoundsException will be raised.
+If you specify the name this method returns the index of the first element with that name, or `-1` if no element matches the name. If you pass the index then this method returns a reference to the [MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement) at that index; if the index is out of bounds then an OutOfBoundsException will be raised.
 
 
 ## Remarks
