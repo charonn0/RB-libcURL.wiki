@@ -4,8 +4,10 @@
 ```vbnet
  Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
+ Function Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
  Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil)
  Sub Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil)
+ Sub Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil)
 ```
 ## Parameters
 ### `Post(String, Dictionary, Writeable)`
@@ -22,13 +24,20 @@
 |PostFields|`String` array|An HTML form which will be encoded as `application/x-www-form-urlencoded`.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
+### `Post(String, MultipartForm, Writeable)`
+|Name|Type|Comment|
+|----|----|-------|
+|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
+|FormData|[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTML form which will be encoded as `multipart/form-data`.|
+|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
+
 ## Return value
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) versions of this method return `True` on success.
 
 ## Remarks
 `POST` the passed HTML form via HTTP(S), using either `multipart/form-data` or `application/x-www-form-urlencoded`.
 
-To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem. You may also specify a `MultipartForm` instance for advanced options.
 
 To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
 
