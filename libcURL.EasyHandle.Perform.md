@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|String|Optional. If specified, the [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate on.|
-|Timeout|Integer|Optional. If specified, the connection timeout in seconds.|
+|Timeout|Integer|Optional. If specified, the connection timeout interval in seconds.|
 
 ## Return value
 Returns `True` if the operation succeeded. Check [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
