@@ -5,4 +5,4 @@
 ```
 
 ## Remarks
-The name of the form element. 
+Returns the name of the form element. 
