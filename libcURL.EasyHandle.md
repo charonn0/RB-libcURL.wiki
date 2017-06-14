@@ -23,7 +23,7 @@ End If
 
 `SetOption` accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a **TypeMismatchException**.
 
-Once all desired options have been set the transfer is ready to begin. The EasyHandle class provides a Perform method which will perform the transfer, however this method is ["hard" synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) and is not terribly useful outside of single-threaded console applications. You will almost always want to use the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class to perform the transfer, or use the cURLClient class which will do it for you.
+Once all desired options have been set the transfer is ready to begin. The EasyHandle class provides a [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform) method which will perform the transfer, however this method is ["hard" synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) and is not terribly useful outside of single-threaded console applications. You will almost always want to use the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class to perform the transfer, or use the cURLClient class which will do it for you.
 
 During a transfer, libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
 
