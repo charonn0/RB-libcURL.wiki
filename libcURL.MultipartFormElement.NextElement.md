@@ -8,7 +8,7 @@
 Form elements are stored as a linked list. This property allows you to traverse the list from first to last. The last element will have `Nil` as its `NextElement`.
 
 ## Example
-This example copies all the elements in form to an array:
+This example copies all the elements in a form to an array:
 
 ```vbnet
   Dim elements() As libcURL.MultipartFormElement
