@@ -51,5 +51,29 @@ Pass a string to set a string element or a folderitem to set a file upload eleme
 
 You may add custom MIME headers in the form element by specifying the `AdditionalHeaders` parameter.
 
+## Example
+This example POSTs an HTTP form containing a string part, a file part with additional MIME headers, a MemoryBlock part, and a Readable part:
+
+```vbnet
+  Dim form As New libcURL.MultipartForm
+  Call form.AddElement("Username", "Bob")
+  
+  Dim mimeheaders As New libcURL.ListPtr
+  Call mimeheaders.Append("X-Custom-Header: CustomValue")
+  Dim file As FolderItem = GetOpenFolderItem("")
+  Call form.AddElement("Upload", file, "", mimeheaders)
+  
+  Dim testdata As MemoryBlock = "This is a test buffer."
+  Call form.AddElement("Buffer", testdata, "buffer.txt", "text/plain")
+  
+  Dim stream As New BinaryStream(testdata)
+  Call form.AddElement("Stream", stream, testdata.Size)
+  
+  Dim c As New cURLClient
+  If c.Post("http://www.example.com/submit.php", form) Then
+    MsgBox("Success!")
+  End If
+```
+
 ## See also
 * [`curl_formadd` function in libcURL documentation](http://curl.haxx.se/libcurl/c/curl_formadd.html)
