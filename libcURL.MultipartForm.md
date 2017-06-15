@@ -32,6 +32,7 @@ You **must** maintain a reference to this object for the entire duration of all 
 ## Methods
 * [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Constructor)
+* [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Count)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Destructor)
 * [FormAdd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.FormAdd)
 * [FormAddPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.FormAddPtr)
