@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).[LibZ](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ).Name
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).[LibZ](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ).Name (Deprecated)
 
 ## Method Signature
 ```vbnet
@@ -6,4 +6,6 @@
 ```
 
 ## Return value
+This method has been deprecated; there is no replacement or alternative since this feature is not terribly useful anyway.
+
 A human-readable version string, for example: `1.2.8`.
