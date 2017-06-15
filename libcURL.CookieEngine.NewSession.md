@@ -9,7 +9,7 @@
 Returns `True` if the operation succeeded.
 
 ## Remarks
-Deletes all in-memory cookies which do not have an explicit expiration date and prevents libcURL from loading session cookies from a file.
+Deletes all in-memory session cookies and prevents libcURL from loading session cookies from a file. A "session cookie" is any cookie without an explicit expiration date
 
 ## See also
 * [CURLOPT_COOKIESESSION](https://curl.haxx.se/libcurl/c/CURLOPT_COOKIESESSION.html) in the libcURL documentation.
