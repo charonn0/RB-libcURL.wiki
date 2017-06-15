@@ -6,6 +6,7 @@
 ```
 
 ## Return value
-This method has been deprecated; there is no replacement or alternative since this feature is not terribly useful anyway.
-
 A human-readable version string, for example: `1.2.8`.
+
+## Remarks
+This method has been deprecated; there is no replacement or alternative since this feature is not terribly useful anyway.
