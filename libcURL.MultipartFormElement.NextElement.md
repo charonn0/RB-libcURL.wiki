@@ -16,6 +16,6 @@ This example copies all the elements in a form to an array:
   Dim e As libcURL.MultipartFormElement = form.GetElement(0) ' get the first element
   Do Until e = Nil
     elements.Append(e)
-    e = e.NextElement()
+    e = e.NextElement
   Loop
 ```
