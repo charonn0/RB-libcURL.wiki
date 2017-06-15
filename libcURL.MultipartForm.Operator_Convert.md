@@ -1,8 +1,9 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Operator_Convert
 
-## Method Signature
+## Method Signatures
 ```vbnet
  Sub Operator_Convert(FromDict As Dictionary)
+ Function Operator_Convert() As Dictionary
 ```
 
 ## Parameters
@@ -11,7 +12,7 @@
 |FromDict|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTML form.|
 
 ## Remarks
-This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion from a `Dictionary` into a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a `Dictionary` and a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
 
 ## Example syntax
 ```vbnet
