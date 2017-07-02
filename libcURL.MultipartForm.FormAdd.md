@@ -1,17 +1,18 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).FormAdd
 
-## Method Signature
+## Method Signatures
 ```vbnet
- Protected Function FormAdd(Option As Integer, Value As String, Option1 As Integer = CURLFORM_END, Value1 As String = "", Option2 As Integer = CURLFORM_END, Value2 As String = "", Option3 As Integer = CURLFORM_END, Value3 As String = "", Option4 As Integer = CURLFORM_END, Value4 As String = "", Option5 As Integer = CURLFORM_END, Value5 As String = "") As Boolean
+ Function FormAdd(Option As Integer, Value As Variant, Option1 As Integer = CURLFORM_END, Value1 As Variant = Nil, Option2 As Integer = CURLFORM_END, Value2 As Variant = Nil, Option3 As Integer = CURLFORM_END, Value3 As Variant = Nil, Option4 As Integer = CURLFORM_END, Value4 As Variant = Nil, Option5 As Integer = CURLFORM_END, Value5 As Variant = Nil, Option6 As Integer = CURLFORM_END, Value6 As Variant = Nil, Option7 As Integer = CURLFORM_END, Value7 As Variant = Nil, Option8 As Integer = CURLFORM_END, Value8 As Variant = Nil, Option9 As Integer = CURLFORM_END, Value9 As Variant = Nil, Option10 As Integer = CURLFORM_END, Value10 As Variant = Nil) As Boolean
+ Protected Function FormAdd(Options() As Integer, Values() As Variant) As Boolean
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Option|Integer|A curlform option number.|
-|Value|String|The value of the option number.|
-|Option[1-5]|Integer|Optional. If specified, a curlform option number.|
-|Value[1-5]|String|Optional. If specified, the value of the `Option[1-5]` number.|
+|Value|Variant|The value of the option number.|
+|Option[1-10]|Integer|Optional. If specified, a curlform option number.|
+|Value[1-10]|Variant|Optional. If specified, the value of the `Option[1-10]` number.|
 
 ## Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
@@ -26,7 +27,7 @@ Each form field is passed as (at least) four arguments: two Option/Value argumen
     CURLFORM_COPYNAME, "username", CURLFORM_COPYCONTENTS, "Bob", _
     CURLFORM_COPYNAME, "password", CURLFORM_COPYCONTENTS, "seekrit")
 ```
-At least 1 and up to 6 pairs of arguments may be passed at once. Refer the to the libcURL documentation for details.
+At least 1 and up to 10 pairs of arguments may be passed at once. Refer the to the libcURL documentation for details.
 
 
 ## See also
