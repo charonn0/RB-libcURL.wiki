@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-When set to `True` (default), synchronous transfers will periodically explicitly yield to other threads. Setting this to `False` can noticeably increase transfer speed at the expense of locking up the app/thread.
+When set to `True` (default), synchronous transfers will periodically yield to other threads. Setting this to `False` can noticeably increase transfer speed at the expense of locking up the app/thread.
