@@ -8,9 +8,9 @@
 
 ## Remarks
 This class represents a linked list of [form elements](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement) that is managed by libcURL.
-Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement) method to add an element to the form. Form elements may be either strings or folderitems (for uploading)
+Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement) method to add an element to the form. Form elements contents may be either a string, a Ptr to a memory buffer, a FolderItem, or an object which implements the `Readable` interface.
 
-Once the MultipartForm is constructed you can pass it to the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number.
+Once the MultipartForm is constructed you can pass it to the [EasyHandle.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData) method, or to the [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method using `libcURL.Opts.HTTPPOST` as the option number. Form elements may also contain nested forms, but you must use the [FormAdd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.FormAdd) method to construct them.
 
 e.g.
 
