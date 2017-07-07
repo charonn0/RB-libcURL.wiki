@@ -12,8 +12,8 @@
 
 ## Return value
 Returns the string value of the cookie at `Index` using the format specified by `StringFormat`. Currently supported formats are:
-* `FORMAT_NETSCAPE`: Netscape cookiejar, for example: `.example.com[TAB]TRUE[TAB]/[TAB]FALSE[TAB]1441870730[TAB]CookieName[TAB]CookieValue`
-* `FORMAT_HTTP`: HTTP `Set-Cookie` header, for example: `Set-Cookie: CookieName=CookieValue; domain=example.com`
+* `FORMAT_NETSCAPE`: Netscape cookiejar, for example: `.example.com[TAB]TRUE[TAB]/[TAB]FALSE[TAB]1441870730[TAB]Name[TAB]Value`
+* `FORMAT_HTTP`: HTTP `Set-Cookie` header, for example: `Set-Cookie: Name=Value; domain=.example.com`
 
 Either format can be passed back to libcURL by using the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method.
 
