@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class represents a singly-linked list of strings that is managed by libcURL. It underpins other data objects that are used with libcURL such as headers, cookies, FTP command sequences, and more. Use the [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append) method to add a string to the list.
+This class represents a singly-linked list of strings that is managed by libcURL. It is used by libcURL to represent such things as headers, cookie lists, FTP command sequences, and more. Use the [Append](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Append) method to add a string to the list.
 
 Once the list is constructed you can pass it to the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method.
 
@@ -16,7 +16,7 @@ e.g. this sets some HTTP headers for an EasyHandle:
 Dim headers As New libcURL.ListPtr
 Call headers.Append("X-Hello: World")
 Call headers.Append("X-Goodbye: Cruel World")
-Dim curlget As New EasyHandle
+Dim curlget As New libcURL.EasyHandle
 Call curlget.SetOption(libcURL.Opts.HTTPHEADER, headers)
 Call curlget.Perform("http://www.example.com/", 5)
 ```
