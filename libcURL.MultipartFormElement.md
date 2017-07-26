@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represent a single element in a [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm) object. It provides read-only access to all of the form element's properties.
+This class represents a single element in a [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm) object. It provides read-only access to all of the form element's properties.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement.Constructor)
