@@ -27,7 +27,7 @@ Each form field is passed as (at least) four arguments: two Option/Value argumen
     CURLFORM_COPYNAME, "username", CURLFORM_COPYCONTENTS, "Bob", _
     CURLFORM_COPYNAME, "password", CURLFORM_COPYCONTENTS, "seekrit")
 ```
-At least 1 and up to 10 pairs of arguments may be passed at once. Refer the to the libcURL documentation for details.
+At least 1 and up to 11 pairs of arguments may be passed at once. Refer the to the libcURL documentation for details.
 
 
 ## See also
