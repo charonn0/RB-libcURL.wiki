@@ -43,18 +43,18 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 ```
 
 ## Event Definitions
-* [CreateSocket](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CreateSocket)
+* [~~CreateSocket~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CreateSocket)
 * [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
 * [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded)
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
-* [Disconnected](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Disconnected)
+* [~~Disconnected~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Disconnected)
 * [HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderReceived)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Progess)
 * [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekStream)
 
 ## Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
-* [ConnectionCount](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionCount)
+* [~~ConnectionCount~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionCount)
 * [~~ClearSessionCookies~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
