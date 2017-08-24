@@ -5,5 +5,4 @@
 ```
 
 ## Remarks
-The length of the form element's contents if the form element's `Type` is `FormElementType.Stream`.
-
+If the form element's `Type` is `FormElementType.Stream`, then this property will the length of the stream in bytes.
