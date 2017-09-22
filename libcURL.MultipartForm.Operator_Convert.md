@@ -15,7 +15,7 @@
 An HTML form encoded in a Dictionary.
 
 ## Remarks
-This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a `Dictionary` and a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a `Dictionary` and a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string, FolderItem, or an object that implements the `Readable` interface.
 
 ## Example syntax
 ```vbnet
