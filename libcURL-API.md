@@ -1,7 +1,7 @@
 This project wraps [libcURL's API](https://curl.haxx.se/libcurl/c/), and using the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class abstracts most of it away, but understanding the underlying API will enable you to take full advantage of libcURL's power and flexibility.
 
 ## Handles
-A [handle](https://en.wikipedia.org/wiki/Handle_(computing)) is an opaque reference to a resource, typically a numeric value of some kind. In libcURL there are several kinds of handle: "easy", "multi", "share", "list", and "form". (Pedantically, lists aren't handles because they're not opaque references but rather a Ptr to the actual memory location of the list.)
+A [handle](https://en.wikipedia.org/wiki/Handle_(computing)) is an opaque reference to a resource, typically a numeric value of some kind. In libcURL there are several kinds of handle: "easy", "multi", "share", "list", and "form". (Pedantically, lists and forms aren't handles because they're not opaque references but rather a literal pointer to the memory location of the list/form.)
 
 ### "Easy" handles
 In this project's object model, "easy" handles are represented by instances of the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class. Doing anything useful in libcURL will involve one or more of these handles, and the bulk of libcURL's API pertains directly to them. Each instance of cURLHandle corresponds to an instance of EasyHandle.
