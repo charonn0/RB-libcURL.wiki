@@ -2,20 +2,17 @@
 
 ## Method Signatures
 ```vbnet
- Function Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
- Sub Post(URL As String, FormData As Dictionary, WriteTo As Writeable = Nil)
  Sub Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil)
  Sub Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil)
 ```
 ## Parameters
-### `Post(String, Dictionary, Writeable)`
 ### `Post(String, MultipartForm, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to which the form should be posted.|
-|FormData|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary), [`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTML form which will be encoded as `multipart/form-data`.|
+|FormData|[`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTML form which will be encoded as `multipart/form-data`. You may also pass a [`Dictionary`](http://docs.xojo.com/index.php/Dictionary) to be [converted](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert).|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).|
 
 ### `Post(String, String(), Writeable)`
