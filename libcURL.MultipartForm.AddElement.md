@@ -29,7 +29,7 @@
 |----|----|-------|
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
 |ValueStream|Readable|The stream from which to read the contents of the form element when they are actually needed.|
-|ValueSize|Integer|The total number of bytes to read from `ValueStream`.|
+|ValueSize|Integer|The total number of bytes to read from `ValueStream`. Pass `0` to read until `ValueStream.EOF`|
 |Filename|String|Optional. If specified then the form element is encoded as a file element.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the element.|
