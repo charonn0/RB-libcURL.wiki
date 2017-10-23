@@ -26,7 +26,7 @@
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) versions of this method return `True` on success.
 
 ## Remarks
-`POST` the passed HTML form via HTTP(S), using either `multipart/form-data` or `application/x-www-form-urlencoded`.
+`POST` an HTTP form using either `multipart/form-data` or `application/x-www-form-urlencoded`.
 
 To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem. You may also specify a `MultipartForm` instance for advanced options.
 
