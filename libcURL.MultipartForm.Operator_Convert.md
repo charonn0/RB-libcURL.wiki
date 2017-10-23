@@ -9,13 +9,13 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|FromDict|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTML form encoded in a Dictionary.|
+|FromDict|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTTP form encoded in a Dictionary.|
 
 ## Return value
-An HTML form encoded in a Dictionary.
+An HTTP form encoded in a Dictionary.
 
 ## Remarks
-This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a `Dictionary` and a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string, FolderItem, or an object that implements the `Readable` interface.
+This method [overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert)(`=`), permitting implicit and explicit conversion to and from a `Dictionary` and a `MultipartForm`. The dictionary contains `NAME`:`VALUE` pairs comprising HTTP form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string, FolderItem, or an object that implements the `Readable` interface.
 
 ## Example syntax
 ```vbnet

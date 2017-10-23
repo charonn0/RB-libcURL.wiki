@@ -10,17 +10,17 @@
 ### `SetFormData(libcURL.MultipartForm)`
 |Name|Type|Comment|
 |----|----|-------|
-|FormData|[`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTML form.|
+|FormData|[`MultipartForm`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An HTTP form.|
 ### `SetFormData(String())`
 |Name|Type|Comment|
 |----|----|-------|
-|FormData|`String` array|An HTML form.|
+|FormData|`String` array|An HTTP form.|
 
 
 ## Remarks
 To encode the form using `multipart/form-data`, pass a `MultipartForm` object. You may also pass a `Dictionary` of `NAME`:`VALUE` pairs to be [automatically converted](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Operator_Convert) into a `MultipartForm`
 
-To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
+To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTTP form elements.
 
 Call [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) to clear the form before reusing the `EasyHandle`.
 

@@ -28,9 +28,9 @@ The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-As
 ## Remarks
 `POST` an HTTP form using either `multipart/form-data` or `application/x-www-form-urlencoded`.
 
-To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTML form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem. You may also specify a `MultipartForm` instance for advanced options.
+To encode the form using `multipart/form-data`, pass a Dictionary of `NAME`:`VALUE` pairs comprising HTTP form elements: `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem. You may also specify a `MultipartForm` instance for advanced options.
 
-To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTML form elements.
+To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTTP form elements.
 
 If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3).)
 

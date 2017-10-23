@@ -9,7 +9,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|FormData|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTML form.|
+|FormData|[`Dictionary`](http://docs.xojo.com/index.php/Dictionary)|An HTTP form.|
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to post.|
 |Timeout|`Integer`|The connection timeout, in seconds.|
 |Headers|`InternetHeaders`|Passed by reference, the headers (if any) that are received.|
@@ -23,7 +23,7 @@ Returns a `MemoryBlock` containing any downloaded data.
 ## Remarks
 This method was **deprecated** in favor of [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post) in [commit 14df196](https://github.com/charonn0/RB-libcURL/commit/14df196c40db73b1880068fcb0db88216f9a9941) and **removed** in [commit 702dce6](https://github.com/charonn0/RB-libcURL/commit/702dce624e6a72b12a8f41c547b03160fa7eb96f).
 
-[_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTML form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
+[_Synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) `POST` the passed `FormData` via HTTP(S) using multipart/form-data encoding. The `FormData` dictionary contains `NAME`:`VALUE` pairs comprising HTTP form elements. `NAME` is a string containing the form-element name; `VALUE` may be a string or a FolderItem.
 
 Pass a connection `TimeOut` interval (in seconds), or 0 to wait forever.
 
