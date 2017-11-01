@@ -10,6 +10,7 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 
 ## Methods
 * [IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast)
+* [IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsExactly)
 * [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Name)
 * [Platform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Platform)
 * [Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Protocols)
