@@ -36,7 +36,7 @@ The protocol is inferred by libcURL; explicitly specify the protocol in the `URL
 If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3).)
 
 ## See also
-* [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
+* [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/FTP-Upload-Example)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)
 * [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)
 * [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)

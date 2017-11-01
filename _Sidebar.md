@@ -22,6 +22,6 @@
     * [Other](https://github.com/charonn0/RB-libcURL/wiki/HTTP-TRACE-Example)
   * FTP
     * [Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-Download-Example)
-    * [Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
+    * [Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-Upload-Example)
     * [List](https://github.com/charonn0/RB-libcURL/wiki/FTP-directory-enumeration)
     * [Other](https://github.com/charonn0/RB-libcURL/wiki/FTP-custom-commands)
