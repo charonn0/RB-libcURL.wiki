@@ -17,3 +17,5 @@ Returns `True` if libcURL is available and at least the version specified, other
 ```vbnet
  If Not libcURL.Version.IsAtLeast(7, 40, 1) Then MsgBox("Minimum version not available.")
 ```
+## See also
+* [libcURL.Version.IsExactly](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsExactly)
