@@ -62,7 +62,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 ## Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
 * [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
-* [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-RETR-Example)
+* [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-Download-Example)
 * [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-STOR-Example)
 
 ## See also
