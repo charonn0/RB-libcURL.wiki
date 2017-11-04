@@ -13,7 +13,7 @@ Else
 End If
 ```
 
-## Multiple files
+## Multiple files using wildcards
 
 This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class to download all zip files in the remote directory:
 
