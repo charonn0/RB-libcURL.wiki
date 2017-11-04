@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class ListPtr
+ Protected Class ListPtr
  Inherits libcURL.cURLHandle
 ```
 

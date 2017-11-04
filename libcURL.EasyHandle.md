@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class EasyHandle
+ Protected Class EasyHandle
  Inherits libcURL.cURLHandle
 ```
 

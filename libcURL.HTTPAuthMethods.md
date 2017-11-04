@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class HTTPAuthMethods
+ Protected Class HTTPAuthMethods
 ```
 
 ## Remarks

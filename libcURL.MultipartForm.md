@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet 
- Public Class MultipartForm
+ Protected Class MultipartForm
  Inherits libcURL.cURLHandle
 ```
 

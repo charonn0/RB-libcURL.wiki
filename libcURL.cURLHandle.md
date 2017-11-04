@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet 
- Public Class cURLHandle
+ Protected Class cURLHandle
 ```
 
 ## Remarks

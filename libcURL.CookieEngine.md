@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class CookieEngine
+ Protected Class CookieEngine
 ```
 
 ## Remarks

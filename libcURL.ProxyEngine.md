@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class ProxyEngine
+ Protected Class ProxyEngine
 ```
 
 ## Remarks

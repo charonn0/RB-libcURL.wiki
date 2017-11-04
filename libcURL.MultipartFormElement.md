@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet 
- Public Class MultipartFormElement
+ Protected Class MultipartFormElement
 ```
 
 ## Remarks
