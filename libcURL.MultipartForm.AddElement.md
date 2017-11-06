@@ -6,7 +6,7 @@
  Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  Function AddElement(Name As String, ByRef Value As MemoryBlock, Filename As String, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
-Function AddElement(Name As String, Values() As FolderItem) As Boolean
+ Function AddElement(Name As String, Values() As FolderItem) As Boolean
 ```
 
 ## Parameters
