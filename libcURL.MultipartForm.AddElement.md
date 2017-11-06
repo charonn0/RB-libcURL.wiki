@@ -6,6 +6,7 @@
  Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  Function AddElement(Name As String, ByRef Value As MemoryBlock, Filename As String, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
+Function AddElement(Name As String, Values() As FolderItem) As Boolean
 ```
 
 ## Parameters
@@ -43,11 +44,17 @@
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is the empty string.|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the element.|
 
+### `AddElement(String, FolderItem())`
+|Name|Type|Comment|
+|----|----|-------|
+|Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
+|Values|FolderItem array|An array of FolderItems which will be encoded as a nested form.|
+
 ## Return value
 Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
 
 ## Remarks
-Pass a string to set a string element or a folderitem to set a file upload element. You may also pass a `Readable` object to have libcURL read from when the form element contents are needed, or a pointer to a memory buffer that already contains file data.
+Pass a string to set a string element or a folderitem to set a file upload element. You may also pass a `Readable` object to have libcURL read from when the form element contents are needed, a pointer to a memory buffer that already contains file data, or an array of FolderItems to be encoded as MIME attachments in a nested form.
 
 You may add custom MIME headers in the form element by specifying the `AdditionalHeaders` parameter.
 
