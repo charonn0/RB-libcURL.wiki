@@ -14,7 +14,7 @@
 
 1. All classes have at least one Constructor method (which need not be Public.) `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument. Any other Constructors create a new instance of `Foo` using the characteristics specified by the arguments.
 
-1. The lexical scope of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
+1. The visibility of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
 
 1. Introspection shall not be used to violate lexical scope, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
 
