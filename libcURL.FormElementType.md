@@ -7,6 +7,7 @@ Protected Enum FormElementType
   Stream
   String
   File
+  FileArray
 ```
 
 
