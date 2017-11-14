@@ -13,6 +13,9 @@
   * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)
   * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine)
   * [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods)
+
+***
+
 * [FAQ](https://github.com/charonn0/RB-libcURL/wiki/FAQ)
 * [Examples](https://github.com/charonn0/RB-libcURL/wiki#examples)
   * HTTP
