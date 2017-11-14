@@ -2,7 +2,7 @@
 
 1. A subclass implements a superset of the parent class functionality, not a subset. [Refused Bequests](https://sourcemaking.com/refactoring/smells/refused-bequest) are forbidden.
 
-1. Variable, class, and method names should be unabbreviated, correctly-spelled, and given in PascalCase. Prefixes and suffixes (i.e. Hungarian notation) are not allowed. Underscores and non-ASCII characters should be avoided.
+1. Variable, class, and method names should be unabbreviated, correctly-spelled, and given in [PascalCase](https://en.wikipedia.org/wiki/PascalCase). Prefixes and suffixes (e.g. Hungarian notation) are not allowed. Underscores and non-ASCII characters should be avoided.
 
 1. Names of constants should be in CONSTANT_CASE: all uppercase letters, with words separated by underscores. 
 
