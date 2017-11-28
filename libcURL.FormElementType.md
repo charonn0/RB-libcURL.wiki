@@ -22,3 +22,6 @@ Used in the [MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/l
 |String|A string form element (i.e. not a file)|
 |File|A FolderItem pointing to a file for upload.|
 |FileArray|An [array of files](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement.MoreFiles) for upload.|
+
+## See also
+* [MultipartForm.AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.AddElement)
