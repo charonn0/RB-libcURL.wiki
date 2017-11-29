@@ -9,7 +9,7 @@
 ## Remarks
 This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-share.html). 
 
-`EasyHandles` that are added to a `ShareHandle` instance may share SSL session data, DNS caches, and/or HTTP cookies. By default nothing is shared. You must enable the share options you want **before** adding any EasyHandles to the share. Doing so after will raise an error (`CURLSHE_IN_USE` (2))
+`EasyHandles` that are added to a `ShareHandle` instance may share SSL session data, DNS caches, connection pools, and/or HTTP cookies. By default nothing is shared. You must enable the share options you want **before** adding any EasyHandles to the share. Doing so after will raise an error (`CURLSHE_IN_USE` (2))
 
 ## Methods
 * [AddItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)
@@ -20,6 +20,12 @@ This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-shar
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [RemoveItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.SetOption)
+
+## Properties
+* [ShareConnections As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.ShareConnections)
+* [ShareCookies As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.ShareCookies)
+* [ShareDNSCache As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.ShareDNSCache)
+* [ShareSSL As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.ShareSSL)
 
 ## Example
 This example creates two instances of EasyHandle and then adds both of them to a ShareHandle that is configured to share cookies only:
