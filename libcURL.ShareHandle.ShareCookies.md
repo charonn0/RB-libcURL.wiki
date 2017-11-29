@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```vbnet
- Dim ShareConnections As Boolean
+ Dim ShareCookies As Boolean
 ```
 
 ## Remarks
