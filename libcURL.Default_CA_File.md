@@ -6,7 +6,7 @@
 ```
 
 ## Return value
-A FolderItem referencing a file in the user's temporary files folder which contains a default list of trusted certificate authorities.
+A FolderItem referencing a file in the user's temporary files folder which contains a default list of trusted certificate authorities. This file will be automatically deleted when (and if) the application quits gracefully.
 
 ## Remarks
 The returned file contains the default CA list for Mozilla products. Pass the FolderItem to an EasyHandle to use the CA list for all connections made through the EasyHandle. 
