@@ -22,9 +22,9 @@ This example downloads one file each over HTTP, HTTPS, and FTP. Notice how the [
   
   ' add the transfers to a MultiHandle
   Dim m As New libcURL.MultiHandle
-  If Not m.AddItem(transfer1) Then Raise New libcURL.cURLException(transfer1)
-  If Not m.AddItem(transfer2) Then Raise New libcURL.cURLException(transfer2)
-  If Not m.AddItem(transfer3) Then Raise New libcURL.cURLException(transfer3)
+  Call m.AddItem(transfer1)
+  Call m.AddItem(transfer2)
+  Call m.AddItem(transfer3)
   
   ' perform the transfers
   Do Until Not m.PerformOnce()
