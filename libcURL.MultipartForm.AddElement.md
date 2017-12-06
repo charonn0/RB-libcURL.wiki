@@ -74,7 +74,7 @@ This example POSTs an HTTP form containing a string part, a file part with addit
   Call form.AddElement("Buffer", testdata, "buffer.txt", "text/plain")
   
   Dim stream As New BinaryStream(testdata)
-  Call form.AddElement("Stream", stream, testdata.Size)
+  Call form.AddElement("Stream", stream, stream.Length)
   
   Dim c As New cURLClient
   If c.Post("http://www.example.com/submit.php", form) Then
