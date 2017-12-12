@@ -81,17 +81,15 @@ This example uses [CookieEngine.Lookup](https://github.com/charonn0/RB-libcURL/w
   If Not curl.Get("http://www.example.com/") Then
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
-
+  
   Dim cookies As New Dictionary
-  Dim i As Integer = -1
-  Do
-    i = curl.Cookies.Lookup("", "www.example.com", i + 1)
-    If i > -1 Then
-      Dim n, v As String
-      n = curl.Cookies.Name(i)
-      v = curl.Cookies.Value(i)
-      cookies.Value(n) = v
-    End If
-  Loop Until i = -1
+  Dim i As Integer = curl.Cookies.Lookup("", "www.example.com")
+  Do Until i = -1
+    Dim n, v As String
+    n = curl.Cookies.Name(i)
+    v = curl.Cookies.Value(i)
+    cookies.Value(n) = v
+    i = curl.Cookies.Lookup("", "", i + 1)
+  Loop
   ' done
 ```
