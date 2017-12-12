@@ -32,7 +32,6 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [FormatMultiError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
 * [FormatShareError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatShareError)
 * [IsAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable)
-* [ParseCommandLine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ParseCommandLine)
 * [ParseDate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ParseDate)
 * [URLDecode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLDecode)
 * [URLEncode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLEncode)
