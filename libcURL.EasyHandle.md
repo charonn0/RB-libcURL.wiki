@@ -43,25 +43,22 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 ```
 
 ## Event Definitions
-* [~~CreateSocket~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CreateSocket)
 * [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
 * [DataNeeded](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataNeeded)
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
-* [~~Disconnected~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Disconnected)
 * [HeaderReceived](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderReceived)
 * [Progress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Progess)
 * [SeekStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekStream)
 
 ## Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
-* [~~ConnectionCount~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionCount)
-* [~~ClearSessionCookies~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearSessionCookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
 * [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer)
 * [GetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetAuthMethods)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
+* [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Operator_Compare)
 * [Pause](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Pause)
@@ -75,10 +72,8 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
 * [Write](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Write)
-* [curlClose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlClose)
 * [curlDebug](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebug)
 * [curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeader)
-* [curlOpen](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpen)
 * [curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
 * [curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlRead)
 * [curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSeek)
@@ -125,7 +120,6 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CloseCallback)
 * [DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugCallback)
 * [HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
-* [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
 * [ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback)
 * [SeekCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SeekCallback)
 * [WriteCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.WriteCallback)
@@ -133,9 +127,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 ## Delegate Methods
 These delegate types cannot be instantiated directly. Rather, these are used to differentiate among, and enforce type safety for, anonymous delegates passed into the `SetOption` method. `SetOption` will automatically marshal delegates matching these signatures and reject all others. You aren't expected to understand this unless you're overriding the default callback methods.
 * [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlIOCallback)
-* [cURLCloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlCloseCallback)
 * [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebugCallback)
-* [cURLOpenCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlOpenCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
 
 ## See also
