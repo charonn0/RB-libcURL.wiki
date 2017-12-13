@@ -129,6 +129,7 @@ These delegate types cannot be instantiated directly. Rather, these are used to 
 * [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlIOCallback)
 * [cURLDebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebugCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
+* [cURLSeekCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLSeekCallback)
 
 ## See also
 * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
