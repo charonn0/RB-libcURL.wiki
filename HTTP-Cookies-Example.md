@@ -89,7 +89,7 @@ This example uses [CookieEngine.Lookup](https://github.com/charonn0/RB-libcURL/w
     n = curl.Cookies.Name(i)
     v = curl.Cookies.Value(i)
     cookies.Value(n) = v
-    i = curl.Cookies.Lookup("", "", i + 1)
+    i = curl.Cookies.Lookup("", "www.example.com", i + 1)
   Loop
   ' done
 ```
