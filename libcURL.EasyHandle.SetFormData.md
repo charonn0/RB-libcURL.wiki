@@ -19,7 +19,7 @@
 ### `SetFormData(libcURL.MIMEMessage)`
 |Name|Type|Comment|
 |----|----|-------|
-|FormData|`MIMEMessage`|An MIME form.|
+|FormData|[`MIMEMessage`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)|An MIME form.|
 
 
 ## Remarks
