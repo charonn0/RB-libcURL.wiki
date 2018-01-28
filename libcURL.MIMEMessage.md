@@ -36,3 +36,6 @@ You **must** maintain a reference to this object for the entire duration of all 
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.Handle)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.Operator_Compare)
+
+## Enumerations
+* [TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)
