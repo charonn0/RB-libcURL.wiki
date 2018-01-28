@@ -4,6 +4,7 @@
 ```vbnet
  Sub SetFormData(FormData As libcURL.MultipartForm)
  Sub SetFormData(FormData() As String)
+ Sub SetFormData(FormData As libcURL.MIMEMessage)
 ```
 
 ## Parameters
@@ -15,6 +16,10 @@
 |Name|Type|Comment|
 |----|----|-------|
 |FormData|`String` array|An HTTP form.|
+### `SetFormData(libcURL.MIMEMessage)`
+|Name|Type|Comment|
+|----|----|-------|
+|FormData|`MIMEMessage`|An MIME form.|
 
 
 ## Remarks
