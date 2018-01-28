@@ -7,6 +7,8 @@
 ```
 
 ## Remarks
+**Note**: This class is only available when using libcurl 7.56.0 or later.
+
 This class represents a linked list of [MIME parts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart) that is managed by libcURL.
 Use the [AddElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.AddElement) method to add a part to the message. Message parts contents may be either a string, a FolderItem, another `MIMEMessage`, or an object which implements the `Readable` interface.
 
