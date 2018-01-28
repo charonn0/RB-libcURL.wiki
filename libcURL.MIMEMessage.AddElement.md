@@ -15,7 +15,7 @@
 |Name|String|The name of the message part.|
 |Value|String|The content of the part.|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
-|Encoding|TransferEncoding|Optional. How to encode the part (defaults to binary).|
+|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, FolderItem, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
 |Name|Type|Comment|
@@ -24,7 +24,7 @@
 |Value|FolderItem|The file to encode in the part.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
-|Encoding|TransferEncoding|Optional. How to encode the part (defaults to binary).|
+|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, Readable, Integer, String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
 |Name|Type|Comment|
@@ -35,7 +35,7 @@
 |Filename|String|Optional. If specified then the message part is encoded as a file part.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
-|Encoding|TransferEncoding|Optional. How to encode the part (defaults to binary).|
+|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, libcURL.MIMEMessage, libcURL.ListPtr)`
 |Name|Type|Comment|
