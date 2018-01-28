@@ -17,10 +17,10 @@ Once the MIMEMessage is constructed you can pass it to the [EasyHandle.SetFormDa
 e.g.
 
 ```vbnet
-Dim frm As New libcURL.MIMEMessage
+Dim curl As New libcURL.EasyHandle
+Dim frm As New libcURL.MIMEMessage(curl)
 Call frm.AddElement("username", "Bob")
 Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
-Dim curl As New libcURL.EasyHandle
 Call curl.SetOption(libcURL.Opts.MIMEPOST, frm)
 Call curl.Perform("http://www.example.com/submit.php", 5)
 ```
