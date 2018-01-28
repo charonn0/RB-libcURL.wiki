@@ -8,6 +8,7 @@
       * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)
       * [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
       * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
+      * [MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage)
       * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
   * [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException)
   * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)
