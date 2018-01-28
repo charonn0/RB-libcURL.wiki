@@ -1,15 +1,15 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).Addpart
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).AddElement
 
 ## Method Signatures
 ```vbnet
- Function Addpart(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
- Function Addpart(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
- Function Addpart(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
- Function Addpart(Name As String, Value As libcURL.MIMEMessage, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
+ Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, Value As libcURL.MIMEMessage, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  ```
 
 ## Parameters
-### `Addpart(String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
+### `AddElement(String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
@@ -17,7 +17,7 @@
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
 |Encoding|TransferEncoding|Optional. How to encode the part (defaults to binary).|
 
-### `Addpart(String, FolderItem, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
+### `AddElement(String, FolderItem, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
@@ -26,7 +26,7 @@
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
 |Encoding|TransferEncoding|Optional. How to encode the part (defaults to binary).|
 
-### `Addpart(String, Readable, Integer, String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
+### `AddElement(String, Readable, Integer, String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
@@ -37,7 +37,7 @@
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
 |Encoding|TransferEncoding|Optional. How to encode the part (defaults to binary).|
 
-### `Addpart(String, libcURL.MIMEMessage, libcURL.ListPtr)`
+### `AddElement(String, libcURL.MIMEMessage, libcURL.ListPtr)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
@@ -75,4 +75,4 @@ This example POSTs an HTTP form containing a string part, a file part with addit
 ```
 
 ## See also
-* [`curl_mime_addpart` function in libcURL documentation](https://curl.haxx.se/libcurl/c/curl_mime_addpart.html)
+* [`curl_mime_AddElement` function in libcURL documentation](https://curl.haxx.se/libcurl/c/curl_mime_AddElement.html)
