@@ -30,7 +30,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
-|ValueStream|Readable|The stream from which to read the contents of the message part when they are actually needed.|
+|ValueStream|Readable|The stream from which to read the contents of the message part when they are actually needed. Use a `BinaryStream` to automatically "rewind" the stream after each use.|
 |ValueSize|Integer|The total number of bytes to read from `ValueStream`. Pass `0` to read until `ValueStream.EOF`|
 |Filename|String|Optional. If specified then the message part is encoded as a file part.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
