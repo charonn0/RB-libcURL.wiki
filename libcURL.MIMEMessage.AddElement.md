@@ -53,7 +53,7 @@ Pass a string to set a string part or a folderitem to set a file upload part. Yo
 You may add custom MIME headers in the message part by specifying the `AdditionalHeaders` parameter.
 
 ## Example
-This example POSTs an HTTP form containing a string part, a file part with additional MIME headers, a MemoryBlock part, and a Readable part:
+This example POSTs an HTTP form containing a string part, a file part with additional MIME headers, and a Readable part:
 
 ```vbnet
     Dim c As New cURLClient
