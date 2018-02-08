@@ -75,4 +75,4 @@ This example POSTs an HTTP form containing a string part, a file part with addit
 ```
 
 ## See also
-* [`curl_mime_AddElement` function in libcURL documentation](https://curl.haxx.se/libcurl/c/curl_mime_AddElement.html)
+* [`curl_mime_addpart` function in libcURL documentation](https://curl.haxx.se/libcurl/c/curl_mime_addpart.html)
