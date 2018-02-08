@@ -56,7 +56,7 @@ You may add custom MIME headers in the message part by specifying the `Additiona
 This example POSTs an HTTP form containing a string part, a file part with additional MIME headers, and a Readable part:
 
 ```vbnet
-    Dim c As New cURLClient
+  Dim c As New cURLClient
   Dim form As New libcURL.MIMEMessage(c.EasyItem)
   Call form.AddElement("Username", "Bob")
   
