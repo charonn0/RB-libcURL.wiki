@@ -9,4 +9,4 @@
 The number of strings stored in the list.
 
 ## Remarks
-Used in conjunction with [ListPtr.Item](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Item) to iterate over the list.
+Used in concert with [ListPtr.Item](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Item) to iterate over the list.
