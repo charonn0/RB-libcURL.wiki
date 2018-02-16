@@ -9,5 +9,5 @@
 This property is a read-only reference to the first part of the MIMEMessage.
 
 ## See also
-* [MimeMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart) class
+* [MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart) class
 
