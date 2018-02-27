@@ -55,6 +55,7 @@ You may avoid writing downloaded data to disk by setting the `LocalRoot` propert
 
 ## Properties
 * [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
+* [CWDMethod As libcURL.CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CWDMethod)
 * [LocalRoot As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.LocalRoot)
 * [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.OverwriteLocalFiles)
 * [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.Remaining)
