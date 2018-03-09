@@ -12,7 +12,7 @@
 |Length|Integer|The length, in bytes, of the `Data`.|
 
 ## Return value
-The number of bytes successfully consumed which should be equal to the number of bytes provided.
+The number of bytes successfully consumed, which should be equal to the number of bytes provided.
 
 ## Remarks
 This event handles the [curl_formget_callback](https://curl.haxx.se/libcurl/c/curl_formget.html) callback if `Nil` is passed to the [Serialize(Writeable)](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.Serialize) method. This event will be raised one or more times for each form element.
