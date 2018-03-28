@@ -50,6 +50,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 
 ## Properties
 * [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
+* [HTTPVersion As libcURL.HTTPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.HTTPVersion)
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.IsSSLCertOK)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username)
