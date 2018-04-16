@@ -3,13 +3,13 @@
 ## Enum Declaration
 ```vbnet
 Protected Enum CURLAUTH
-BASIC
-DIGEST
-DIGEST_IE
-NEGOTIATE
-NTLM
-NTLM_WB
-ANY
+  BASIC
+  DIGEST
+  DIGEST_IE
+  NEGOTIATE
+  NTLM
+  NTLM_WB
+  ANY
 ```
 
 ## Remarks
