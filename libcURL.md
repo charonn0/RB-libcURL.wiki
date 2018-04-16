@@ -44,4 +44,15 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols)
 * [Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version)
 
-
+## Enumerations
+* [ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ConnectionType)
+* [CURLAUTH](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CURLAUTH)
+* [curl_infotype](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype)
+* [CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CWDMethod)
+* [FormElementType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormElementType)
+* [HTTPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPVersion)
+* [IPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IPVersion)
+* [MIMEPartType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEPartType)
+* [ProxyType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyType)
+* [SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLVersion)
+* [TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)
