@@ -94,6 +94,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [HTTPCompression As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPCompression)
 * [HTTPPreserveMethod As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPPreserveMethod)
 * [HTTPVersion As libcURL.HTTPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPVersion)
+* [IPVersion As libcURL.IPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.IPVersion)
 * [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.LocalPort)
 * [MaxRedirects As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.MaxRedirects)
 * [NetworkInterface As NetworkInterface](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.NetworkInterface)
