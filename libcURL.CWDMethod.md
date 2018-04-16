@@ -3,9 +3,9 @@
 ## Enum Declaration
 ```vbnet
 Protected Enum CWDMethod
- Multi=1
- None
- Single
+  Multi=1
+  None
+  Single
 ```
 
 ## Remarks
