@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).TransferEncoding
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).TransferEncoding
 
 ## Enum Declaration
 ```vbnet

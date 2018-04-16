@@ -2,31 +2,31 @@
 
 ## Method Signatures
 ```vbnet
- Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
- Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
- Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.MIMEMessage.TransferEncoding = libcURL.MIMEMessage.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
  Function AddElement(Name As String, Value As libcURL.MIMEMessage, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  ```
 
 ## Parameters
-### `AddElement(String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
+### `AddElement(String, String, libcURL.ListPtr, libcURL.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
 |Value|String|The content of the part.|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
-|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
+|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
-### `AddElement(String, FolderItem, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
+### `AddElement(String, FolderItem, String, libcURL.ListPtr, libcURL.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
 |Value|FolderItem|The file to encode in the part.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
-|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
+|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
-### `AddElement(String, Readable, Integer, String, String, libcURL.ListPtr, libcURL.MIMEMessage.TransferEncoding)`
+### `AddElement(String, Readable, Integer, String, String, libcURL.ListPtr, libcURL.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
@@ -35,7 +35,7 @@
 |Filename|String|Optional. If specified then the message part is encoded as a file part.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
-|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
+|Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, libcURL.MIMEMessage, libcURL.ListPtr)`
 |Name|Type|Comment|
