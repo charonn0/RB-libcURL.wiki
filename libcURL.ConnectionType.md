@@ -3,10 +3,10 @@
 ## Enum Declaration
 ```vbnet
 Protected Enum ConnectionType
-NoSSL
-AttemptSSL
-SSLControlConnectionOnly
-SSLForceAll
+  NoSSL
+  AttemptSSL
+  SSLControlConnectionOnly
+  SSLForceAll
 ```
 
 ## Remarks
