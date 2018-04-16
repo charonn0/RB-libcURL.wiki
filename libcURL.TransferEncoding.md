@@ -3,11 +3,11 @@
 ## Enum Declaration
 ```vbnet
 Public Enum TransferEncoding
-    Binary
-    SevenBit
-    EightBit
-    Base64
-    QuotedPrintable
+  Binary
+  SevenBit
+  EightBit
+  Base64
+  QuotedPrintable
 ```
 
 
