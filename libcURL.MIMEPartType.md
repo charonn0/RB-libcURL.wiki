@@ -3,11 +3,11 @@
 ## Enum Declaration
 ```vbnet
 Protected Enum MIMEPartType
-    None
-    Data
-    File
-    Callback
-    Multipart
+  None
+  Data
+  File
+  Callback
+  Multipart
 ```
 
 
