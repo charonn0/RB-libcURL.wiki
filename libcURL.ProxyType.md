@@ -3,12 +3,12 @@
 ## Enum Declaration
 ```vbnet
 Protected Enum ProxyType
-HTTP
-HTTP1_0
-SOCKS4
-SOCKS4A
-SOCKS5
-SOCKS5_HOSTNAME
+  HTTP
+  HTTP1_0
+  SOCKS4
+  SOCKS4A
+  SOCKS5
+  SOCKS5_HOSTNAME
 ```
 
 
