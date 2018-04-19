@@ -7,6 +7,3 @@
 
 ## Remarks
 Enables/disables the cookie engine. 
-
-## See also
-* [CookieJar](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.CookieJar)
