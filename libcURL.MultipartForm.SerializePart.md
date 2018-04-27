@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Data|MemoryBlock|The serialized form part.|
+|Data|MemoryBlock|A pointer to the serialized form data.|
 |Length|Integer|The length, in bytes, of the `Data`.|
 
 ## Return value
