@@ -18,3 +18,6 @@ Used in the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Eas
 |`AttemptSSL`|Attempt using SSL, proceed without it if unavailable|
 |`SSLControlConnectionOnly`|Force FTP control connections to use SSL|
 |`SSLForceAll`|Force all connections to use SSL|
+
+## See also
+* [EasyHandle.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)
