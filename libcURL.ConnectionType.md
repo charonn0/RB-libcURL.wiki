@@ -10,7 +10,7 @@ Protected Enum ConnectionType
 ```
 
 ## Remarks
-Used in the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class to control the use of SSL/TLS.
+Used in the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class to control the use of opportunistic SSL/TLS.
 
 |ConnectionType|Comment|
 |--------------|-------|
