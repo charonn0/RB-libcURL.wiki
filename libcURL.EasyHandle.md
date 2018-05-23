@@ -98,6 +98,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [LocalPort As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.LocalPort)
 * [MaxRedirects As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.MaxRedirects)
 * [NetworkInterface As NetworkInterface](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.NetworkInterface)
+* [PipeWait As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.PipeWait)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password)
 * [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Port)
 * [ProxyEngine As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
