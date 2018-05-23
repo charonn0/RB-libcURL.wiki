@@ -40,7 +40,6 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 ## Properties
 * [HTTPMultiplexing As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPMultiplexing)
 * [HTTPPipelining As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining)
-* [PipeWait As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PipeWait)
 
 ## Example
 This example creates two instances of EasyHandle and then adds both of them to a MultiHandle:
