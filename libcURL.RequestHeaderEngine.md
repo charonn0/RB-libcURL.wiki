@@ -1,0 +1,27 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).RequestHeaderEngine
+
+## Class Declaration
+```vbnet
+ Protected Class RequestHeaderEngine
+```
+
+## Remarks
+This class presents an interface to libcURL's request header management features (the "request header engine"). Each instance of EasyHandle has its own request header engine.
+
+Use this class to add, remove, and update custom request headers.
+
+Generally, you should not create your own instances of this class. Instead use the [RequestHeaders reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders) belonging to the cURLClient whose proxy options you want to modify.
+
+## Methods
+* [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Constructor)
+* [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Count)
+* [GetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.GetHeader)
+* [HasHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.HasHeader)
+* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Name)
+* [RemoveHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.RemoveHeader)
+* [Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Reset)
+* [SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.SetHeader)
+* [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Value)
+
+## See also
+* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
