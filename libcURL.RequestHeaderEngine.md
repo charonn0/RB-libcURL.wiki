@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class presents an interface to libcURL's request header management features (the "request header engine"). Each instance of EasyHandle has its own request header engine.
+This class presents an interface to libcURL's request header management features (the "request header engine"). Each instance of cURLClient has its own request header engine.
 
 Use this class to add, remove, and update custom request headers.
 
