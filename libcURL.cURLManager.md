@@ -41,10 +41,11 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.LastError)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Perform)
 * [Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
+* [RequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Reset)
 * [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetOption)
-* [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
+* [~~SetRequestHeader~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
 * [SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod)
 * [SetUploadData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetUploadData)
 
