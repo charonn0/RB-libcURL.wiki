@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetRequestHeader
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetRequestHeader([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders))
 
 ## Method Signature
 ```vbnet
@@ -15,6 +15,8 @@
 Returns `True` on success. 
 
 ## Remarks
+This method has been deprecated in favor of [cURLManager.RequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders)
+
 Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.
 
 ## Syntax example
