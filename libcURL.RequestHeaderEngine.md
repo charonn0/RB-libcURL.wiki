@@ -14,6 +14,7 @@ Generally, you should not create your own instances of this class. Instead use t
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Constructor)
+* [CopyFrom](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.CopyFrom)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Count)
 * [GetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.GetHeader)
 * [HasHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.HasHeader)
