@@ -29,11 +29,13 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 ## Methods
 
 * [Default_CA_File](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File)
+* [EnumSSLBackends](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EnumSSLBackends)
 * [FormatError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatError)
 * [FormatMultiError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatMultiError)
 * [FormatShareError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormatShareError)
 * [IsAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsAvailable)
 * [ParseDate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ParseDate)
+* [SetSSLBackend](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SetSSLBackend)
 * [URLDecode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLDecode)
 * [URLEncode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLEncode)
 
