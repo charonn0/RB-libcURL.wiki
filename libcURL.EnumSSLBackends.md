@@ -12,5 +12,5 @@ An array of available SSLBackEnds.
 Returns an array of available SSL backends.
 
 ## See also:
-* [`SetSSLBackend`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SetSSLBackend) 
-* [`SSLBackEnd`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLBackEnd)
+* [SetSSLBackend](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SetSSLBackend) 
+* [SSLBackEnd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLBackEnd)
