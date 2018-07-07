@@ -3,7 +3,7 @@
 ## Method Signatures
 ```vbnet
  Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
- Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
+ Function AddElement(Name As String, Value As FolderItem, FileName As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
  Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
  Function AddElement(Name As String, Value As libcURL.MIMEMessage, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  ```
@@ -17,11 +17,12 @@
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
 |Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
-### `AddElement(String, FolderItem, String, libcURL.ListPtr, libcURL.TransferEncoding)`
+### `AddElement(String, FolderItem, String, String, libcURL.ListPtr, libcURL.TransferEncoding)`
 |Name|Type|Comment|
 |----|----|-------|
 |Name|String|The name of the message part.|
 |Value|FolderItem|The file to encode in the part.|
+|FileName|String|Optional. The file name to use (overrides `Value.Name`)|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
 |AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
 |Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
@@ -63,7 +64,7 @@ This example POSTs an HTTP form containing a string part, a file part with addit
   Dim mimeheaders As New libcURL.ListPtr
   Call mimeheaders.Append("X-Custom-Header: CustomValue")
   Dim file As FolderItem = GetOpenFolderItem("")
-  Call form.AddElement("Upload", file, "", mimeheaders)
+  Call form.AddElement("Upload", file, "", "", mimeheaders)
   
   Dim testdata As MemoryBlock = "This is a test buffer."
   Dim stream As New BinaryStream(testdata)
