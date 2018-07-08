@@ -2,7 +2,7 @@
 
 ## Module declaration
 ```vbnet
- Public Module libcURL.Version
+ Protected Module libcURL.Version
 ```
 
 ## Remarks
