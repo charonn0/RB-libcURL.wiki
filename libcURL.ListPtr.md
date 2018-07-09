@@ -28,7 +28,6 @@ The memory backing the `ListPtr` is allocated and owned by libcURL, but tied to 
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Count)
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Destructor)
-* [~~Free~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Free)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Handle)
 * [Item](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Item)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
