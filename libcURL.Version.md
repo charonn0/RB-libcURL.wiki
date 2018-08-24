@@ -11,11 +11,11 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 ## Methods
 * [IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast)
 * [IsExactly](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsExactly)
-* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Name)
 * [Platform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Platform)
 * [Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Protocols)
 * [SSHProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSHProviderName)
 * [SSLProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSLProviderName)
+* [UserAgent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.UserAgent)
 
 ## Properties
 * [ASYNCDNS As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.ASYNCDNS)
