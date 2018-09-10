@@ -5,7 +5,7 @@
 ```
 
 ## Remarks
-Gets and sets the URL-decoded Scheme, if any.
+Gets and sets the Scheme, if any.
 
 ## See also
 * [URL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL).[AnyScheme](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.AnyScheme)
