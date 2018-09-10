@@ -12,7 +12,6 @@ This class wraps the [curl_url API](https://curl.haxx.se/libcurl/c/curl_url.html
 ## Methods
 * [AppendArgument](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.AppendArgument)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.Destructor)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.Operator_Compare)
 * [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.StringValue)
 
