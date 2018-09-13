@@ -10,7 +10,7 @@ This class presents an interface to libcURL's request header management features
 
 Use this class to add, remove, and update custom request headers.
 
-Generally, you should not create your own instances of this class. Instead use the [RequestHeaders reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders) belonging to the cURLClient whose proxy options you want to modify.
+Generally, you should not create your own instances of this class. Instead use the [RequestHeaders reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders) belonging to the cURLClient whose request headers you want to modify.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Constructor)
