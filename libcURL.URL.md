@@ -9,6 +9,8 @@
 ## Remarks
 This class wraps the [curl_url API](https://curl.haxx.se/libcurl/c/curl_url.html). It represents a parsed URL.
 
+Note: The curl_url API is experimental and only available from curl 7.62.0 onward.
+
 ## Methods
 * [AppendArgument](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.AppendArgument)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URL.Constructor)
