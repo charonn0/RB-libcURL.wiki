@@ -10,6 +10,7 @@
       * [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm)
       * [MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage)
       * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
+      * [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser)
   * [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException)
   * [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)
   * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine)
