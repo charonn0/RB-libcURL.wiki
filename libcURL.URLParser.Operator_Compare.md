@@ -1,0 +1,23 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Operator_Compare
+
+## Method Signature
+```vbnet
+ Function Operator_Compare(OtherURL As libcURL.URLParser) As Integer
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|OtherURL|`URLParser`|The `URLParser` that is being compared to `Self`.|
+
+## Return value
+|Value|Meaning|
+|-----|-------|
+|`zero`|`Self` and `OtherURL` refer to the same instance|
+|`non-zero`|`Self` and `OtherURL` refer to different instance|
+
+## Remarks
+This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `URLParser`. 
+
+## See also
+* [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)
