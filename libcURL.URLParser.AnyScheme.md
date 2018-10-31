@@ -5,5 +5,5 @@
  Dim AnyScheme As Boolean = True
 ```
 
-## Remarts
+## Remarks
 When set to `False`, the URL parser will reject schemes that do not correspond to an available protocol. Defaults to True.
