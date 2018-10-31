@@ -11,6 +11,17 @@
 
 This class provides access to libcurl's URL parser. 
 
+## Example
+```vbnet
+  Dim u As New libcURL.URLParser("http://www.example.net/")
+  u.Hostname = "www.example.com"
+  u.Scheme = "https"
+  u.Path = "/foo/bar.bin"
+  u.Arguments = "1=2&a=b"
+  u.Fragment = "top"
+  MsgBox(u.StringValue)
+```
+
 ## Methods
 * [AppendArgument](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.AppendArgument)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Constructor)
