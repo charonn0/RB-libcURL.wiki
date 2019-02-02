@@ -16,5 +16,5 @@ If the operation succeeded this method returns `True`. If it returns `False` the
 Pauses a transfer's upload and/or download operation.
 
 ## See also
-* [Resume](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Resume)
+* [EasyHandle.Resume](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Resume)
 * [curl_easy_pause](http://curl.haxx.se/libcurl/c/curl_easy_pause.html) in the libcURL documentation.
