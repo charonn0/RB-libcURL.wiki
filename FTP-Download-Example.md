@@ -6,11 +6,10 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 Dim c As New cURLClient
 c.Username = "username"
 c.Password = "seekrit"
-If c.Get("ftp://ftp.example.com/bin/file.zip") Then
-  Dim filedata As String = c.GetDownloadedData()
-Else
+If Not c.Get("ftp://ftp.example.com/bin/file.zip") Then
   MsgBox(libcURL.FormatError(c.LastError))
 End If
+Dim filedata As String = c.GetDownloadedData()
 ```
 
 ## Multiple files using wildcards
