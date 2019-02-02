@@ -26,7 +26,7 @@ This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/
   c.Username = "username"
   c.Password = "seekrit"
   If Not c.Get("ftp://ftp.example.com/bin/*.zip") Then ' use a pattern in the URL
-    MsgBox("Error: " + Str(c.LastError))
+     MsgBox(libcURL.FormatError(c.LastError))
   End If
   outputdir.Launch
 ```
