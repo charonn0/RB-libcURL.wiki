@@ -59,6 +59,7 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
 * [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
+* [KeepAlive](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.KeepAlive)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Operator_Compare)
 * [Pause](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Pause)
