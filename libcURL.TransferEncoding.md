@@ -2,7 +2,7 @@
 
 ## Enum Declaration
 ```vbnet
-Public Enum TransferEncoding
+Protected Enum TransferEncoding
   Binary
   SevenBit
   EightBit
