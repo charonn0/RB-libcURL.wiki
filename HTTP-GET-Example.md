@@ -1,5 +1,5 @@
 ## Remarks
-HTTP/1.1 GET semantics are the default for all requests made through libcURL. As such, HTTP/1.1 GET requests are the simplest kinds of transfer that can be done using libcURL.
+HTTP/1.1 GET semantics are the default for all requests made through libcURL. Consequently, HTTP/1.1 GET requests are the simplest kinds of transfer that can be done using libcURL.
 
 ## Examples
 
