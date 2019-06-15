@@ -7,7 +7,9 @@
 ```
 
 ## Remarks
-This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to manage the EasyHandle for you. You can implement protocol-specific subclasses of EasyHandle and still use the cURLClient class to manage them (e.g. the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class.)
+This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to manage the `EasyHandle` for you. You can implement protocol-specific subclasses of `EasyHandle` and still use the cURLClient class to manage them (e.g. the [`FTPWildCard`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class.)
+
+An instance of `EasyHandle` is a self-contained "session". It maintains its own caches, options, connections, cookies, etc., and can operate on one URL at a time. To share SSL session data, DNS caches, connection pools, and/or HTTP cookies among several instances of `EasyHandle` refer to the [`ShareHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle) class; to share connections refer to the [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class.
 
 ### Basic use
 Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method to define what cURL will be doing.
@@ -23,9 +25,9 @@ End If
 
 `SetOption` accepts a Variant as the option value, but only certain types may be used. Setting an option value to an unsupported type will raise a **TypeMismatchException**.
 
-Once all desired options have been set the transfer is ready to begin. The EasyHandle class provides a [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform) method which will perform the transfer, however this method is ["hard" synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) and is not terribly useful outside of single-threaded console applications. You will almost always want to use the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class to perform the transfer, or use the cURLClient class which will do it for you.
+Once all desired options have been set the transfer is ready to begin. The `EasyHandle` class provides a [`Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform) method which will perform the transfer, however this method is ["hard" synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) and is not terribly useful outside of single-threaded console applications. You will almost always want to use the [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class to perform the transfer, or use the cURLClient class which will do it for you.
 
-During a transfer, libcURL will communicate through the `EasyHandle` by invoking the `EasyHandle`'s callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
+During a transfer, libcURL will communicate through the `EasyHandle` by invoking its callback methods. These shared methods invoke their associated events on the appropriate instance of `EasyHandle`. Refer to the documentation on each event for further details.
 
 The `DownloadStream` and/or `UploadStream` properties supersede the `DataAvailable` and/or `DataNeeded` events, respectively. If you define a stream you **must** remember to set it back to `Nil` (or overwrite with a new stream reference) when the stream is closed.
 
