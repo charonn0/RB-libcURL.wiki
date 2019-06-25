@@ -4,8 +4,8 @@ A synchronous method completes its entire task before returning to the caller. A
 ## Some methods are _more_ synchronous than others.
 In this project, there are two distinct meanings of "synchronous" method:
 
-1. A method which blocks a Xojo thread. ("soft")
-2. A method which blocks the application's one-and-only OS-level thread. ("hard")
+1. A method which blocks the current Xojo thread. ("soft")
+2. A method which blocks the current OS-level thread. ("hard")
 
 A "hard" synchronous method will cause the entire application to block until it returns. In single-threaded console applications, this is just fine; in GUI applications it's an absolute disaster. 
 
