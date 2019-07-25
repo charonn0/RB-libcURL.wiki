@@ -13,7 +13,7 @@
 |Patch|Integer|The patch version number|
 
 ## Return value
-Returns `True` if libcURL is available and at least the version specified, otherwise returns False. For example, to check for version 7.40.1:
+Returns `True` if libcURL is available and is at least the version specified, otherwise returns False. For example, to check for version 7.40.1:
 ```vbnet
  If Not libcURL.Version.IsAtLeast(7, 40, 1) Then
    MsgBox("Minimum version not available.")
