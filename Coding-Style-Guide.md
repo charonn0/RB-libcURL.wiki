@@ -39,3 +39,5 @@
 1. Methods that deallocate a resource should be idempotent, meaning that calling them twice (or more) on the same resource has exactly the same effect as calling them once. This includes `Destructor` methods, as well as any intermediate deallocation methods (e.g. `Close()`).
 
 1. The `AddressOf` operator should be used only to refer to static methods. Use the `WeakAddressOf` operator to refer to virtual methods.
+
+1. Avoid type casting. If you must cast a value then use the `CType` operator to convert it.
