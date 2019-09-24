@@ -16,5 +16,5 @@ This method can only be called before libcurl is initialized; consequently you *
 If libcURL was already initialized when this method is called then an exception will be raised.
 
 ## See also:
-* [SetSSLBackend](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SetSSLBackend) 
-* [SSLBackEnd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLBackEnd)
+* [libcURL.SetSSLBackend](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SetSSLBackend) 
+* [libcURL.SSLBackEnd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLBackEnd)
