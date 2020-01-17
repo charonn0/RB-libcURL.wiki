@@ -47,10 +47,7 @@ This example creates two instances of EasyHandle and then adds both of them to a
   Dim multi As New libcURL.MultiHandle
   Dim easy1 As New libcURL.EasyHandle
   Dim easy2 As New libcURL.EasyHandle
-  
-  Call multi.AddItem(easy1)
-  Call multi.AddItem(easy2)
-  
+
   easy1.URL = "www.example.com/file.html"
   easy2.URL = "www.example.com/image.png"
   
