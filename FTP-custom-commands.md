@@ -21,7 +21,8 @@ This example deletes a file from a FTP server by sending the `DELE` verb.
   Dim Server As String = "ftp://ftp.example.com/directory/subdirectory/"
   Dim RemoteFile As String = "file.bin"
   Dim curl As New cURLClient
-  Dim cmds As libcURL.ListPtr = Array("DELE " + RemoteFile) ' convert a ListPtr from a string array
+  Dim cmds As New libcURL.ListPtr
+  Call cmds.Append("DELE " + RemoteFile)
   Call curl.SetOption(libcURL.Opts.POSTQUOTE, cmds)
   If Not curl.Head(Server) Then ' HEAD a directory = CWD directory
     MsgBox(libcURL.FormatError(curl.LastError))
