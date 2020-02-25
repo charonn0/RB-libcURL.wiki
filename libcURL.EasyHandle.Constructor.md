@@ -2,22 +2,23 @@
 
 ## Method Signatures
 ```vbnet
- Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
+ Sub Constructor()
  Sub Constructor(CopyOpts As libcURL.EasyHandle)
+ 'Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
 ```
 
 ## Parameters
-#### `Constructor(Integer)`
-
-|Name|Type|Comment|
-|----|----|-------|
-|GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL_*` constant with which to initialize libcURL.|
-
 #### `Constructor(libcURL.EasyHandle)`
 
 |Name|Type|Comment|
 |----|----|-------|
 |CopyOpts|EasyHandle|An existing EasyHandle that should be cloned.|
+
+#### `Constructor(Integer)` Deprecated
+
+|Name|Type|Comment|
+|----|----|-------|
+|GlobalInitFlags|Integer|Optional. A `CURL_GLOBAL_*` constant with which to initialize libcURL.|
 
 
 
