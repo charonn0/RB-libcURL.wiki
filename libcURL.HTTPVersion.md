@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).HTTPVersion
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum HTTPVersion
  None=0

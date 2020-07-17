@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).curl_infotype
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum curl_infotype
    text

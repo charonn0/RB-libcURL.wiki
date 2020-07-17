@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CWDMethod
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum CWDMethod
   Multi=1

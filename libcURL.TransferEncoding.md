@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).TransferEncoding
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum TransferEncoding
   Binary

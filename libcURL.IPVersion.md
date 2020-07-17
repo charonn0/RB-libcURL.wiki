@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IPVersion
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum IPVersion
   Whatever=0

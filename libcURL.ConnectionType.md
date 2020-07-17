@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ConnectionType
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum ConnectionType
   NoSSL

@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MIMEPartType
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum MIMEPartType
   None

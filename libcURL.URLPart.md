@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLPart
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum URLPart
   All=0

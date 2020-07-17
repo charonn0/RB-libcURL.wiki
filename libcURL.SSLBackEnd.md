@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).SSLBackEnd
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum SSLBackEnd
   None=0
