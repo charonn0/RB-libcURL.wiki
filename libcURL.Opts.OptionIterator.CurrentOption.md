@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-The current option in the list.
+The current [OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo) object in the list.
 
 ## See also
 * [CurrentIndex](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionIterator.CurrentIndex) 
