@@ -24,14 +24,14 @@ You may pass an instance of this class directly to `EasyHandle.SetOption` as the
 * [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Value)
 
 ## Properties
-* [BindingAlias](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.BindingAlias)
-* [DefaultValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DefaultValue)
-* [DocumentationURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DocumentationURL)
-* [IsDeprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsDeprecated)
-* [LibraryAlias](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.LibraryAlias)
-* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Name)
-* [OptionNumber](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.OptionNumber)
-* [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Type)
+* [BindingAlias As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.BindingAlias)
+* [DefaultValue As Variant](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DefaultValue)
+* [DocumentationURL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DocumentationURL)
+* [IsDeprecated As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsDeprecated)
+* [LibraryAlias As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.LibraryAlias)
+* [Name As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Name)
+* [OptionNumber As Int32](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.OptionNumber)
+* [Type As OptionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Type)
 
 ## See also
 * [OptionIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionIterator) class
