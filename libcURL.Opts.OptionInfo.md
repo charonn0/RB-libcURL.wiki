@@ -17,21 +17,21 @@ This class cannot be instantiated using the `New` keyword. You must assign name,
 You may pass an instance of this class directly to `EasyHandle.SetOption` as the `OptionNumber` parameter.
 
 ## Methods
-* [IsSet](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.IsSet)
-* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.Operator_Compare)
-* [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.Operator_Convert)
-* [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.StringValue)
-* [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.Value)
+* [IsSet](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsSet)
+* [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Operator_Compare)
+* [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Operator_Convert)
+* [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.StringValue)
+* [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Value)
 
 ## Properties
-* [BindingAlias](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.BindingAlias)
-* [DefaultValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.DefaultValue)
-* [DocumentationURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.DocumentationURL)
-* [IsDeprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.IsDeprecated)
-* [LibraryAlias](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.LibraryAlias)
-* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.Name)
-* [OptionNumber](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionNumber)
-* [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.Type)
+* [BindingAlias](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.BindingAlias)
+* [DefaultValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DefaultValue)
+* [DocumentationURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DocumentationURL)
+* [IsDeprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsDeprecated)
+* [LibraryAlias](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.LibraryAlias)
+* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Name)
+* [OptionNumber](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.OptionNumber)
+* [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Type)
 
 ## See also
 * [OptionIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionIterator) class
