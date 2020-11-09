@@ -8,7 +8,7 @@
 ## Remarks
 This class represents libcURL option number. Currently, only `EasyHandle` option numbers are supported.
 
-This class cannot be instantiated using the `New` keyword. You must assign name, alias, or number to a reference to create a new instance:
+This class cannot be instantiated using the `New` keyword. You must assign a name, alias, or number to a reference to create a new instance:
 
 ```vbnet
   Dim opt As libcURL.Opts.OptionInfo = "COPYPOSTFIELDS"
