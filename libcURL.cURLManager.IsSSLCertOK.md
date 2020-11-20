@@ -5,7 +5,7 @@
  Dim IsSSLCertOK As Boolean
 ```
 ## Return value
-Returns `True` if the server's SSL/TLS certificate was valid for the remote host and verified by a [trusted certificate authority](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile). If the connection did not use SSL/TLS then this property will always be `False`.
+Returns `True` if the server's SSL/TLS certificate is valid for the remote host and verified by a [trusted certificate authority](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile). If the connection did not use SSL/TLS then this property will always be `False`.
 
 ## Remarks
 This property [requires](https://curl.haxx.se/docs/knownbugs.html#CURLINFO_SSL_VERIFYRESULT_has_li) either OpenSSL or NSS as the SSL backend. If libcURL was built using one of the other supported SSL libraries then this property is unavailable.
