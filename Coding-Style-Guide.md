@@ -1,4 +1,5 @@
 1. All code must be compatible with REALstudio 2011r4.3, or use conditional compilation around language features introduced after that version.
+    1. Only `Dim` or `Static` may be used to declare a local variable. `Var` is verboten.
 
 1. A subclass implements a superset of the parent class functionality, not a subset. [Refused Bequests](https://sourcemaking.com/refactoring/smells/refused-bequest) are forbidden.
 
