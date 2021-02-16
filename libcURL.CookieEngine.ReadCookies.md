@@ -10,10 +10,6 @@
 |----|----|-------|
 |CookieFile|FolderItem|A file to read cookies from.|
 
-## Return value
-Returns true if the operation succeeded; if it returns false then check EasyHandle.LastError.
-
-
 ## Remarks
 Reads cookies from a file and adds them to the cookie list. Calling this multiple times simply adds more cookies. To write the cookie list to a file, use the `WriteCookies` method.
 
