@@ -8,7 +8,7 @@
 ## Remarks
 This class represents a bitmask of available or permitted HTTP and proxy authentication methods. Enabling or disabling an authentication method sets or clears the corresponding bit in the value returned from the Mask method.
 
-This class cannot be instantiated using the `New` keyword. You must assign an integer value to a reference to create a new instance:
+This class cannot be instantiated using the `New` keyword. You must assign an integer or [CURLAUTH](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CURLAUTH) value to a reference to create a new instance:
 
 ```vbnet
   Dim auth As libcURL.HTTPAuthMethods = 0
