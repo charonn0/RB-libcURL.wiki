@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Sets/clears the bit to enable HTTP Bearer authentication.
+Sets/clears the bit to enable HTTP Bearer authentication. Only available in libcurl 7.61.0 and newer.
