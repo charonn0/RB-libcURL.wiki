@@ -25,6 +25,7 @@ You may pass this class directly to EasyHandle.SetOption.
 
 ## Properties
 * [Basic](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Basic)
+* [Bearer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Bearer)
 * [Digest](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Digest)
 * [Digest_IE](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Digest_IE)
 * [Negotiate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Negotiate)
