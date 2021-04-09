@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Hostname|String|A hostname which should be compared to the proxy exclusion list.|
+|Hostname|String|A hostname to compare to the proxy exclusion list.|
 
 ## Return value
 Returns `True` if requests to `Hostname` will be proxied. 
