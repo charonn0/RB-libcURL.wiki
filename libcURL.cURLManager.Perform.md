@@ -17,7 +17,7 @@
 The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns `True` on success.
 
 ## Remarks
-This method initiates a generic request against the specified `URL`. Details such as the request method, upload contents, etc. must already have been set. Retrieval semantics will be inferred unless the transfer has been configured otherwise. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
+This method initiates a generic request against the specified `URL`. Details such as the request method, headers, etc. must already have been set. Retrieval semantics will be inferred unless the transfer has been configured otherwise. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
 
 If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e. the previous URL is reused; if there is no previous URL then the transfer will fail with error code [`CURLE_URL_MALFORMAT`](https://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEURLMALFORMAT)(3).)
 
