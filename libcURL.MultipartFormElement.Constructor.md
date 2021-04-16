@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Sub Constructor(ItemStruct As Ptr, Owner As libcURL.MultipartForm)
+ Protected Sub Constructor(ItemStruct As Ptr, Owner As libcURL.MultipartForm)
 ```
 
 ## Parameters
