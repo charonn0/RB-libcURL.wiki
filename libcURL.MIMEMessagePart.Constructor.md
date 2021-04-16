@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Sub Constructor(ItemStruct As Ptr, Owner As libcURL.MIMEMessage)
+ Protected Sub Constructor(ItemStruct As Ptr, Owner As libcURL.MIMEMessage)
 ```
 
 ## Parameters
