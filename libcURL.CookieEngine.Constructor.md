@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```vbnet
- Sub Constructor(Owner As libcURL.EasyHandle)
+ Protected Sub Constructor(Owner As libcURL.EasyHandle)
 ```
 
 ## Parameters
