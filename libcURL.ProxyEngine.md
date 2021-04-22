@@ -28,6 +28,7 @@ Generally, you should not create your own instances of this class. Instead use t
 * [Port](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Port)
 * [ServiceName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ServiceName)
 * [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)
+* [UnifiedHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.UnifiedHeaders)
 * [Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Username)
 
 ## See also
