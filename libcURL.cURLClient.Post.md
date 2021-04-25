@@ -46,6 +46,19 @@ If the `URL` parameter is empty (`""`) then the URL option is not modified (i.e.
 ### `Expect: 100-Continue`
 When using HTTP/1.1, libcURL will send a `Expect: 100-Continue` header and then wait briefly for the server to respond. This allows HTTP/1.1 servers to reject the operation before the (potentially large) form payload is transferred. Not all servers support this feature, and libcURL will continue normally if no intermediate reply comes from the server. You may disable this feature by [deleting the `Expect` header](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders).
 
+### `POST` non-form data
+
+To POST other kinds of data use the [Put() method](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put) and [override the request method](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod) with `"POST"`:
+
+```xojo
+Dim curl As New cURLClient
+Call curl.SetRequestMethod("POST")
+curl.RequestHeaders.SetHeader("Content-Type", "text/plain") ' set the data type
+If Not curl.Put("http://api.example.com", TheDataAsMemoryBlock) Then ' use the Put() method instead of Post()
+  MsgBox("Error")
+End If
+```
+
 ## See also
 * [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [EasyHandle.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
