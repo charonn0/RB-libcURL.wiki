@@ -10,7 +10,7 @@ Returns `True` until all transfers have completed. Call `PerformOnce` again unti
 ## Remarks
 Each invocation of this method will perform as much of each outstanding transfer as is immediately possible and then return. The [`TransferComplete`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.TransferComplete) event will be raised for any completed transfers. 
 
-Unlike [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[`Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform), this method will raise all `EasyHandle` and `MultiHandle` events on the calling thread instead of always on the main thread.
+Unlike [`MultiHandle.Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform), this method will raise all `EasyHandle` and `MultiHandle` events on the calling thread instead of always on the main thread.
 
 Under **no** circumstances should `PerformOnce` be called, directly or indirectly, from `EasyHandle` or `MultiHandle` events. Doing so will create a recursive loop and [overflow the call stack](https://docs.xojo.com/index.php/StackOverflowException).
 
@@ -40,4 +40,4 @@ This example sets up a transfer using the [EasyHandle](https://github.com/charon
 ```
 
 ## See also
-* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
+* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
