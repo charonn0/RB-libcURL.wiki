@@ -21,7 +21,7 @@ The protocol is inferred by libcURL; explicitly specify the protocol in the `URL
 
 You may optionally pass a `Writeable` object to receive downloaded data. If no object is passed then downloaded data can be retrieved with [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetDownloadedData).
 
-If the `URL` parameter is empty (`""`) then the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3). If the previous transfer involved any sort of redirection then the "previous URL" is the URL enclosed in the final redirect.
+If the `URL` parameter is empty (`""`) then the previous URL is reused; if there is no previous URL then the transfer will fail with error code [`CURLE_URL_MALFORMAT`](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEURLMALFORMAT)(3). If the previous transfer involved any sort of redirection then the "previous URL" is the URL enclosed in the final redirect.
 
 ## See also
 * [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)
