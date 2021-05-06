@@ -33,7 +33,7 @@ Upload the stream represented by `ReadFrom` or the data represented by `Data` us
 
 The protocol is inferred by libcURL; explicitly specify the protocol in the `URL` to avoid bad guesses. 
 
-If the `URL` parameter is empty (`""`) then the previous URL is reused; if there is no previous URL then the transfer will fail with error code `CURLE_URL_MALFORMAT`(3). If the previous transfer involved any sort of redirection then the "previous URL" is the URL enclosed in the final redirect.
+If the `URL` parameter is empty (`""`) then the previous URL is reused; if there is no previous URL then the transfer will fail with error code [`CURLE_URL_MALFORMAT`](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEURLMALFORMAT)(3). If the previous transfer involved any sort of redirection then the "previous URL" is the URL enclosed in the final redirect.
 
 ## See also
 * [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/FTP-Upload-Example)
