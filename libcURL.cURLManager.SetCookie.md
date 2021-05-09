@@ -18,7 +18,9 @@
 Returns true if the operation succeeded; if it returns false then check EasyHandle.LastError.
 
 ## Remarks
-Calls [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie).
+Calls [CookieEngine.SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie).
 
 ## See also
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
+* [cURLManager.GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
+* [cURLManager.Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Cookies)
+* [HTTP Cookies example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#read-a-cookie)
