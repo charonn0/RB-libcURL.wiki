@@ -17,6 +17,7 @@ The value of the cookie, or `""` if no cookies match.
 Finds the cookie matching the `Name` and `Domain` parameters. If `Domain` is `""` then all domains match. If `Name` is `""` then all cookies for `Domain` match.
 
 ## See also
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
-* [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
+* [cURLManager.SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
+* [cURLManager.Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Cookies)
+* [CookieEngine.Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup)
 * [HTTP Cookies example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#read-a-cookie)
