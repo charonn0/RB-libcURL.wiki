@@ -3,7 +3,7 @@
 
 ## Class Declaration
 ```vbnet
- Class FTPWildCard
+ Protected Class FTPWildCard
  Inherits libcURL.EasyHandle
 ```
 
