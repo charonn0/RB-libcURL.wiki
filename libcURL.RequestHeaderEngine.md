@@ -25,4 +25,4 @@ Generally, you should not create your own instances of this class. Instead use t
 * [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Value)
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
+* [EasyHandle.SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
