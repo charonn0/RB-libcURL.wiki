@@ -16,7 +16,4 @@
 Returns a Variant suitable to contain the option value requested. 
 
 ## Remarks
-This method returns the values set using the `SetOption` method.
-
-## See also
-* [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
+This method complements the [*Set*Option](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method. You can use this method to retrieve any previously-set option value. If the `OptionNumber` has not been set then the `DefaultValue` parameter is returned.
