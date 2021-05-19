@@ -9,7 +9,7 @@
 ## Remarks
 This class is a general purpose libcURL client derived from the slightly-less user-friendly [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager) class. You may use an instance of `cURLClient` anywhere a `cURLManager` is [expected](https://en.wikipedia.org/wiki/Liskov_substitution_principle). 
 
-No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
+An instance of `cURLClient` is a self-contained "session". It maintains its own caches, options, connections, cookies, etc., and can operate on one URL at a time. No previous experience with libcURL is necessary to use this class. Transfers are initiated by calling one of the overloaded request methods :
 * [`Get`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get) for downloading
 * [`Put`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put) for uploading
 * [`Head`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head) for a headers-only operation
