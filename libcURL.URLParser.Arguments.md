@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets and sets the arguments/query string of the URL.
+Gets and sets the arguments (query string) of the URL.
