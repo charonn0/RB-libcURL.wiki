@@ -31,5 +31,5 @@ If the operation succeeded then this function returns `True` and the requested i
 This method returns various data about the most recently completed connection (successful or not.) As such, it is not useful to call this method before the first connection attempt.
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
+* [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
 * [curl_easy_getinfo](http://curl.haxx.se/libcurl/c/curl_easy_getinfo.html) in the libcURL documentation.
