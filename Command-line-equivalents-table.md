@@ -1,7 +1,7 @@
 ## Remarks
-This table lists the various curl command line options and their equivalents in this libcurl binding. Not all command line options have equivalents, and not all features of libcurl can be expressed in terms of a command line.
+This table lists the various curl command line options and their equivalents in this libcurl binding. Not all command line options have libcurl equivalents, and not all features exposed by libcurl can be expressed in terms of a command line.
 
-Many features are accessed by calling `EasyHandle.SetOption` or `cURLManager.SetOption`. For these features the binding equivalent gives a sample call.
+Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager.SetOption` methods. For these features the binding equivalent gives a sample call.
 
 |Command line option|Binding equivalent|
 |-----------|------------|
@@ -19,8 +19,8 @@ Many features are accessed by calling `EasyHandle.SetOption` or `cURLManager.Set
 |`--compressed`|[EasyHandle.HTTPCompression](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPCompression)|
 |`-K`, `--config`|N/A| 
 |`--connect-timeout`|[EasyHandle.ConnectionTimeout](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)|
-|`--connect-to`|TBD|
-|`-C`, `--continue-at`|TBD|
+|`--connect-to`|`SetOption(libcURL.Opts.CONNECT_TO, listOfConnectors)`|
+|`-C`, `--continue-at`|`SetOption(libcURL.Opts.RESUME_FROM, 200)`|
 |`-c`, `--cookie-jar`, `-b`, `--cookie`, `-j`, `--junk-session-cookies`|[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)|
 |`--create-dirs`|N/A| 
 |`--create-file-mode`|`SetOption(libcURL.Opts.NEW_FILE_PERMS, &o744)`|
@@ -120,15 +120,15 @@ Many features are accessed by calling `EasyHandle.SetOption` or `cURLManager.Set
 |`--proxy-cacert`, `--proxy-capath`|ProxyEngine.CA_ListFile|
 |`--proxy-cert-type`|`SetOption(libcURL.Opts.PROXY_SSLCERTTYPE, "PEM")`|
 |`--proxy-cert`|`SetOption(libcURL.Opts.PROXY_SSLCERT, "client.pem")`|
-|`--proxy-ciphers`|TBD|
-|`--proxy-crlfile`|TBD|
-|`--proxy-header`|ProxyEngine.SetProxyHeader|
-|`--proxy-insecure`|ProxyEngine.Secure|
+|`--proxy-ciphers`|`SetOption(libcURL.Opts.PROXY_SSL_CIPHER_LIST, "TLSv1")`|
+|`--proxy-crlfile`|`SetOption(libcURL.Opts.CRLFILE, "/etc/certs/crl.pem")`|
+|`--proxy-header`|[ProxyEngine.SetProxyHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetProxyHeader)|
+|`--proxy-insecure`|[ProxyEngine.Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Secure)|
 |`--proxy-key-type`|TBD|
 |`--proxy-key`|TBD|
 |`--proxy-pass`|TBD|
 |`--proxy-pinnedpubkey`|TBD|
-|`--proxy-service-name`|TBD|
+|`--proxy-service-name`|[ProxyEngine.ServiceName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ServiceName)|
 |`--proxy-ssl-allow-beast`|TBD|
 |`--proxy-ssl-auto-client-cert`|TBD|
 |`--proxy-tls13-ciphers`|TBD|
@@ -136,61 +136,54 @@ Many features are accessed by calling `EasyHandle.SetOption` or `cURLManager.Set
 |`--proxy-tlspassword`|TBD|
 |`--proxy-tlsuser`|TBD|
 |`--proxy-tlsv1`|TBD|
-|`-U`, `--proxy-user`|ProxyEngine.Username|
-|`-x`, `--proxy`|ProxyEngine.Address|
-|`--proxy1.0`|TBD|
-|`-p`, `--proxytunnel`|TBD|
+|`-U`, `--proxy-user`|[ProxyEngine.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Username)|
+|`-x`, `--proxy`,`--proxy1.0`|[ProxyEngine.Address](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Address)|
+|`-p`, `--proxytunnel`|[ProxyEngine.HTTPTunnel](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.HTTPTunnel)|
 |`--pubkey`|TBD|
 |`-Q`, `--quote`|`SetOption(libcURL.Opts.QUOTE, ListOfCmds)`|
-|`--random-file`|TBD|
+|`--random-file`|`SetOption(libcURL.Opts.RANDOM_FILE, "junk.txt")`|
 |`-r`, `--range`|`SetOption(libcURL.Opts.RANGE, "0-199")`|
-|`--raw`|TBD|
-|`-e`, `--referer`|AutoReferer|
-|`-J`, `--remote-header-name`|TBD|
-|`--remote-name-all`|N/A| 
-|`-O`, `--remote-name`|N/A| 
-|`-R`, `--remote-time`|TBD|
-|`--request-target`|TBD|
-|`--resolve`|TBD|
+|`--raw`|N/A|
+|`-e`, `--referer`|[EasyHandle.AutoReferer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoReferer)|
+|`-J`, `--remote-header-name`, `--remote-name-all`, `--remote-name`, `-R`, `--remote-time`|N/A|
+|`--request-target`|`SetOption(libcURL.Opts.REQUEST_TARGET, "*")`|
+|`--resolve`|`SetOption(libcURL.Opts.RESOLVE, listOfHosts)`|
 |`--retry-all-errors`, `--retry-connrefused`, `--retry-delay`, `--retry-max-time`, `--retry`|N/A| 
-|`--sasl-authzid`|TBD|
-|`--sasl-ir`|TBD|
+|`--sasl-authzid`|`SetOption(libcURL.Opts.SASL_AUTHZID, "Ursel")`|
+|`--sasl-ir`|`SetOption(libcURL.Opts.SASL_IR, True)`|
 |`--service-name`|TBD|
-|`-S`, `--show-error`|N/A| 
-|`-s`, `--silent`|N/A| 
-|`--socks4`, `--socks4a`, `--socks5`|ProxyEngine.Type|
-|`--socks5-basic`, `--socks5-gssapi-nec`, `--socks5-gssapi`|ProxyEngine.SetAuthMethods|
-|`--socks5-gssapi-service`|TBD|
-|`--socks5-hostname`|TBD|
-|`-Y`, `--speed-limit`|TBD|
-|`-y`, `--speed-time`|TBD|
-|`--ssl-allow-beast`|TBD|
-|`--ssl-auto-client-cert`|TBD|
-|`--ssl-no-revoke`|TBD|
+|`-S`, `--show-error`, `-s`, `--silent`|N/A| 
+|`--socks4`, `--socks4a`, `--socks5`, `--socks5-hostname`|[ProxyEngine.Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)|
+|`--socks5-basic`, `--socks5-gssapi-nec`, `--socks5-gssapi`|[ProxyEngine.SetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetAuthMethods)|
+|`--socks5-gssapi-service`|`SetOption(libcURL.Opts.SOCKS5_GSSAPI_SERVICE, "rcmd-special")`|
+|`-Y`, `--speed-limit`|`SetOption(libcURL.Opts.LOW_SPEED_LIMIT, 30)`|
+|`-y`, `--speed-time`|`SetOption(libcURL.Opts.LOW_SPEED_TIME, 60)`|
+|`--ssl-allow-beast`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_ALLOW_BEAST)`|
+|`--ssl-auto-client-cert`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_AUTO_CLIENT_CERT)`|
+|`--ssl-no-revoke`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_NO_REVOKE)`|
 |`--ssl-reqd`, `--ssl`, `-2`, `--sslv2`, `-3`, `--sslv3`, `--ftp-ssl-control`|[EasyHandle.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)|
-|`--ssl-revoke-best-effort`|TBD|
+|`--ssl-revoke-best-effort`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_REVOKE_BEST_EFFORT)`|
 |`--stderr`|N/A| 
 |`--styled-output`|N/A| 
 |`--suppress-connect-headers`|N/A| 
 |`--tcp-fastopen`|`SetOption(libcURL.Opts.TCP_FASTOPEN, True)`|
 |`--tcp-nodelay`|`SetOption(libcURL.Opts.TCP_NODELAY, True)`|
-|`-t`, `--telnet-option`|TBD|
-|`--tftp-blksize`|TBD|
-|`--tftp-no-options`|TBD|
-|`-z`, `--time-cond`|TBD|
-|`--tls-max`|TBD|
-|`--tls13-ciphers`|TBD|
-|`--tlsauthtype`|TBD|
-|`--tlspassword`|TBD|
-|`--tlsuser`|TBD|
-|`--tlsv1.0`, `--tlsv1.1`, `--tlsv1.2`, `--tlsv1.3`, `-1`, `--tlsv1`|SSLVersion|
-|`--tr-encoding`|TBD|
+|`-t`, `--telnet-option`|`SetOption(libcURL.Opts.TELNETOPTIONS, listOfOptions)`|
+|`--tftp-blksize`|`SetOption(libcURL.Opts.TFTP_BLKSIZE, 2048)`|
+|`--tftp-no-options`|`SetOption(libcURL.Opts.TFTP_NO_OPTIONS, True)`|
+|`-z`, `--time-cond`|N/A|
+|`--tls13-ciphers`|`SetOption(libcURL.Opts.TLS13_CIPHERS, "TLS13-CHACHA20-POLY1305-SHA256")`|
+|`--tlsauthtype`|`SetOption(libcURL.Opts.TLSAUTH_TYPE, "SRP")`|
+|`--tlspassword`|`SetOption(libcURL.Opts.TLSAUTH_PASSWORD, "seekrit")`|
+|`--tlsuser`|`SetOption(libcURL.Opts.TLSAUTH_USERNAME, "bob")`|
+|`--tlsv1.0`, `--tlsv1.1`, `--tlsv1.2`, `--tlsv1.3`, `-1`, `--tlsv1`, `--tls-max`|[EasyHandle.SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLVersion)|
+|`--tr-encoding`|`SetOption(libcURL.Opts.TRANSFER_ENCODING, True)`|
 |`--trace-ascii`, `--trace-time`, `--trace`|N/A| 
-|`--unix-socket`|TBD|
+|`--unix-socket`|`SetOption(libcURL.Opts.UNIX_SOCKET_PATH, "/tmp/nginx.sock")`|
 |`-T`, `--upload-file`|[cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put)|
-|`--url`|URL|
+|`--url`|[EasyHandle.URL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL], et al.|
 |`-B`, `--use-ascii`|TBD|
-|`-A`, `--user-agent`|UserAgent|
+|`-A`, `--user-agent`|[EasyHandle.UserAgent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)|
 |`-u`, `--user`|[EasyHandle.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName); [cURLManager.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username); [EasyHandle.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password); [cURLManager.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)|
 |`-v`, `--verbose`|[EasyHandle.Verbose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)|
 |`-V`, `--version`|libcURL.Version|
