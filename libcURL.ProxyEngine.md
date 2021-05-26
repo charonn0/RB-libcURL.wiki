@@ -23,15 +23,17 @@ Generally, you should not create your own instances of this class. Instead use t
 
 ## Properties
 * [Address](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Address)
+* [CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.CA_ListFile)
 * [HTTPTunnel](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.HTTPTunnel)
 * [Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Password)
 * [Port](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Port)
+* [Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Secure)
 * [ServiceName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ServiceName)
 * [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)
 * [UnifiedHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.UnifiedHeaders)
 * [Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Username)
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
+* [EasyHandle.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
+* [cURLManager.Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
 * [Proxy example](https://github.com/charonn0/RB-libcURL/wiki/Proxying-Example)
