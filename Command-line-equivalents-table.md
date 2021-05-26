@@ -186,6 +186,6 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`-A`, `--user-agent`|[EasyHandle.UserAgent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)|
 |`-u`, `--user`|[EasyHandle.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName); [cURLManager.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username); [EasyHandle.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password); [cURLManager.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)|
 |`-v`, `--verbose`|[EasyHandle.Verbose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)|
-|`-V`, `--version`|libcURL.Version|
+|`-V`, `--version`|[libcURL.Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version)|
 |`-w`, `--write-out`|N/A| 
 |`--xattr`|N/A| 
