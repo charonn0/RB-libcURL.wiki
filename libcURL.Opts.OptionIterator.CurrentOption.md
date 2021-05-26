@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```vbnet
- Dim CurrentOption As libcURL.OptionInfo
+ Dim CurrentOption As libcURL.Opts.OptionInfo
 ```
 
 ## Remarks
