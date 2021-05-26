@@ -6,7 +6,7 @@ This table lists the various curl command line options and their equivalents in 
 |`--abstract-unix-socket`|TBD|TBD| 
 |`--alt-svc`|TBD|TBD| 
 |`--anyauth`|cURLManager.HTTPAuthenticationMethod|TBD| 
-|`-a`, `--append`|`EasyHandle.SetOption(libcURL.Opts.APPEND, True)`|TBD| 
+|`-a`, `--append`|`SetOption(libcURL.Opts.APPEND, True)`|TBD| 
 |`--aws-sigv4`|TBD|TBD| 
 |`--basic`|cURLManager.HTTPAuthenticationMethod|TBD| 
 |`--cacert`|TBD|TBD| 
@@ -50,13 +50,13 @@ This table lists the various curl command line options and their equivalents in 
 |`--expect100-timeout`|TBD|TBD| 
 |`--fail-early`|TBD|TBD| 
 |`--fail-with-body`|TBD|TBD| 
-|`-f`, `--fail`|EasyHandle.FailOnServerError|TBD| 
+|`-f`, `--fail`|FailOnServerError|TBD| 
 |`--false-start`|TBD|TBD| 
-|`--form-string`, `-F`, `--form`|cURLClient.Post, EasyHandle.SetFormData|TBD| 
+|`--form-string`, `-F`, `--form`|cURLClient.Post, SetFormData|TBD| 
 |`--ftp-account`|TBD|TBD| 
 |`--ftp-alternative-to-user`|TBD|TBD| 
-|`--ftp-create-dirs`|`EasyHandle.SetOption(libcURL.Opts.FTP_CREATE_MISSING_DIRS, True)`|TBD|
-|`--ftp-method`|EasyHandle.CWDMethod|TBD| 
+|`--ftp-create-dirs`|`SetOption(libcURL.Opts.FTP_CREATE_MISSING_DIRS, True)`|TBD|
+|`--ftp-method`|CWDMethod|TBD| 
 |`--ftp-pasv`|TBD|TBD| 
 |`-P`, `--ftp-port`|TBD|TBD| 
 |`--ftp-pret`|TBD|TBD| 
@@ -73,12 +73,12 @@ This table lists the various curl command line options and their equivalents in 
 |`-h`, `--help`|N/A|Application-defined behavior.| 
 |`--hostpubmd5`|TBD|TBD| 
 |`--hsts`|TBD|TBD| 
-|`--http0.9`, `-0`, `--http1.0`, `--http1.1`, `--http2-prior-knowledge`, `--http2`, `--http3`|EasyHandle.HTTPVersion|TBD| 
+|`--http0.9`, `-0`, `--http1.0`, `--http1.1`, `--http2-prior-knowledge`, `--http2`, `--http3`|HTTPVersion|TBD| 
 |`--ignore-content-length`|N/A|Application-defined behavior.| 
-|`-i`, `--include`|`EasyHandle.SetOption(libcURL.Opts.HEADER, True)`|TBD| 
-|`-k`, `--insecure`|EasyHandle.Secure|TBD| 
-|`--interface`|EasyHandle.NetworkInterface|TBD| 
-|`-4`, `--ipv4`, `-6`, `--ipv6`|EasyHandle.IPVersion|TBD| 
+|`-i`, `--include`|`SetOption(libcURL.Opts.HEADER, True)`|TBD| 
+|`-k`, `--insecure`|Secure|TBD| 
+|`--interface`|NetworkInterface|TBD| 
+|`-4`, `--ipv4`, `-6`, `--ipv6`|IPVersion|TBD| 
 |`-j`, `--junk-session-cookies`|CookieEngine|TBD| 
 |`--keepalive-time`|TBD|TBD| 
 |`--key-type`|TBD|TBD| 
@@ -89,7 +89,7 @@ This table lists the various curl command line options and their equivalents in 
 |`-l`, `--list-only`|TBD|TBD| 
 |`--local-port`|TBD|TBD| 
 |`--location-trusted`|TBD|TBD| 
-|`-L`, `--location`|EasyHandle.FollowRedirects|TBD| 
+|`-L`, `--location`|FollowRedirects|TBD| 
 |`--login-options`|TBD|TBD| 
 |`--mail-auth`|TBD|TBD| 
 |`--mail-from`|TBD|TBD| 
@@ -123,12 +123,12 @@ This table lists the various curl command line options and their equivalents in 
 |`--pass`|TBD|TBD| 
 |`--path-as-is`|TBD|TBD| 
 |`--pinnedpubkey`|TBD|TBD| 
-|`--post301`, `--post302`, `--post303`|EasyHandle.HTTPPreserveMethod|TBD| 
+|`--post301`, `--post302`, `--post303`|HTTPPreserveMethod|TBD| 
 |`--preproxy`|TBD|TBD| 
 |`-#`, `--progress-bar`|N/A|Application-defined behavior.| 
-|`--proto-default`|`EasyHandle.SetOption(libcURL.Opts.DEFAULT_PROTOCOL, "https")`|TBD| 
-|`--proto-redir`|`EasyHandle.SetOption(libcURL.Opts.REDIR_PROTOCOLS, libcURL.Protocols.HTTPS)`|TBD| 
-|`--proto`|`EasyHandle.SetOption(libcURL.Opts.PROTOCOLS, libcURL.Protocols.HTTPS)`|TBD| 
+|`--proto-default`|`SetOption(libcURL.Opts.DEFAULT_PROTOCOL, "https")`|TBD| 
+|`--proto-redir`|`SetOption(libcURL.Opts.REDIR_PROTOCOLS, libcURL.Protocols.HTTPS)`|TBD| 
+|`--proto`|`SetOption(libcURL.Opts.PROTOCOLS, libcURL.Protocols.HTTPS)`|TBD| 
 |`--proxy-anyauth`, `--proxy-basic`, `--proxy-digest`, `--proxy-negotiate`, `--proxy-ntlm`|ProxyEngine.SetAuthMethods|TBD| 
 |`--proxy-cacert`, `--proxy-capath`|ProxyEngine.CA_ListFile|TBD| 
 |`--proxy-cert-type`|TBD|TBD| 
@@ -154,11 +154,11 @@ This table lists the various curl command line options and their equivalents in 
 |`--proxy1.0`|TBD|TBD| 
 |`-p`, `--proxytunnel`|TBD|TBD| 
 |`--pubkey`|TBD|TBD| 
-|`-Q`, `--quote`|`EasyHandle.SetOption(libcURL.Opts.QUOTE, ListOfCmds)`|TBD| 
+|`-Q`, `--quote`|`SetOption(libcURL.Opts.QUOTE, ListOfCmds)`|TBD| 
 |`--random-file`|TBD|TBD| 
-|`-r`, `--range`|`EasyHandle.SetOption(libcURL.Opts.RANGE, "0-199")`|TBD| 
+|`-r`, `--range`|`SetOption(libcURL.Opts.RANGE, "0-199")`|TBD| 
 |`--raw`|TBD|TBD| 
-|`-e`, `--referer`|EasyHandle.AutoReferer|TBD| 
+|`-e`, `--referer`|AutoReferer|TBD| 
 |`-J`, `--remote-header-name`|TBD|TBD| 
 |`--remote-name-all`|N/A|Application-defined behavior.| 
 |`-O`, `--remote-name`|N/A|Application-defined behavior.| 
@@ -181,13 +181,13 @@ This table lists the various curl command line options and their equivalents in 
 |`--ssl-allow-beast`|TBD|TBD| 
 |`--ssl-auto-client-cert`|TBD|TBD| 
 |`--ssl-no-revoke`|TBD|TBD| 
-|`--ssl-reqd`, `--ssl`, `-2`, `--sslv2`, `-3`, `--sslv3`|EasyHandle.ConnectionType|TBD| 
+|`--ssl-reqd`, `--ssl`, `-2`, `--sslv2`, `-3`, `--sslv3`|ConnectionType|TBD| 
 |`--ssl-revoke-best-effort`|TBD|TBD| 
 |`--stderr`|N/A|Application-defined behavior.| 
 |`--styled-output`|N/A|Application-defined behavior.| 
 |`--suppress-connect-headers`|N/A|Application-defined behavior.| 
-|`--tcp-fastopen`|`EasyHandle.SetOption(libcURL.Opts.TCP_FASTOPEN, True)`|TBD| 
-|`--tcp-nodelay`|`EasyHandle.SetOption(libcURL.Opts.TCP_NODELAY, True)`|TBD| 
+|`--tcp-fastopen`|`SetOption(libcURL.Opts.TCP_FASTOPEN, True)`|TBD| 
+|`--tcp-nodelay`|`SetOption(libcURL.Opts.TCP_NODELAY, True)`|TBD| 
 |`-t`, `--telnet-option`|TBD|TBD| 
 |`--tftp-blksize`|TBD|TBD| 
 |`--tftp-no-options`|TBD|TBD| 
@@ -197,16 +197,16 @@ This table lists the various curl command line options and their equivalents in 
 |`--tlsauthtype`|TBD|TBD| 
 |`--tlspassword`|TBD|TBD| 
 |`--tlsuser`|TBD|TBD| 
-|`--tlsv1.0`, `--tlsv1.1`, `--tlsv1.2`, `--tlsv1.3`, `-1`, `--tlsv1`|EasyHandle.SSLVersion|TBD| 
+|`--tlsv1.0`, `--tlsv1.1`, `--tlsv1.2`, `--tlsv1.3`, `-1`, `--tlsv1`|SSLVersion|TBD| 
 |`--tr-encoding`|TBD|TBD| 
 |`--trace-ascii`, `--trace-time`, `--trace`|N/A|Application-defined behavior.| 
 |`--unix-socket`|TBD|TBD| 
 |`-T`, `--upload-file`|cURLClient.Put|TBD| 
-|`--url`|EasyHandle.URL|TBD| 
+|`--url`|URL|TBD| 
 |`-B`, `--use-ascii`|TBD|TBD| 
-|`-A`, `--user-agent`|EasyHandle.UserAgent|TBD| 
-|`-u`, `--user`|EasyHandle.Username; cURLManager.Username|TBD| 
-|`-v`, `--verbose`|EasyHandle.Verbose|TBD| 
+|`-A`, `--user-agent`|UserAgent|TBD| 
+|`-u`, `--user`|Username; cURLManager.Username|TBD| 
+|`-v`, `--verbose`|Verbose|TBD| 
 |`-V`, `--version`|libcURL.Version|TBD| 
 |`-w`, `--write-out`|N/A|Application-defined behavior.| 
 |`--xattr`|N/A|Application-defined behavior.| 
