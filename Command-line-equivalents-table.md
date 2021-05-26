@@ -181,7 +181,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--trace-ascii`, `--trace-time`, `--trace`|N/A| 
 |`--unix-socket`|`SetOption(libcURL.Opts.UNIX_SOCKET_PATH, "/tmp/nginx.sock")`|
 |`-T`, `--upload-file`|[cURLClient.Put](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put)|
-|`--url`|[EasyHandle.URL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL], et al.|
+|`--url`|[EasyHandle.URL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL), et al.|
 |`-B`, `--use-ascii`|TBD|
 |`-A`, `--user-agent`|[EasyHandle.UserAgent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)|
 |`-u`, `--user`|[EasyHandle.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName); [cURLManager.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username); [EasyHandle.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password); [cURLManager.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)|
