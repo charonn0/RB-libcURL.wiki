@@ -20,6 +20,7 @@
 ***
 
 * [FAQ](https://github.com/charonn0/RB-libcURL/wiki/FAQ)
+* [Command line translation](https://github.com/charonn0/RB-libcURL/wiki/Command-line-equivalents-table)
 * [Examples](https://github.com/charonn0/RB-libcURL/wiki#examples)
   * HTTP
     * [GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
