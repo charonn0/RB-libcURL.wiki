@@ -3,76 +3,72 @@ This table lists the various curl command line options and their equivalents in 
 
 |Command line option|Binding equivalent|Comment|
 |-----------|------------|-------|
-|`--abstract-unix-socket`|TBD|TBD| 
-|`--alt-svc`|TBD|TBD| 
-|`--anyauth`|cURLManager.HTTPAuthenticationMethod|TBD| 
+|`--abstract-unix-socket`|`EasyHandle.SetOption(libcURL.Opts.ABSTRACT_UNIX_SOCKET, "/tmp/foo.sock")`| | 
+|`--alt-svc`|N/A|Application-defined behavior.| 
+|`--anyauth`, `--basic`, `--digest`|cURLManager.HTTPAuthenticationMethod|TBD| 
 |`-a`, `--append`|`SetOption(libcURL.Opts.APPEND, True)`|TBD| 
-|`--aws-sigv4`|TBD|TBD| 
-|`--basic`|cURLManager.HTTPAuthenticationMethod|TBD| 
-|`--cacert`|TBD|TBD| 
-|`--capath`|TBD|TBD| 
-|`--cert-status`|TBD|TBD| 
-|`--cert-type`|TBD|TBD| 
-|`-E`, `--cert`|TBD|TBD| 
-|`--ciphers`|TBD|TBD| 
-|`--compressed-ssh`|TBD|TBD| 
-|`--compressed`|TBD|TBD| 
-|`-K`, `--config`|TBD|TBD| 
-|`--connect-timeout`|TBD|TBD| 
+|`--aws-sigv4`|`SetOption(libcURL.Opts.AWS_SIGV4, "provider1:provider2")`|TBD| 
+|`--cacert`, `--capath`|EasyHandle.CA_ListFile|TBD| 
+|`--cert-status`|`SetOption(libcURL.Opts.SSL_VERIFYSTATUS, True)`|TBD| 
+|`--cert-type`|`SetOption(libcURL.Opts.SSLCERTTYPE, "PEM")`|TBD| 
+|`-E`, `--cert`|`SetOption(libcURL.Opts.SSLCERT, ClientCertFile)`|TBD| 
+|`--ciphers`|`SetOption(libcURL.Opts.SSL_CIPHER_LIST, "TLSv1")`|TBD| 
+|`--compressed-ssh`|`SetOption(libcURL.Opts.SSH_COMPRESSION, True)`|TBD| 
+|`--compressed`|EasyHandle.HTTPCompression|TBD| 
+|`-K`, `--config`|N/A|Application-defined behavior.| 
+|`--connect-timeout`|EasyHandle.ConnectionTimeout|TBD| 
 |`--connect-to`|TBD|TBD| 
 |`-C`, `--continue-at`|TBD|TBD| 
 |`-c`, `--cookie-jar`|CookieEngine|TBD| 
 |`-b`, `--cookie`|CookieEngine|TBD| 
 |`--create-dirs`|N/A|Application-defined behavior.| 
-|`--create-file-mode`|TBD|TBD| 
-|`--crlf`|TBD|TBD| 
-|`--crlfile`|TBD|TBD| 
-|`--curves`|TBD|TBD| 
+|`--create-file-mode`|`SetOption(libcURL.Opts.NEW_FILE_PERMS, &o744)`|TBD| 
+|`--crlf`|N/A|Application-defined behavior.| 
+|`--crlfile`|`SetOption(libcURL.Opts.CRLFILE, theFile)`|TBD| 
+|`--curves`|`SetOption(libcURL.Opts.SSL_EC_CURVES, "X25519:P-521")`|TBD| 
 |`--data-ascii`, `--data-binary`, `--data-raw`, `--data-urlencode`, `-d`, `--data`|Various|Uploaded data can be supplied in a number of ways.| 
 |`--delegation`|TBD|TBD| 
-|`--digest`|TBD|TBD| 
-|`--disable-eprt`|TBD|TBD| 
-|`--disable-epsv`|TBD|TBD| 
-|`-q`, `--disable`|TBD|TBD| 
+|`--disable-eprt`|`SetOption(libcURL.Opts.FTP_USE_EPRT, False)`|TBD| 
+|`--disable-epsv`|`SetOption(libcURL.Opts.FTP_USE_EPSV, False)`|TBD| 
+|`-q`, `--disable`|N/A|Application-defined behavior.| 
 |`--disallow-username-in-url`|N/A|Application-defined behavior.| 
-|`--dns-interface`|TBD|TBD| 
-|`--dns-ipv4-addr`|TBD|TBD| 
-|`--dns-ipv6-addr`|TBD|TBD| 
-|`--dns-servers`|TBD|TBD| 
+|`--dns-interface`|`SetOption(libcURL.Opts.DNS_INTERFACE, "eth0")`|TBD| 
+|`--dns-ipv4-addr`|`SetOption(libcURL.Opts.DNS_LOCAL_IP4, "192.168.0.14")`|TBD| 
+|`--dns-ipv6-addr`|`SetOption(libcURL.Opts.DNS_LOCAL_IP6, "fe80::a9ff:fe46:b619")`|TBD| 
+|`--dns-servers`|`SetOption(libcURL.Opts.DNS_SERVERS, "192.168.1.100:53,192.168.1.101")`|TBD| 
 |`--doh-cert-status`|TBD|TBD| 
 |`--doh-insecure`|TBD|TBD| 
 |`--doh-url`|TBD|TBD| 
 |`-D`, `--dump-header`|N/A|Application-defined behavior.| 
-|`--egd-file`|TBD|TBD| 
-|`--engine`|TBD|TBD| 
+|`--egd-file`|`SetOption(libcURL.Opts.EGDSOCKET, "/var/egd.socket")`|TBD| 
+|`--engine`|libcURL.SetSSLBackend|TBD| 
 |`--etag-compare`|N/A|Application-defined behavior.|
 |`--etag-save`|N/A|Application-defined behavior.|
-|`--expect100-timeout`|TBD|TBD| 
-|`--fail-early`|TBD|TBD| 
-|`--fail-with-body`|TBD|TBD| 
-|`-f`, `--fail`|FailOnServerError|TBD| 
-|`--false-start`|TBD|TBD| 
-|`--form-string`, `-F`, `--form`|cURLClient.Post, SetFormData|TBD| 
-|`--ftp-account`|TBD|TBD| 
-|`--ftp-alternative-to-user`|TBD|TBD| 
+|`--expect100-timeout`|`SetOption(libcURL.Opts.EXPECT_100_TIMEOUT_MS, 3000)`|TBD| 
+|`--fail-early`|N/A|Application-defined behavior.| 
+|`--fail-with-body`|N/A|Application-defined behavior.| 
+|`-f`, `--fail`|EasyHandle.FailOnServerError|TBD| 
+|`--false-start`|`SetOption(libcURL.Opts.SSL_FALSESTART, True)`|TBD| 
+|`--form-string`, `-F`, `--form`|cURLClient.Post, EasyHandle.SetFormData|TBD| 
+|`--ftp-account`|`SetOption(libcURL.Opts.FTP_ACCOUNT, "human-resources")`|TBD| 
+|`--ftp-alternative-to-user`|`SetOption(libcURL.Opts.FTP_ALTERNATIVE_TO_USER, "two users")`|TBD| 
 |`--ftp-create-dirs`|`SetOption(libcURL.Opts.FTP_CREATE_MISSING_DIRS, True)`|TBD|
-|`--ftp-method`|CWDMethod|TBD| 
-|`--ftp-pasv`|TBD|TBD| 
-|`-P`, `--ftp-port`|TBD|TBD| 
-|`--ftp-pret`|TBD|TBD| 
-|`--ftp-skip-pasv-ip`|TBD|TBD| 
-|`--ftp-ssl-ccc-mode`|TBD|TBD| 
-|`--ftp-ssl-ccc`|TBD|TBD| 
-|`--ftp-ssl-control`|TBD|TBD| 
+|`--ftp-method`|EasyHandle.CWDMethod|TBD| 
+|`--ftp-pasv`|N/A|Default behavior.| 
+|`-P`, `--ftp-port`|`SetOption(libcURL.Opts.FTPPORT, "-")`|TBD| 
+|`--ftp-pret`|`SetOption(libcURL.Opts.FTP_USE_PRET, True)`|TBD| 
+|`--ftp-skip-pasv-ip`|`SetOption(libcURL.Opts.FTP_SKIP_PASV_IP, True)`|TBD| 
+|`--ftp-ssl-ccc-mode`, `--ftp-ssl-ccc`|`SetOption(libcURL.Opts.FTP_SSL_CCC, 2)`|TBD| 
+|`--ftp-ssl-control`|EasyHandle.ConnectionType|TBD| 
 |`-G`, `--get`|cURLManager.SetRequestMethod|TBD| 
 |`-g, --globoff`|N/A|Application-defined behavior.| 
-|`--happy-eyeballs-timeout-ms`|TBD|TBD| 
-|`--haproxy-protocol`|TBD|TBD| 
+|`--happy-eyeballs-timeout-ms`|`SetOption(libcURL.Opts.HAPPY_EYEBALLS_TIMEOUT_MS, 300)`|TBD| 
+|`--haproxy-protocol`|`SetOption(libcURL.Opts.HAPROXYPROTOCOL, True)`|TBD| 
 |`-I`, `--head`|cURLClient.Head|TBD| 
 |`-H`, `--header`|cURLManager.RequestHeaders|TBD| 
 |`-h`, `--help`|N/A|Application-defined behavior.| 
-|`--hostpubmd5`|TBD|TBD| 
-|`--hsts`|TBD|TBD| 
+|`--hostpubmd5`|`SetOption(libcURL.Opts.SSH_HOST_PUBLIC_KEY_MD5, theHash)`|TBD| 
+|`--hsts`|N/A|Application-defined behavior.| 
 |`--http0.9`, `-0`, `--http1.0`, `--http1.1`, `--http2-prior-knowledge`, `--http2`, `--http3`|HTTPVersion|TBD| 
 |`--ignore-content-length`|N/A|Application-defined behavior.| 
 |`-i`, `--include`|`SetOption(libcURL.Opts.HEADER, True)`|TBD| 
