@@ -7,14 +7,14 @@
 ```
 
 ## Parameters
-### `GetElement(Assigns String)`
+### `StringValue(Assigns String)`
 |Name|Type|Comment|
 |----|----|-------|
 |FromString|`String`|The URL string to parse.|
 
 
 ## Return value
-### `GetElement() As String`
+### `StringValue() As String`
 The URL string.
 
 
