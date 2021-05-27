@@ -20,7 +20,7 @@ Protected Enum SSLVersion
 ```
 
 ## Remarks
-Used in the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class to control the use of SSL/TLS.
+Used in the [EasyHandle class](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLVersion) to control the use of SSL/TLS.
 
 ### SSLVersion enum members
 
