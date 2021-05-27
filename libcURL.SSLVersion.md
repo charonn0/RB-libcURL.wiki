@@ -1,12 +1,12 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).SSLVersion
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum SSLVersion
   Default
   TLSv1
-  SSLv2
-  SSLv3
+  //SSLv2
+  //SSLv3
   TLSv1_0
   TLSv1_1
   TLSv1_2
