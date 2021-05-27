@@ -161,7 +161,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--ssl-allow-beast`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_ALLOW_BEAST)`|
 |`--ssl-auto-client-cert`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_AUTO_CLIENT_CERT)`|
 |`--ssl-no-revoke`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_NO_REVOKE)`|
-|`--ssl-reqd`, `--ssl`, `-2`, `--sslv2`, `-3`, `--sslv3`, `--ftp-ssl-control`|[EasyHandle.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)|
+|`--ssl-reqd`, `--ssl`, `--ftp-ssl-control`|[EasyHandle.ConnectionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionType)|
 |`--ssl-revoke-best-effort`|`SetOption(libcURL.Opts.SSL_OPTIONS, libcURL.EasyHandle.CURLSSLOPT_REVOKE_BEST_EFFORT)`|
 |`--stderr`|N/A| 
 |`--styled-output`|N/A| 
@@ -176,7 +176,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--tlsauthtype`|`SetOption(libcURL.Opts.TLSAUTH_TYPE, "SRP")`|
 |`--tlspassword`|`SetOption(libcURL.Opts.TLSAUTH_PASSWORD, "seekrit")`|
 |`--tlsuser`|`SetOption(libcURL.Opts.TLSAUTH_USERNAME, "bob")`|
-|`--tlsv1.0`, `--tlsv1.1`, `--tlsv1.2`, `--tlsv1.3`, `-1`, `--tlsv1`, `--tls-max`|[EasyHandle.SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLVersion)|
+|`--tlsv1.0`, `--tlsv1.1`, `--tlsv1.2`, `--tlsv1.3`, `-1`, `--tlsv1`, `--tls-max`, `-2`, `--sslv2`, `-3`, `--sslv3`|[EasyHandle.SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLVersion)|
 |`--tr-encoding`|`SetOption(libcURL.Opts.TRANSFER_ENCODING, True)`|
 |`--trace-ascii`, `--trace-time`, `--trace`|N/A| 
 |`--unix-socket`|`SetOption(libcURL.Opts.UNIX_SOCKET_PATH, "/tmp/nginx.sock")`|
