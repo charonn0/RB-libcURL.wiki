@@ -41,8 +41,8 @@ The cookie engine can optionally load and store cookies in a text file (Netscape
 * [Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie).[GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
+* [EasyHandle.CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
+* [cURLManager.SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetCookie)
+* [cURLManager.GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetCookie)
 * [HTTP Cookie specification](http://curl.haxx.se/rfc/cookie_spec.html) in the libcURL documentation.
 * [HTTP Cookies Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example)
