@@ -27,6 +27,8 @@
 
 1. `Operator_Convert() As PRIMITIVE` is forbidden. "PRIMITIVE" means any type that is not a class, array, structure, or enum.
 
+1. `Operator_Lookup()` is forbidden. 
+
 1. Use standard RB/Xojo capitalization and formatting. Select a block of code in the IDE, right click on it, and then choose "Standardize format".
 
 1. The loop variable in a `For` loop should be declared within the `For` statement unless the variable should exist outside of the loop's scope. 
