@@ -14,5 +14,5 @@
 Adds or updates the named request header. Headers will persist until removed or reset.
 
 ## See also
-* [RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).[RemoveHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.RemoveHeader)
+* [RequestHeaderEngine.RemoveHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.RemoveHeader)
 
