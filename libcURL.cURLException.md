@@ -1,8 +1,8 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).curlException
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLException
 
 ## Class Declaration
 ```vbnet
- Protected Class libcURL.curlException
+ Protected Class libcURL.cURLException
  Inherits RuntimeException
 ```
 
