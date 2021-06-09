@@ -26,6 +26,6 @@ Returns true if the operation succeeded; if it returns false then check EasyHand
 ## Remarks
 Sets a cookie for the cookie engine to use. If a cookie with the same name and domain already exists it will be updated. If no domain is specified then the cookie will be sent with all transfers and cannot be modified by a server-set cookie; always specify a domain if more than one server will be contacted.
 
-When setting a raw cookie string, you may pass either Netscape cookie jar lines or HTTP `Set-Cookie` header lines. (See: [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).[StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.StringValue) for details.)
+When setting a raw cookie string, you may pass either Netscape cookie jar lines or HTTP `Set-Cookie` header lines. (See: [CookieEngine.StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.StringValue) for details.)
 
 If no expiration date is specified then the cookie will be a "session" cookie.
