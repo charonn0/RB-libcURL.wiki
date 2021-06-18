@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).Operator_Compare
 
 ## Method Signature
-```vbnet
+```xojo
  Function Operator_Compare(OtherMulti As MultiHandle) As Integer
 ```
 

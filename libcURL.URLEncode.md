@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLEncode
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function URLEncode(Data As String, Optional EasyItem As libcURL.EasyHandle) As String
 ```
 ## Parameters

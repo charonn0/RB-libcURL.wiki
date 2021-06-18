@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLException
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class libcURL.cURLException
  Inherits RuntimeException
 ```

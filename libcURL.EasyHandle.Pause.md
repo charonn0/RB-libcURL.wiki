@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Pause
 
 ## Method Signature
-```vbnet
+```xojo
  Function Pause(Mask As Integer = CURLPAUSE_ALL) As Boolean
 ```
 ## Parameters

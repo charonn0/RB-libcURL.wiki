@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ParseDate
 
 ## Method Signatures
-```vbnet
+```xojo
  Protected Function ParseDate(RawDate As String, ByRef Parsed As Date) As Boolean
  Protected Function ParseDate(DateItem As Date) As String
 ```

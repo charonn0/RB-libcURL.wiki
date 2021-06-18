@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).EasyHandle
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class EasyHandle
  Inherits libcURL.cURLHandle
 ```
@@ -16,7 +16,7 @@ Create a new instance, then use the [`SetOption`](https://github.com/charonn0/RB
 
 For example, this snippet enables [automatic gzip decompression of HTTP](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html):
 
-```vbnet
+```xojo
 Dim cURL As New libcURL.EasyHandle
 If Not cURL.SetOption(libcURL.Opts.ACCEPT_ENCODING, "gzip") Then
     MsgBox("cURL error: " + Str(cURL.LastError))
@@ -34,7 +34,7 @@ The `DownloadStream` and/or `UploadStream` properties supersede the `DataAvailab
 ## Example
 This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) downloads a URL directly into a file on the user's desktop: 
 
-```vbnet
+```xojo
   Dim c As New libcURL.EasyHandle
   Dim f As FolderItem = SpecialFolder.Desktop.Child("index.html")
   Dim bs As BinaryStream = BinaryStream.Create(f, True)

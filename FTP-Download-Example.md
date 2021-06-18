@@ -2,7 +2,7 @@
 
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) FTP download on the calling thread.
 
-```vbnet
+```xojo
 Dim c As New cURLClient
 c.Username = "username"
 c.Password = "seekrit"
@@ -18,7 +18,7 @@ outputstream.Close()
 
 This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class to download all zip files in the remote directory:
 
-```vbnet
+```xojo
   Dim outputdir As FolderItem = SelectFolder()
   Dim w As New libcURL.Protocols.FTPWildCard
   w.LocalRoot = outputdir

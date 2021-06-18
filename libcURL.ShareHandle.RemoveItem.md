@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).RemoveItem
 
 ## Method Signature
-```vbnet
+```xojo
  Function RemoveItem(Item As EasyHandle) As Boolean
 ```
 

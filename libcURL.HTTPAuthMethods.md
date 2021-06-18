@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).HTTPAuthMethods
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class HTTPAuthMethods
 ```
 
@@ -10,7 +10,7 @@ This class represents a bitmask of available or permitted HTTP and proxy authent
 
 This class cannot be instantiated using the `New` keyword. You must assign an integer or [CURLAUTH](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CURLAUTH) value to a reference to create a new instance:
 
-```vbnet
+```xojo
   Dim auth As libcURL.HTTPAuthMethods = 0
 ```
 

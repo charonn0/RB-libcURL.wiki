@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Operator_Compare
 
 ## Method Signature
-```vbnet
+```xojo
  Function Operator_Compare(OtherURL As libcURL.URLParser) As Integer
  Function Operator_Compare(OtherURL As String) As Integer
 ```

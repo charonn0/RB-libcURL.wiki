@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).HTTPAuthenticationMethod
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim HTTPAuthenticationMethod As libcURL.HTTPAuthMethods
 ```
 

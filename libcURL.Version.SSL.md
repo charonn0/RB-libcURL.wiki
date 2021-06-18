@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).SSL
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim SSL As Boolean
 ```
 

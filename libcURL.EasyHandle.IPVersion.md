@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).IPVersion
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim IPVersion As libcURL.IPVersion
 ```
 

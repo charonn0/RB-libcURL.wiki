@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlOpen
 
 ## Method Signature
-```vbnet
+```xojo
  Private Function curlOpen(SocketType As Integer, Socket As Ptr) As Integer
 ```
 

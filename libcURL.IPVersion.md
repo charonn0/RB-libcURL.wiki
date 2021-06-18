@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IPVersion
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum IPVersion
   Whatever=0
   V4=1

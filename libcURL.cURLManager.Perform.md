@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).Perform
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
  Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean
 ```

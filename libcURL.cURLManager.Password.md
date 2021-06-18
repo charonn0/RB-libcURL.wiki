@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).Password
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Password As String
 ```
 ## Remarks

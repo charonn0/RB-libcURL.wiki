@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).Headers
 ## Property Declaration
-```vbnet
+```xojo
  Dim Headers As ListPtr
 ```
 

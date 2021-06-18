@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).IsAvailable
 
 ## Method Signature
-```vbnet
+```xojo
   Shared Function IsAvailable() As Boolean
 ```
 

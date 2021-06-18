@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).WriteCookies
 
 ## Method signature
-```vbnet
+```xojo
  Function WriteCookies(CookieFile As FolderItem) As Boolean
 ```
 

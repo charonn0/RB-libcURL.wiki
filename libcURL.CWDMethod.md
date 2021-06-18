@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CWDMethod
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum CWDMethod
   Multi=1
   None

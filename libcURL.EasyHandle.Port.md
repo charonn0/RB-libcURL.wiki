@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Port
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim Port As Integer
 ```
 

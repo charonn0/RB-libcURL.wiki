@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).AppendArgument
 
 ## Method Signature
-```vbnet
+```xojo
  Sub AppendArgument(Name As String, Value As String)
 ```
 

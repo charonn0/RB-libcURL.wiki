@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[curlException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curlException).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Constructor(ErrantItem As cURLHandle)
 ```
 ## Parameters

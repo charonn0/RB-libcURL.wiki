@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement).FileName
 ## Property Declaration
-```vbnet
+```xojo
  Dim FileName As String
 ```
 

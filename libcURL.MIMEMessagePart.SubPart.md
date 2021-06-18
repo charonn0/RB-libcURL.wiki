@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).SubPart
 ## Property Declaration
-```vbnet
+```xojo
  Dim SubPart As MIMEMessage
 ```
 

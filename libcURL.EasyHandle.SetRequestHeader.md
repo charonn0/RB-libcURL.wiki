@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SetRequestHeader
 
 ## Method Signature
-```vbnet
+```xojo
  Function SetRequestHeader(Optional List As libcURL.ListPtr, Name As String, Value As String) As libcURL.ListPtr
 ```
 
@@ -25,7 +25,7 @@ If `Name` is `""` (empty string) then any previously set headers will be cleared
 If `List` is not specified (and `Name<>""`) then a new `List` is returned.
 
 ## Syntax example
-```vbnet
+```xojo
  Dim curl As New libcURL.EasyHandle
  Dim h As libcURL.ListPtr = curl.SetRequestHeader("First", "Header") ' set header
  h = curl.SetRequestHeader(h, "Second", "Header") ' append header

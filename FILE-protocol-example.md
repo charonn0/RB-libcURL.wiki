@@ -6,7 +6,7 @@ The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI s
 ### Synchronous read
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file read on the calling thread.
 
-```vbnet
+```xojo
   Dim curl As New cURLClient
   Dim file As FolderItem  = SpecialFolder.Desktop.Child("test.txt")
   If curl.Get(file.URLPath) Then
@@ -18,7 +18,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 ### Asynchronous read
 This example performs an asynchronous file read in a console application, and prints the output directly to the screen. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
-```vbnet
+```xojo
   Dim curl As New cURLClient
   Dim file As FolderItem = SpecialFolder.Desktop.Child("test.txt")
   curl.Get(file.URLPath, stdout) ' stdout implements Writeable
@@ -35,7 +35,7 @@ This example performs an asynchronous file read in a console application, and pr
 ### Synchronous write
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file write on the calling thread.
 
-```vbnet  
+```xojo  
   Dim curl As New cURLClient
   Dim file As FolderItem = SpecialFolder.Desktop.Child("test.txt")
   If Not curl.Put(file.URLPath, "Hello, world!") Then
@@ -45,7 +45,7 @@ This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wik
 ### Asynchronous write
 This example performs an asynchronous file write in a console application. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
-```vbnet
+```xojo
   Dim curl As New cURLClient
   Dim file As FolderItem = SpecialFolder.Desktop.Child("test.txt")
   curl.Put(file.URLPath, "Hello, world!")

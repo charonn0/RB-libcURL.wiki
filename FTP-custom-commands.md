@@ -3,7 +3,7 @@ libcURL can be used to send arbitrary FTP command sequences before and/or after 
 
 Commands are formatted as a linked list of strings which will be passed verbatim to the server. Use the [`ListPtr`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr) class to construct the list:
 
-```vbnet
+```xojo
   Dim lst As New libcURL.ListPtr
   Call lst.Append("CWD public_html")
   Call lst.Append("MKD old")
@@ -17,7 +17,7 @@ You then pass the list to [`EasyHandle`](https://github.com/charonn0/RB-libcURL/
 ### FTP delete
 This example deletes a file from a FTP server by sending the `DELE` verb.
 
-```vbnet
+```xojo
   Dim Server As String = "ftp://ftp.example.com/directory/subdirectory/"
   Dim RemoteFile As String = "file.bin"
   Dim curl As New cURLClient
@@ -31,7 +31,7 @@ This example deletes a file from a FTP server by sending the `DELE` verb.
 
 ### FTP rename
 This example renames the remote file by sending the `RNFR` and `RNTO` FTP verbs.
-```vbnet
+```xojo
   Dim Server As String = "ftp://ftp.example.com/directory/subdirectory/"
   Dim RemoteFile As String = "file.bin"
   Dim NewName As String = "file2.bin"

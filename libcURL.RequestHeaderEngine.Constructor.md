@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Sub Constructor(Owner As libcURL.EasyHandle)
 ```
 

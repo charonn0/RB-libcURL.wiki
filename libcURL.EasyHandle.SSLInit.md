@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SSLInit
 
 ## Event Signature
-```vbnet
+```xojo
  Event Function SSLInit(SSLCTX As Ptr) As Integer
 ```
 

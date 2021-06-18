@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).FailOnServerError
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim FailOnServerError As Boolean
 ```
 

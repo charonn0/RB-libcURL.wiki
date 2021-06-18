@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).[LibZ](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ).IsAtLeast
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function IsAtLeast(Major As Integer, Minor As Integer, Patch As Integer) As Boolean
 ```
 
@@ -14,6 +14,6 @@
 
 ## Return value
 Returns `True` if LibZ is available and at least the version specified, otherwise returns False. For example, to check for version 1.2.8:
-```vbnet
+```xojo
  If Not libcURL.Version.LibZ.IsAtLeast(1, 2, 8) Then MsgBox("Minimum version not available.")
 ```

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Digest_IE
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Digest_IE As Boolean
 ```
 

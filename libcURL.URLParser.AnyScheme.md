@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).AnyScheme
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim AnyScheme As Boolean = True
 ```
 

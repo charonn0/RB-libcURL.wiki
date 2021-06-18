@@ -1,7 +1,7 @@
 These examples demonstrate libcurl's basic support for listing, retrieving, and deleting emails on a POP3 server.
 
 ## Retrieve an email
-```vbnet
+```xojo
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
@@ -14,7 +14,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
 ```
 
 ## Retrieve an email's headers only
-```vbnet
+```xojo
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
@@ -28,7 +28,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
 ```
 
 ## List emails in a mailbox
-```vbnet
+```xojo
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
@@ -40,7 +40,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
 ```
 
 ## Delete an email from the server
-```vbnet
+```xojo
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
@@ -53,7 +53,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
 ```
 
 ## POP3 `NOOP` (no-operation)
-```vbnet
+```xojo
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"

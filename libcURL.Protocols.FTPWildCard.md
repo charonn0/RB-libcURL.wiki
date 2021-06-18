@@ -2,7 +2,7 @@
 
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class FTPWildCard
  Inherits libcURL.EasyHandle
 ```
@@ -12,7 +12,7 @@ This class wraps libcURL's built-in FTP WildCard download feature. If libcURL un
 
 Since this class is a subclass of [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle), it can be used anywhere an EasyHandle is [expected](https://en.wikipedia.org/wiki/Liskov_substitution_principle). This means that you can use the [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to conduct WildCard transfers:
 
-```vbnet
+```xojo
   Dim outputdir As FolderItem = SelectFolder()
   Dim w As New libcURL.Protocols.FTPWildCard
   w.LocalRoot = outputdir

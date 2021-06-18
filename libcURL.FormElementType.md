@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormElementType
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum FormElementType
   MemoryBlock
   Stream

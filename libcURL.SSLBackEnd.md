@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).SSLBackEnd
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum SSLBackEnd
   None=0
   OpenSSL=1

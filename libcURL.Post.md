@@ -2,7 +2,7 @@
 
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function Post(FormData As Dictionary, URL As String, TimeOut As Integer, ByRef Headers As InternetHeaders, ByRef StatusCode As Integer, Username As String = "", Password As String = "") As MemoryBlock
 ```
 

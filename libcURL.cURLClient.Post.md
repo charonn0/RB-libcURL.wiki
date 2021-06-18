@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Post
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil) As Boolean

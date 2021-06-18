@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatError
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function FormatError(cURLErrorNumber As Integer, Encoding As TextEncoding = Nil) As String
 ```
 

@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement).Type
 ## Property Declaration
-```vbnet
+```xojo
  Dim Type As FormElementType
 ```
 

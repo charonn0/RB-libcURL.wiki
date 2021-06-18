@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).Close
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Close()
 ```
 ## Remarks

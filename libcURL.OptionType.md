@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).OptionType
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum OptionType
   Number
   Bitmask

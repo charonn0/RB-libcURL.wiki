@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Negotiate
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Negotiate As Boolean
 ```
 

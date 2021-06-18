@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CURLAUTH
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum CURLAUTH
   BASIC
   DIGEST

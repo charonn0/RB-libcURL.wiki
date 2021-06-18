@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).[OptionIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionIterator).CurrentOption
 
 ## Property declaration
-```vbnet
+```xojo
  Dim CurrentOption As libcURL.Opts.OptionInfo
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).CWDMethod
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim CWDMethod As libcURL.CWDMethod
 ```
 

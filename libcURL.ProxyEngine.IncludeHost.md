@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).IncludeHost
 
 ## Method Signature
-```vbnet
+```xojo
  Function IncludeHost(Hostname As String) As Boolean
 ```
 

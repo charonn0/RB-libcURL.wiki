@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement).NextElement
 ## Property Declaration
-```vbnet
+```xojo
  Dim NextElement As MultipartFormElement
 ```
 
@@ -10,7 +10,7 @@ Form elements are stored as a linked list. This property allows you to traverse 
 ## Example
 This example copies all the elements in a form to an array:
 
-```vbnet
+```xojo
   Dim elements() As libcURL.MultipartFormElement
   Dim form As libcURL.MultipartForm ' assume a valid form object
   Dim e As libcURL.MultipartFormElement = form.GetElement(0) ' get the first element

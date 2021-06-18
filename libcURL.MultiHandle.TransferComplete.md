@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).TransferComplete
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub TransferComplete(Easyitem As EasyHandle)
 ```
 

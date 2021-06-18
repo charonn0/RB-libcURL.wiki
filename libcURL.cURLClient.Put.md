@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Put
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean 
  Function Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
  Sub Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil)

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).[OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo).Operator_Compare
 
 ## Method Signature
-```vbnet
+```xojo
  Function Operator_Compare(OtherOpt As libcURL.Opts.OptionInfo) As Integer
 ```
 

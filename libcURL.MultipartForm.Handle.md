@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Handle
 
 ## Method Signature
-```vbnet
+```xojo
  Function Handle() As Integer
 ```
 

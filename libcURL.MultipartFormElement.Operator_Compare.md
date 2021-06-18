@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement).Operator_Compare
 
 ## Method Signature
-```vbnet
+```xojo
  Function Operator_Compare(OtherFormElement As libcURL.MultipartFormElement) As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).Handle
 
 ## Method Signature
-```vbnet
+```xojo
  Function Handle() As Integer
 ```
 

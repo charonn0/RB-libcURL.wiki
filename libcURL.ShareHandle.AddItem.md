@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).AddItem
 
 ## Method Signature
-```vbnet
+```xojo
  Function AddItem(Item As EasyHandle) As Boolean
 ```
 

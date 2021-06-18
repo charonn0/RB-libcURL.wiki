@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).TransferEncoding
 
 ## Enumeration
-```vbnet
+```xojo
 Protected Enum TransferEncoding
   Binary
   SevenBit

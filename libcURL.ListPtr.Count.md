@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Count
 
 ## Method Signature
-```vbnet
+```xojo
  Function Count() As Integer
 ```
 

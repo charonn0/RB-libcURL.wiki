@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).CopyFrom
 
 ## Method Signature
-```vbnet
+```xojo
  Sub CopyFrom(OtherHeaders As libcURL.RequestHeaderEngine)
 ```
 ## Parameters

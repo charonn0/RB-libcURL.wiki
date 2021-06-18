@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MIMEMessagePart
 
 ## Class Declaration
-```vbnet 
+```xojo 
  Protected Class MIMEMessagePart
 ```
 

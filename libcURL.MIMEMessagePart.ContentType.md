@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).ContentType
 ## Property Declaration
-```vbnet
+```xojo
  Dim ContentType As String
 ```
 

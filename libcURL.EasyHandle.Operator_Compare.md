@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Operator_Compare
 
 ## Method Signature
-```vbnet
+```xojo
  Function Operator_Compare(OtherEasy As EasyHandle) As Integer
 ```
 

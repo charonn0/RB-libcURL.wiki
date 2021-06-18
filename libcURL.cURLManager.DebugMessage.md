@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).DebugMessage
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub DebugMessage(MessageType As libcURL.curl_infotype, Data As String)
 ```
 

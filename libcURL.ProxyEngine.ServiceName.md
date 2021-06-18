@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).ServiceName
 ## Property Declaration
-```vbnet
+```xojo
  Dim ServiceName As String
 ```
 

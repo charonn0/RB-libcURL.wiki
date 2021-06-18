@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).InitCallbacks
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Sub InitCallbacks()
 ```
 

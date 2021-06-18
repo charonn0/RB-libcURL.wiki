@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Head
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Head(URL As String) As Boolean
  Sub Head(URL As String)
 ```

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).EnumSSLBackends
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function EnumSSLBackends() As libcURL.SSLBackEnd()
 ```
 

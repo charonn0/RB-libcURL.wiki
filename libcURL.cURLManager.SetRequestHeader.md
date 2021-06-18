@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetRequestHeader([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders))
 
 ## Method Signature
-```vbnet
+```xojo
  Function SetRequestHeader(Name As String, Value As String) As Boolean
 ```
 
@@ -20,7 +20,7 @@ This method has been deprecated in favor of [cURLManager.RequestHeaders](https:/
 Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.
 
 ## Syntax example
-```vbnet
+```xojo
  Dim curl As New cURLClient
  Call curl.SetRequestHeader("X-Example-Header", "Example Value") ' sets a header
  Call curl.SetRequestHeader("Accept", "text/html") ' overrides the default Accept header

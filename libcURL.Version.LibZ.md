@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).LibZ
 
 ## Module declaration
-```vbnet
+```xojo
  Public Module libcURL.Version.LibZ
 ```
 

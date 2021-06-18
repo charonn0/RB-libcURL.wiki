@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).Type
 ## Property Declaration
-```vbnet
+```xojo
  Dim Type As libcURL.ProxyType
 ```
 

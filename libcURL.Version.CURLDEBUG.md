@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).CURLDEBUG
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim CURLDEBUG As Boolean
 ```
 

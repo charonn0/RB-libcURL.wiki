@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Invalidate
 
 ## Method Signature
-```vbnet
+```xojo
  Sub Invalidate()
 ```
 ## Remarks

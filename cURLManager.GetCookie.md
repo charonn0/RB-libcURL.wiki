@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).GetCookie
 
 ## Method Signature
-```vbnet
+```xojo
  Function GetCookie(Name As String, Domain As String) As String
 ```
 

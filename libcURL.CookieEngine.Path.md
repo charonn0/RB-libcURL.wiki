@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Path
 
 ## Method Signature
-```vbnet
+```xojo
  Function Path(Index As Integer) As String
 ```
 ## Parameters

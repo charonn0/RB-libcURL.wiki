@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLHandle
 
 ## Class Declaration
-```vbnet 
+```xojo 
  Protected Class cURLHandle
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).Value
 
 ## Method Signature
-```vbnet
+```xojo
  Function Value(Index As Integer) As String
 ```
 ## Parameters

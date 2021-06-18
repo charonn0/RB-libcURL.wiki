@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MultipartForm
 
 ## Class Declaration
-```vbnet 
+```xojo 
  Protected Class MultipartForm
  Inherits libcURL.cURLHandle
 ```
@@ -14,7 +14,7 @@ Once the MultipartForm is constructed you can pass it to the [EasyHandle.SetForm
 
 e.g.
 
-```vbnet
+```xojo
 Dim frm As New libcURL.MultipartForm
 Call frm.AddElement("username", "Bob")
 Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))

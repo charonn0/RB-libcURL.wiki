@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Flags (Deprecated)
 
 ## Method Signature
-```vbnet
+```xojo
   Function Flags() As Integer
 ```
 

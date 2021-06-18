@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).HeaderReceived
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub HeaderReceived(HeaderLine As String)
 ```
 

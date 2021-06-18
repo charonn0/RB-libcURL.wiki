@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).OptionIterator
 
 ## Class Declaration
-```vbnet
+```xojo
  Protected Class OptionIterator
 ```
 

@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).IsTransferComplete
 ## Method Signature
-```vbnet
+```xojo
  Function IsTransferComplete() As Boolean
 ```
 

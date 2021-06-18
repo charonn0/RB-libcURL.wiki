@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).ExcludeHost
 
 ## Method Signature
-```vbnet
+```xojo
  Function ExcludeHost(Hostname As String) As Boolean
 ```
 

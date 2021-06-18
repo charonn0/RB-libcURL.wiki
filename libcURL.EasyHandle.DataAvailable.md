@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).DataAvailable
 
 ## Event Signature
-```vbnet
+```xojo
  Event Function DataAvailable(NewData As MemoryBlock) As Integer
 ```
 
@@ -21,7 +21,7 @@ You must return the number of bytes that were successfully handled; if the numbe
 ## A neat trick
 
 On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically write downloaded data to. For example:
-```vbnet
+```xojo
 Function DownloadToFile(URL As String, ToFile As FolderItem) As Boolean
   #If TargetWin32 Then
     Return False

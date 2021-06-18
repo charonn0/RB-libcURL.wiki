@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Scheme
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim Scheme As String
 ```
 

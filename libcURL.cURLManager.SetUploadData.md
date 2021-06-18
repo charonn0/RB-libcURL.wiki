@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetUploadData
 
 ## Method Signature
-```vbnet
+```xojo
  Sub SetUploadData(UploadData As MemoryBlock)
 ```
 

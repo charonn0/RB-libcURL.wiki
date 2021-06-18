@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).GetElement
 
 ## Method Signatures
-```vbnet
+```xojo
  Function GetElement(Index As Integer) As libcURL.MultipartFormElement
  Function GetElement(Name As String) As Integer
 ```

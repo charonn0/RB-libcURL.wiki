@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MultipartFormElement
 
 ## Class Declaration
-```vbnet 
+```xojo 
  Protected Class MultipartFormElement
 ```
 

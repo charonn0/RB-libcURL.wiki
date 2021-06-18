@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Constructor
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Constructor()
  Sub Constructor(CopyOpts As libcURL.EasyHandle)
  'Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)

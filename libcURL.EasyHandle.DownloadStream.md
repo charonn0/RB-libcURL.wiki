@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).DownloadStream
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim DownloadStream As Writeable
 ```
 

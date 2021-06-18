@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).SetRequestMethod
 
 ## Method Signature
-```vbnet
+```xojo
  Function SetRequestMethod(RequestMethod As String) As Boolean
 ```
 

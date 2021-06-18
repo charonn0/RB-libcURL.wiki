@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).SetPartContent
 
 ## Method Signature
-```vbnet
+```xojo
  Function SetPartContent(Part As libcURL.URLPart, Contents As String, Flags As Integer) As Boolean
 ```
 

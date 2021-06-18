@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SetFormData
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub SetFormData(FormData As libcURL.MultipartForm)
  Sub SetFormData(FormData() As String)
  Sub SetFormData(FormData As libcURL.MIMEMessage)

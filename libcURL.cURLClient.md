@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).cURLClient
 
 ## Class Declaration
-```vbnet
+```xojo
  Global Class cURLClient
  Inherits libcURL.cURLManager
 ```

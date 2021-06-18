@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Deserialize
 
 ## Method Signatures
-```vbnet
+```xojo
  Shared Function Deserialize(FormData As String) As libcURL.MultipartForm
  Shared Function Deserialize(FormData As Readable) As libcURL.MultipartForm
 ```

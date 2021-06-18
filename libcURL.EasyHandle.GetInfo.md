@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).GetInfo
 
 ## Method Signatures
-```vbnet
+```xojo
  Function GetInfo(InfoType As Integer) As Variant
  Function GetInfo(InfoType As Integer, Buffer As MemoryBlock) As Boolean
 ```

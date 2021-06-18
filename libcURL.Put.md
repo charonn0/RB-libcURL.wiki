@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Put ([Removed](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put))
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function Put(File As FolderItem, URL As String, TimeOut As Integer, ByRef Headers As InternetHeaders, ByRef StatusCode As Integer, Username As String = "", Password As String = "") As MemoryBlock
 ```
 

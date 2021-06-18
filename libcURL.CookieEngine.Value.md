@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Value
 
 ## Method Signatures
-```vbnet
+```xojo
  Function Value(Index As Integer) As String
  Sub Value(Index As Integer, Assigns NewValue As String)
 ```

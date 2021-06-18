@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlRead
 
 ## Method Signature
-```vbnet
+```xojo
  Private Function curlRead(char As Ptr, size As Integer, nmemb As Integer) As Integer
 ```
 

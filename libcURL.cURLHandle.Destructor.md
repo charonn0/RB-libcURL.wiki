@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Destructor
 
 ## Method Signatures
-```vbnet
+```xojo
  Private Sub Destructor()
 ```
 

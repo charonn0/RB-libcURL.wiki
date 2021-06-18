@@ -3,7 +3,7 @@
 Contains curl error number constants.
 
 ## Constants
-```vbnet
+```xojo
        Protected Const ABORTED_BY_CALLBACK = 42
        Protected Const AGAIN = 81
        Protected Const BAD_CONTENT_ENCODING = 61

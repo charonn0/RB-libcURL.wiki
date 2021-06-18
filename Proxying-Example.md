@@ -4,7 +4,7 @@ libcURL supports several proxy [types](https://github.com/charonn0/RB-libcURL/wi
 ## Example
 This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP GET request on the calling thread using a SOCKS5 proxy server.
 
-```vbnet
+```xojo
   Dim curl As New cURLClient
   curl.Proxy.Address = "192.168.1.10" ' setting the address enables proxying
   curl.Proxy.Port = 1081 ' default is 1080

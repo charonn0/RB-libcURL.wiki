@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).PerformOnce
 
 ## Method Signature
-```vbnet
+```xojo
  Function PerformOnce() As Boolean
 ```
 ## Return Value
@@ -17,7 +17,7 @@ Under **no** circumstances should `PerformOnce` be called, directly or indirectl
 ## Example
 This example sets up a transfer using the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class, and then [adds](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddItem) it to an instance of `MultiHandle`. `PerformOnce` is called multiple times by a simple loop that yields between each call. 
 
-```vbnet
+```xojo
   Dim curl As New libcURL.EasyHandle
   curl.URL = "http://www.example.com/"
   Dim output As New MemoryBlock(0)

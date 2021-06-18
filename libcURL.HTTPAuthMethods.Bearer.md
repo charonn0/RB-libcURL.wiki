@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Bearer
 
 ## Property declaration
-```vbnet
+```xojo
  Dim Bearer As Boolean
 ```
 

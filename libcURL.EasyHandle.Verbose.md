@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Verbose
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim Verbose As Boolean
 ```
 ## Remarks

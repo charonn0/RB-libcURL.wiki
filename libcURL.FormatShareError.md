@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatShareError
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function FormatShareError(cURLShareError As Integer, Encoding As TextEncoding = Nil) As String
 ```
 ## Parameters

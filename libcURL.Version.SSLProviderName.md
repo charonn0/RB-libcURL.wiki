@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).SSLProviderName
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Function SSLProviderName() As String
 ```
 ## Return value

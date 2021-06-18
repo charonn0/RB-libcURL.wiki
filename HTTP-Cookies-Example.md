@@ -51,7 +51,7 @@ This table lists the result of several example comparisons, where `True` means t
 ## Examples
 ### Set a cookie
 This example sets a cookie named `foo` with the value `bar` for all domain names matching `.example.com`:
-```vbnet
+```xojo
 Dim curl As New cURLClient
 curl.Cookies.Enabled = True
 Call curl.SetCookie("foo", "bar", ".example.com") ' set a cookie
@@ -62,7 +62,7 @@ End If
 
 ### Read a cookie
 This example gets the value of the cookie named `foo` set by `www.example.com`:
-```vbnet
+```xojo
 Dim curl As New cURLClient
 curl.Cookies.Enabled = True
 If curl.Get("http://www.example.com/") Then
@@ -75,7 +75,7 @@ End If
 
 ### Read multiple cookies
 This example uses [CookieEngine.Lookup](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Lookup) to get the names and values of all the cookies set by `www.example.com`, and stores them in a Dictionary:
-```vbnet
+```xojo
   Dim curl As New cURLClient
   curl.Cookies.Enabled = True
   If Not curl.Get("http://www.example.com/") Then

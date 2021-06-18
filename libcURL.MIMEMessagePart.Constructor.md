@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).Constructor
 
 ## Method Signature
-```vbnet
+```xojo
  Protected Sub Constructor(ItemStruct As Ptr, Owner As libcURL.MIMEMessage)
 ```
 

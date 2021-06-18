@@ -4,7 +4,7 @@ libcURL can be used to enumerate a remote directory over FTP. To do so, use the 
 ## Example
 This example is a console application that prints the name of every file and directory in a remote FTP directory:
 
-```vbnet
+```xojo
 Class App
 Inherits ConsoleApplication
      Event Function Run(args() as String) As Integer

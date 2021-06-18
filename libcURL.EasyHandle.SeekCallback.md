@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SeekCallback
 
 ## Callback Method Signature
-```vbnet 
+```xojo 
  Private Shared Function SeekCallback(Userdata As Integer, Offset As Integer, Origin As Integer) As Integer
 ```
 

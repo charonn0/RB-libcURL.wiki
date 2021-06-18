@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).CA_ListFile
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim CA_ListFile As FolderItem
 ```
 

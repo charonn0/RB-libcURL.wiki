@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SetAuthMethods
 
 ## Method Signature
-```vbnet
+```xojo
  Function SetAuthMethods(NewAuthMask As libcURL.HTTPAuthMethods) As Boolean
 ```
 

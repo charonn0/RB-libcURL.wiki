@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Opts
 
 ## Module declaration
-```vbnet
+```xojo
   Protected Module Opts
 ```
 

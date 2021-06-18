@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SetOption
 
 ## Method Signature
-```vbnet 
+```xojo 
  Function SetOption(OptionNumber As Integer, NewValue As Variant) As Boolean
 ```
 

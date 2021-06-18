@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Operator_Convert
 
 ## Method Signatures
-```vbnet
+```xojo
  Sub Operator_Convert(FromMask As Integer)
  Sub Operator_Convert(FromEnum As libcURL.CURLAUTH)
 ```

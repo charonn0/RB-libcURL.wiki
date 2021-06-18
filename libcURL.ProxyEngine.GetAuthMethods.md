@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).GetAuthMethods
 
 ## Method Signature
-```vbnet
+```xojo
  Function GetAuthMethods() As libcURL.HTTPAuthMethods
 ```
 

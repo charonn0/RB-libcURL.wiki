@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Resume
 ## Method Signature
-```vbnet
+```xojo
  Function Resume(Mask As Integer = CURLPAUSE_CONT) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Fragment
 
 ## Property Declaration
-```vbnet
+```xojo
  Dim Fragment As String
 ```
 

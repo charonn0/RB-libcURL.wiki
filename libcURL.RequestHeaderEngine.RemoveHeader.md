@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).RemoveHeader
 
 ## Method Signature
-```vbnet
+```xojo
  Sub RemoveHeader(Name As String)
 ```
 ## Parameters

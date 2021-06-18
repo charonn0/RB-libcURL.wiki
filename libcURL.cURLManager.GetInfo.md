@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).GetInfo
 
 ## Method Signature
-```vbnet
+```xojo
  Function GetInfo(InfoType As Integer) As Variant
 ```
 

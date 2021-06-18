@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).HasHeader
 
 ## Method Signature
-```vbnet
+```xojo
  Function HasHeader(Name As String) As Boolean
 ```
 ## Parameters

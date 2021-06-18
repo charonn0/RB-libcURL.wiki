@@ -2,7 +2,7 @@ Connection reuse is on by default and will be used if the server and protocol bo
 
 This example retrieves a web page and an image from the same website. If the server supports it then both transfers will use the same connection.
 
-```vbnet
+```xojo
   Dim c As New cURLClient
   Dim page As String
   Dim logo As Picture

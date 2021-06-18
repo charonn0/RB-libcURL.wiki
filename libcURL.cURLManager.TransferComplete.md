@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).TransferComplete
 
 ## Event Signature
-```vbnet
+```xojo
  Event Sub TransferComplete(BytesRead As Integer, BytesWritten As Integer)
 ```
 ## Parameters

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).AddElement
 
 ## Method Signatures
-```vbnet
+```xojo
  Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
  Function AddElement(Name As String, Value As FolderItem, FileName As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
  Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
@@ -56,7 +56,7 @@ You may add custom MIME headers in the message part by specifying the `Additiona
 ## Example
 This example POSTs an HTTP form containing a string part, a file part with additional MIME headers, and a Readable part:
 
-```vbnet
+```xojo
   Dim c As New cURLClient
   Dim form As New libcURL.MIMEMessage(c.EasyItem)
   Call form.AddElement("Username", "Bob")

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).HTTPMultiplexing
 
 ## Property declaration
-```vbnet
+```xojo
  Dim HTTPMultiplexing As Boolean
 ```
 ## Remarks

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).[OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo).IsSet
 
 ## Method Signature
-```vbnet
+```xojo
  Function IsSet(Session As libcURL.EasyHandle) As Boolean
 ```
 

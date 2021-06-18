@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).Count
 
 ## Method Signature
-```vbnet
+```xojo
  Function Count() As Integer
 ```
 
