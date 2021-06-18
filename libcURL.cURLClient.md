@@ -30,6 +30,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.TransferComplete)
 
 ## Methods
+* [Abort](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Abort)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Close)
 * [Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Cookies)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Constructor)
@@ -56,9 +57,12 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 
 ## Properties
 * [EasyItem As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
+* [HTTPAuthenticationMethod As libcURL.HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.HTTPAuthenticationMethod)
+* [HTTPVersion As libcURL.HTTPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.HTTPVersion)
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.IsSSLCertOK)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username)
+* [Yield As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Yield)
 
 ## Examples
 * [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
