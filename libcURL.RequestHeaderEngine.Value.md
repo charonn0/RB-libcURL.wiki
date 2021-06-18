@@ -13,5 +13,7 @@
 The value of the request header at Index. The first header is at Index=0.
 
 ## See also
-* [RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).[Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Name)
+* [RequestHeaderEngine.Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Count)
+* [RequestHeaderEngine.Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Name)
+
 
