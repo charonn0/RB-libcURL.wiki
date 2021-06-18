@@ -10,5 +10,5 @@
 |Name|String|The name of the header to remove.|
 
 ## See also
-* [RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).[SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.SetHeader)
+* [RequestHeaderEngine.SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.SetHeader)
 
