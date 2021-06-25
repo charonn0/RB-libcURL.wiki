@@ -16,4 +16,4 @@ Versions of libcURL before [7.15.2](http://curl.haxx.se/mail/archive-2006-02/008
 Features known to have been introduced after 7.15.2 are protected by calls to [libcURL.Version.IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast); a failed version check will raise a [**cURLException**](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException) with error number `libcURL.Errors.FEATURE_UNAVAILABLE` when the feature is first accessed.
 
 ## See also
-* [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).[IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast)
+* [libcURL.Version.IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast)
