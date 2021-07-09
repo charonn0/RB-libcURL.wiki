@@ -6,4 +6,4 @@
 ```
 
 ## Return value
-An Integer containing the last status code from the most recent transfer. This may or may not be useful depending on the protocol.
+The last status code from the most recent transfer. This may or may not be useful depending on the protocol.
