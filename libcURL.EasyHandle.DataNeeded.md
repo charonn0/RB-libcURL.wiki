@@ -14,7 +14,7 @@
 The number of bytes **actually** copied, or `0` to indicate the end of the stream. You may also return `CURL_READFUNC_ABORT` or `CURL_READFUNC_PAUSE` to abort or pause the transfer, respectively. If you abort or pause the transfer then any data copied to the buffer will be ignored.
 
 ## Remarks
-This event handles the [CURLOPT_READFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_READFUNCTION.html) callback if no [UploadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream) is specified. It is raised by [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback). This event means that the upload stream requires additional data.
+This event handles the [CURLOPT_READFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_READFUNCTION.html) callback if no [UploadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream) is specified. It is raised by [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback). This event means that the upload stream requires additional data.
 
 Fill the `Buffer` with _no more_ than `MaxLength` bytes of data, and return the _actual_ number of bytes provided.
 
@@ -39,7 +39,7 @@ End Function
 Attempting to do this under Win32 will cause libcURL to crash hard.
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[UploadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream)
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlRead)
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback)
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLCallback)
+* [EasyHandle.UploadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream)
+* [EasyHandle.curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlRead)
+* [EasyHandle.ReadCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ReadCallback)
+* [EasyHandle.cURLCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLCallback)
