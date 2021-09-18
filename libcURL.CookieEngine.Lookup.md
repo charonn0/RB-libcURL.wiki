@@ -16,7 +16,7 @@
 The index of the first matching cookie, or `-1` if no cookies match.
 
 ## Remarks
-Locates the index of the first/next cookie matching the `CookieName` and `CookieDomain` parameters. To continue searching from a previous index specify the `StartWith` parameter.
+Locates the index of the first/next cookie matching the `CookieName` and `CookieDomain` parameters. To continue searching from a previous index specify a `StartWith` index that is 1 greater than the previous index.
 
 If `CookieDomain` is the empty string (`""`) then all domains match. If `CookieName` is the empty string then all cookies for `CookieDomain` match. If both are the empty string then all cookies match (i.e. `StartWith` is returned.)
 
