@@ -2,7 +2,7 @@
 libcURL provides an optional cookie management system (the "Cookie Engine") which works much like that in a web browser: automatically collecting cookies when they are received and then sending them back when appropriate. The [CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine) class is the primary means of managing cookies collected by libcURL; you will almost never have cause to manually set cookie headers.
 
 ### Domain name matching
-Handling cookies correctly means understanding how libcurl decides to send a particular cookie to a given server. Just like a web browser, libcurl enforces a **same-origin policy** for cookies. Each cookie is associated with a domain name, its "origin". This domain name might be fully-qualified (e.g. `www.example.com`) or it might omit some or all subdomains (e.g. `.example.com` or `example.com`). A cookie is sent if its origin domain "tail" matches the domain being connected to, for example the server at `www.example.com` would receive cookies for `.example.com` but not `api.example.com`.
+Handling cookies correctly means understanding how libcurl decides to send a particular cookie to a given server. Just like a web browser, libcurl enforces a **same-origin policy** for cookies. Each cookie is associated with a domain name, its "origin". This domain name might be fully-qualified (e.g. `www.example.com`) or it might omit some or all subdomains (e.g. `.example.com` or `example.com`). A cookie is sent if its origin domain "tail" matches the domain being connected to, for example the server at `www.example.com` would receive cookies indexed under `.example.com` but not under `api.example.com`.
 
 This table lists the result of several example comparisons, where `True` means the names match:
 
