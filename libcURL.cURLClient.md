@@ -17,7 +17,7 @@ An instance of `cURLClient` is a self-contained "session". It maintains its own 
 
 The names of these methods are borrowed from HTTP but do not imply HTTP as the protocol (except Post. See also: [`cURLClient.Perform`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Perform)). That being said, HTTP is assumed unless the URL or other options indicate a different protocol. You should always specify the protocol in the URL to avoid confusion.
 
-This class can perform both [synchronous and asynchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) transfers, depending on which version of a method is called: synchronous versions return `True` on success; asynchronous versions do not return a value.
+This class can perform both synchronous and asynchronous transfers, depending on which version of a method is called: synchronous versions return `True` on success; asynchronous versions do not return a value.
 
 Synchronous requests will be performed on the calling thread and will occasionally explicitly [yield to allow other threads to run](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Yield). Asynchronous requests will be performed on the main event loop; in console applications this means you must [pump the event loop manually](https://docs.xojo.com/index.php/ConsoleApplication.DoEvents).
 
