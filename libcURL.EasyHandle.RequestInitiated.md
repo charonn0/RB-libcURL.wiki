@@ -2,7 +2,7 @@
 
 ## Event Signature
 ```xojo
- Event RequestInitiated(RemoteIP As String, LocalIP As String, RemotePort As Integer, LocalPort As Integer) As Boolean
+ Event Function RequestInitiated(RemoteIP As String, LocalIP As String, RemotePort As Integer, LocalPort As Integer) As Boolean
 ```
 
 ## Parameters
