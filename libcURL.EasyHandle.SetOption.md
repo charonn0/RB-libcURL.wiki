@@ -12,7 +12,7 @@
 |NewValue|Variant (see remarks)|The new value for the option|
 
 ## Return value
-If the option was set this method returns `True`. If it returns `False` the option was not set and the curl error number is stored in [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
+If the option was set this method returns `True`. If it returns `False` the option was not set and the curl error number is stored in [EasyHandle.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError).
 
 ## Remarks
 Call this method with a curl option number and a value that is acceptable for that option. `SetOption` does not check that a value is valid for a particular option (except Nil,) however it does enforce type safety of the value and will raise an exception if an unsupported type is passed.
@@ -37,7 +37,7 @@ Setting an option value to an unsupported type will raise a **TypeMismatchExcept
 
 Setting an option that does not allow `NULL` to `Nil` will raise a **NilObjectException**.
 
-Use [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr) to bypass automatic marshaling.
+Use [EasyHandle.SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr) to bypass automatic marshaling.
 
 ## See also
 * [EasyHandle.SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
