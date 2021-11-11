@@ -56,13 +56,11 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 ## Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Constructor)
-* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
 * [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer)
 * [GetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetAuthMethods)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
 * [GetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetOption)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
-* [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
 * [KeepAlive](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.KeepAlive)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Operator_Compare)
@@ -75,13 +73,6 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption)
 * [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
 * [SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
-* [curlDebug](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebug)
-* [curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeader)
-* [curlInitRequest](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlInitRequest)
-* [curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
-* [curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlRead)
-* [curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSeek)
-* [curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlWrite)
 
 ## Properties
 * [AutoDisconnect As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoDisconnect)
@@ -121,6 +112,25 @@ This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchro
 * [UserName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName)
 * [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)
 
+## See also
+* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
+
+***
+
+# Internal API
+The following methods and properties are internal to the EasyHandle and its subclasses. You don't need to worry about these unless you're modifying the EasyHandle class.
+
+## Methods
+* [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
+* [InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)
+* [curlDebug](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlDebug)
+* [curlHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlHeader)
+* [curlInitRequest](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlInitRequest)
+* [curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
+* [curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlRead)
+* [curlSeek](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlSeek)
+* [curlWrite](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlWrite)
+
 ## Shared Properties
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances)
 
@@ -140,6 +150,3 @@ These delegate types cannot be instantiated directly. Rather, these are used to 
 * [cURLIOCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlIOCallback)
 * [cURLProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgressCallback)
 * [cURLSeekCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLSeekCallback)
-
-## See also
-* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
