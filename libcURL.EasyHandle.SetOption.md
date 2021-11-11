@@ -29,7 +29,7 @@ Call this method with a curl option number and a value that is acceptable for th
 * [`MIMEMessage`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage)
 * [`ListPtr`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
 * [`ShareHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle)
-* A Delegate matching [`cURLIOCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLIOCallback), [`cURLDebugCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLDebugCallback), [`cURLSeekCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLSeekCallback), or [`cURLProgressCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLProgressCallback). 
+* A Delegate matching [`cURLIOCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLIOCallback), [`cURLDebugCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLDebugCallback), [`cURLSeekCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLSeekCallback), [`cURLProgressCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLProgressCallback), or [`cURLInitRequestCallback`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.cURLInitRequestCallback)
 
 These datatypes will be automatically marshaled into a `Ptr` before being passed to libcURL.
 
