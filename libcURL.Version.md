@@ -11,11 +11,9 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 ## Methods
 * [IsAtLeast](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsAtLeast)
 * [IsExactly](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsExactly)
+* [IsProtocolAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.IsProtocolAvailable)
 * [Platform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Platform)
 * [Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Protocols)
-* [SSHProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSHProviderName)
-* [SSLProviderName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSLProviderName)
-* [UserAgent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.UserAgent)
 
 ## Properties
 * [ASYNCDNS As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.ASYNCDNS)
@@ -30,9 +28,12 @@ Contains methods, properties, etc. for querying the installed version of libcURL
 * [LARGEFILE As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LARGEFILE)
 * [NTLM As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.NTLM)
 * [SPNEGO As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SPNEGO)
+* [SSHProviderName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSHProviderName)
+* [SSLProviderName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSLProviderName)
 * [SSL As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSL)
 * [SSPI As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.SSPI)
 * [TLS_SRP As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.TLS_SRP)
+* [UserAgent As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.UserAgent)
 
 ## Modules
 * [LibZ](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ)
