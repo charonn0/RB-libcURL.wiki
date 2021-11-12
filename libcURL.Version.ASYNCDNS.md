@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).ASYNCDNS
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).ASYNCDNS ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsFeatureAvailable))
 
 ## Property Declaration
 ```xojo
@@ -6,6 +6,8 @@
 ```
 
 ## Remarks
+Note: This property has been deprecated in favor of [libcURL.IsFeatureAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsFeatureAvailable).
+
 If `True`, libcURL supports asynchronous DNS resolution.
 
 ## See also
