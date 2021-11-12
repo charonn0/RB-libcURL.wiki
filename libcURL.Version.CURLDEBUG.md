@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).CURLDEBUG
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).CURLDEBUG ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsFeatureAvailable))
 
 ## Property Declaration
 ```xojo
@@ -6,6 +6,8 @@
 ```
 
 ## Remarks
+Note: This property has been deprecated in favor of [libcURL.IsFeatureAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsFeatureAvailable).
+
 If `True`, libcURL was built with memory tracking debug capabilities
 
 ## See also
