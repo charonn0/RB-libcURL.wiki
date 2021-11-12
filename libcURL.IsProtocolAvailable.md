@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).IsProtocolAvailable
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IsProtocolAvailable
 
 ## Method Signature
 ```xojo
@@ -17,7 +17,7 @@ Returns `True` if libcURL is available and supports the protocol(s) specified by
 This example checks to see whether libcURL was built with HTTP/1.x, HTTP2, and FTP support:
 
 ```xojo
- Dim available As Boolean = libcURL.Version.IsProtocolAvailable("http", "http2", "ftp")
+ Dim available As Boolean = libcURL.IsProtocolAvailable("http", "http2", "ftp")
 ```
 
 ## See also
