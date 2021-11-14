@@ -17,7 +17,7 @@ Return `True` if the `Filename` matches the `Pattern`.
 ## Remarks
 This event handles the [CURLOPT_FNMATCH_FUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_FNMATCH_FUNCTION.html) callback. 
 
-This event is raised when [`CustomMatch=True`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch). It allows you to provide your own pattern-matching code. 
+This event is raised when `CustomMatch=True`. It allows you to provide your own pattern-matching code. 
 
 ## See also
-* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard).[CustomMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
+* [FTPWildCard.CustomMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
