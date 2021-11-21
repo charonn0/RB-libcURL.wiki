@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```xojo
- Class cURLManager
+ Protected Class cURLManager
 ```
 
 ## Remarks
