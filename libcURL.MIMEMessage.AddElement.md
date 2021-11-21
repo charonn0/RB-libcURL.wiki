@@ -58,7 +58,7 @@ This example POSTs an HTTP form containing a string part, a file part with addit
 
 ```xojo
   Dim c As New cURLClient
-  Dim form As New libcURL.MIMEMessage(c.EasyItem)
+  Dim form As New libcURL.MIMEMessage(c.EasyHandle)
   Call form.AddElement("Username", "Bob")
   
   Dim mimeheaders As New libcURL.ListPtr

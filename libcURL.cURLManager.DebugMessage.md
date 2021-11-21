@@ -15,4 +15,4 @@ This event is raised only if [EasyHandle.Verbose](https://github.com/charonn0/RB
 
 ## See also
 * [EasyHandle.DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugMessage)
-* [cURLClient.EasyItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
+* [cURLClient.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyHandle)
