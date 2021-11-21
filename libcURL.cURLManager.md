@@ -51,6 +51,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 
 ## Properties
 * [EasyHandle As libcURL.EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyHandle)
+* [~~EasyItem As libcURL.EasyHandle~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyItem)
 * [HTTPAuthenticationMethod As libcURL.HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.HTTPAuthenticationMethod)
 * [HTTPVersion As libcURL.HTTPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.HTTPVersion)
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.IsSSLCertOK)
