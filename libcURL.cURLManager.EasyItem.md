@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).EasyItem ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Easy))
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).EasyItem ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.EasyHandle))
 
 ## Property declaration
 ```xojo
