@@ -60,6 +60,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [IPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IPVersion)
 * [MIMEPartType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEPartType)
 * [OptionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.OptionType)
+* [ProxyErrorType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyErrorType)
 * [ProxyType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyType)
 * [SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLVersion)
 * [SSLBackEnd](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLBackEnd)
