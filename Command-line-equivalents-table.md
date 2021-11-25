@@ -27,7 +27,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--crlf`|N/A| 
 |`--crlfile`|`SetOption(libcURL.Opts.CRLFILE, theFile)`|
 |`--curves`|`SetOption(libcURL.Opts.SSL_EC_CURVES, "X25519:P-521")`|
-|`--data-ascii`, `--data-binary`, `--data-raw`, `--data-urlencode`, `-d`, `--data`|Various|Uploaded data can be supplied in a number of ways.| 
+|`--data-ascii`, `--data-binary`, `--data-raw`, `--data-urlencode`, `-d`, `--data`|Not applicable; upload data is provided by you directly.|
 |`--delegation`|TBD|
 |`--disable-eprt`|`SetOption(libcURL.Opts.FTP_USE_EPRT, False)`|
 |`--disable-epsv`|`SetOption(libcURL.Opts.FTP_USE_EPSV, False)`|
