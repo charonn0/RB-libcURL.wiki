@@ -18,4 +18,5 @@ The CWD method controls how libcURL will traverse FTP directory paths.
 |`Single`|Performs a single `CWD` command using the complete path of the directory and then operates on the file normally. This is a middle-ground between the other two methods|
 
 ## See also
+* [EasyHandle.CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CWDMethod)
 * [CURLOPT_FTP_FILEMETHOD in the libcURL documentation](https://curl.haxx.se/libcurl/c/CURLOPT_FTP_FILEMETHOD.html)
