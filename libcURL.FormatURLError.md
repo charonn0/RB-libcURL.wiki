@@ -19,3 +19,4 @@ Pass a libcURL URL parser error number, returns the error message for that error
 ## See also:
 * [`URLParser`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser) 
 * [`curl_url_strerror`](http://curl.haxx.se/libcurl/c/curl_url_strerror.html) in the libcURL documentation.
+* [`curlucode`](https://curl.se/libcurl/c/libcurl-errors.html#CURLUcode) in the libcURL documentation.
