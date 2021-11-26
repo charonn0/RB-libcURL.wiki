@@ -27,7 +27,7 @@ This class provides access to libcurl's URL parser.
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Constructor)
 * [GetPartContent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.GetPartContent)
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
-* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
+* [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.LastError)
 * [Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Operator_Compare)
 * [SetPartContent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.SetPartContent)
 * [StringValue](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.StringValue)
