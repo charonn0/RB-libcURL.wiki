@@ -16,4 +16,4 @@ This event is raised when an `EasyHandle` has completed its transfer (successful
 Be aware that calling any method or setting any property on `Easyitem` will **overwrite** `Easyitem.LastError`, which contains the result code for the transfer.
 
 ## See also
-* [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).[Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
+* [MultiHandle.Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
