@@ -27,7 +27,7 @@ To encode the form using `multipart/form-data`, pass a `MultipartForm` object. Y
 
 To encode the form using `application/x-www-form-urlencoded`, pass an array of URL-encoded `NAME=VALUE` strings comprising HTTP form elements.
 
-Call [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) to clear the form before reusing the `EasyHandle`.
+Call [EasyHandle.ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData) to clear the form before reusing the `EasyHandle`.
 
 ## See also
-* [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)
+* [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)
