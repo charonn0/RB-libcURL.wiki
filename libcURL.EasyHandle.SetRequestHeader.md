@@ -34,4 +34,4 @@ If `List` is not specified (and `Name<>""`) then a new `List` is returned.
 ```
 
 ## See also
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).[SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestHeader)
+* [cURLManager.RequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.RequestHeaders)
