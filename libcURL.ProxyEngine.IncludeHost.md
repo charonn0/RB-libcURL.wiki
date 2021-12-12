@@ -17,5 +17,5 @@ Returns `True` if the operation succeeded.
 Specify the hostname only; i.e. if the URL is `http://www.example.com/foo.txt` then `www.example.com` is the hostname. By default, all requests are proxied; you only need to call this method to undo a call to `ExcludeHost`.
 
 ## See also
-* [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).[ExcludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ExcludeHost)
+* [ProxyEngine.ExcludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ExcludeHost)
 
