@@ -1,6 +1,6 @@
 # Module [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Info
 
-Contains Info number constants for [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo). 
+Contains Info number constants for [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo). 
 
 ## See also
 [curl_easy_getinfo](https://curl.haxx.se/libcurl/c/curl_easy_getinfo.html#AVAILABLE) in the libcurl documentation.
