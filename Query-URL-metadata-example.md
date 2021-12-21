@@ -1,5 +1,5 @@
 ## Remarks
-libcURL can be used to query the remote server for metadata about a resource without actually transferring the resource. A typical example would be using the HTTP `HEAD` request method to determine the size of the resource, but other protocols have comparable features and other kinds of metadata may be available.
+libcURL can be used to query the remote server for metadata about a resource without actually transferring the resource. A typical example would be using the HTTP `HEAD` request method to determine the size of the resource, but other protocols have comparable features and other kinds of metadata may be available. Metadata is also usually available after transferring a resource. 
 
 ## Examples
 This example queries the modification time of a file on a FTP server.
@@ -28,3 +28,7 @@ This example queries the size of a file on a HTTP server.
     MsgBox(libcURL.FormatError(curl.LastError))
   End If
 ```
+
+## See also
+* [cURLClient.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetInfo)
+* [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
