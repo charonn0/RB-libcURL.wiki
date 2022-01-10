@@ -18,5 +18,17 @@ This class iterates over a list of `OptionInfo` objects, either the list of all 
 * [CurrentIndex As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionIterator.CurrentIndex)
 * [CurrentOption As OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionIterator.CurrentOption)
 
+## Example
+This example collects all the options that have been set for an instance of `EasyHandle` into an array of `OptionInfo` objects:
+
+```xojo
+  Dim c As New cURLClient
+  Dim iter As New libcURL.Opts.OptionIterator(c.EasyHandle)
+  Dim opts() As libcURL.Opts.OptionInfo
+  Do
+    opts.Append(iter.CurrentOption)
+  Loop Until Not iter.MoveNext()
+```
+
 ## See also
 * [OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo) class
