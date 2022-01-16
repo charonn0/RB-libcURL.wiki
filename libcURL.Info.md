@@ -5,6 +5,10 @@ Contains Info number constants for [EasyHandle.GetInfo](https://github.com/charo
 ## See also
 [curl_easy_getinfo](https://curl.haxx.se/libcurl/c/curl_easy_getinfo.html#AVAILABLE) in the libcurl documentation.
 
+## Classes
+* [InfoType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType)
+* [InfoTypeIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoTypeIterator)
+
 ## Constants
 ```xojo
        Protected Const APPCONNECT_TIME = 3145761
