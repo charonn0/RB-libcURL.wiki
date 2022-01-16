@@ -14,7 +14,7 @@
 |----|----|-------|
 |Name|String|The name of the message part.|
 |Value|String|The content of the part.|
-|AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
+|AdditionalHeaders|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. Additional MIME headers to include in the part.|
 |Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, FolderItem, String, String, libcURL.ListPtr, libcURL.TransferEncoding)`
@@ -24,7 +24,7 @@
 |Value|FolderItem|The file to encode in the part.|
 |FileName|String|Optional. The file name to use (overrides `Value.Name`)|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.)|
-|AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
+|AdditionalHeaders|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. Additional MIME headers to include in the part.|
 |Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, Readable, Integer, String, String, libcURL.ListPtr, libcURL.TransferEncoding)`
@@ -35,7 +35,7 @@
 |ValueSize|Integer|The total number of bytes to read from `ValueStream`. Pass `0` to read until `ValueStream.EOF`|
 |Filename|String|Optional. If specified then the message part is encoded as a file part.|
 |ContentType|String|Optional. The Content-Type of the file (e.g. `text/html`.) This parameter is ignored if `Filename` is not specified.|
-|AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
+|AdditionalHeaders|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. Additional MIME headers to include in the part.|
 |Encoding|[TransferEncoding](https://github.com/charonn0/RB-libcURL/wiki/libcURL.TransferEncoding)|Optional. How to encode the part (defaults to binary).|
 
 ### `AddElement(String, libcURL.MIMEMessage, libcURL.ListPtr)`
@@ -43,7 +43,7 @@
 |----|----|-------|
 |Name|String|The name of the message part.|
 |Value|MIMEMessage|Another `MIMEMessage` to be used as a sub-part.|
-|AdditionalHeaders|ListPtr|Optional. Additional MIME headers to include in the part.|
+|AdditionalHeaders|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. Additional MIME headers to include in the part.|
 
 ## Return value
 Returns `True` if the operation succeeded. Check `MIMEMessage.LastError` for the error number if this method returns `False`.
