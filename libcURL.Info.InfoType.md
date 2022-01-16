@@ -24,7 +24,6 @@ You may pass an instance of this class directly to `EasyHandle.GetInfo` as the `
 
 ## Properties
 * [BindingAlias As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.BindingAlias)
-* [DefaultValue As Variant](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.DefaultValue)
 * [DocumentationURL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.DocumentationURL)
 * [IsAvailable As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.IsAvailable)
 * [IsDeprecated As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.IsDeprecated)
