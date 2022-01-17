@@ -29,6 +29,7 @@ You may pass an instance of this class directly to `EasyHandle.SetOption` as the
 * [DocumentationURL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.DocumentationURL)
 * [IsAvailable As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsAvailable)
 * [IsDeprecated As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsDeprecated)
+* [IsNullable As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.IsNullable)
 * [LibraryAlias As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.LibraryAlias)
 * [MinimumVersion As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.MinimumVersion)
 * [Name As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo.Name)
