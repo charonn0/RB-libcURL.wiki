@@ -1,0 +1,14 @@
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).HasTransfer
+
+## Method Signature
+```xojo
+ Function HasTransfer(Transfer As EasyHandle) As Boolean
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Transfer|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be checked for membership in this multihandle.|
+
+## Return value
+Returns `True` if the multihandle current owns the specified EasyHandle.
