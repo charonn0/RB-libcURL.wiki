@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).RemoveItem
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).RemoveItem ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveTransfer))
 
 ## Method Signature
 ```xojo
@@ -14,6 +14,8 @@
 Returns `True` if the operation succeeded. Check [ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
 ## Remarks
+This method has been deprecated in favor of [ShareHandle.RemoveTransfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveTransfer). 
+
 Removes the easy handle from the share.
 
 ## See also
