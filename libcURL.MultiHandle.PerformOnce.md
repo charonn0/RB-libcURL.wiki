@@ -25,7 +25,7 @@ This example sets up a transfer using the [EasyHandle](https://github.com/charon
   curl.DownloadStream = outstream
 
   Dim multi As New libcURL.MultiHandle  
-  If Not multi.AddItem(curl) Then
+  If Not multi.AddTransfer(curl) Then
     MsgBox("cURL error: " + libcURL.FormatMultiError(multi.LastError))
   End If
   

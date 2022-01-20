@@ -60,8 +60,8 @@ This example creates two instances of EasyHandle and then adds both of them to a
   b1.Close
   b2.Close
   
-  Call share.RemoveItem(easy1)
-  Call share.RemoveItem(easy2)
+  Call share.RemoveTransfer(easy1)
+  Call share.RemoveTransfer(easy2)
 ```
 
 ## See also

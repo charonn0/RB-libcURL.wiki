@@ -62,8 +62,8 @@ This example creates two instances of EasyHandle and then adds both of them to a
   Dim b2 As New BinaryStream(mb2)
   easy2.DownloadStream = b2
   
-  Call multi.AddItem(easy1)
-  Call multi.AddItem(easy2)
+  Call multi.AddTransfer(easy1)
+  Call multi.AddTransfer(easy2)
   
   Do Until Not multi.PerformOnce()
     App.YieldToNextThread
