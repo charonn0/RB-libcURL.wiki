@@ -11,4 +11,4 @@
 |Transfer|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be checked for membership in this multihandle.|
 
 ## Return value
-Returns `True` if the multihandle current owns the specified EasyHandle.
+Returns `True` if the multihandle currently owns the specified EasyHandle.
