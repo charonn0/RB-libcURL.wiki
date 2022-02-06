@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).SetProxyHeader ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader)
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).SetProxyHeader ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader))
 
 ## Method Signature
 ```xojo
