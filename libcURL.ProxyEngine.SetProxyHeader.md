@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).SetProxyHeader
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).SetProxyHeader ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader)
 
 ## Method Signature
 ```xojo
@@ -15,4 +15,6 @@
 Returns `True` on success.
 
 ## Remarks
+This method has been deprecated in favor of [ProxyEngine.SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader).
+
 Specifies an HTTP header which should be sent to the proxy server instead of the origin server. Subsequent calls to this method will append the header to the previously set headers. Headers will persist from transfer to transfer.

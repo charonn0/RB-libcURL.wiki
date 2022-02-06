@@ -23,7 +23,8 @@ To exclude a specific domain or IP address from proxying call the `ExcludeHost` 
 * [IncludeHost](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.IncludeHost)
 * [IsProxied](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.IsProxied)
 * [SetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetAuthMethods)
-* [SetProxyHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetProxyHeader)
+* [SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader)
+* [~~SetProxyHeader~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetProxyHeader)
 
 ## Properties
 * [Address](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Address)

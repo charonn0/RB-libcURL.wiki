@@ -122,7 +122,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--proxy-cert`|`SetOption(libcURL.Opts.PROXY_SSLCERT, "client.pem")`|
 |`--proxy-ciphers`|`SetOption(libcURL.Opts.PROXY_SSL_CIPHER_LIST, "TLSv1")`|
 |`--proxy-crlfile`|`SetOption(libcURL.Opts.CRLFILE, "/etc/certs/crl.pem")`|
-|`--proxy-header`|[ProxyEngine.SetProxyHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetProxyHeader)|
+|`--proxy-header`|[ProxyEngine.SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader)|
 |`--proxy-insecure`|[ProxyEngine.Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Secure)|
 |`--proxy-key-type`|TBD|
 |`--proxy-key`|TBD|
