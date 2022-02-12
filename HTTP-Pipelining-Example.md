@@ -25,7 +25,7 @@ libcURL can [pipeline](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Multi
   If Not m.AddTransfer(transfer3) Then Raise New libcURL.cURLException(transfer3)
 
   ' enable pipelining
-  m.HTTPPipelining = True
+  m.HTTPPipelining = True ' or HTTPMultiplexing if using HTTP2
   
   ' perform the transfers
   Do Until Not m.PerformOnce()
