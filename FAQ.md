@@ -24,6 +24,7 @@ libcURL waits until the next transfer attempt before reading cookies from a file
 1. **The CookieEngine doesn't see updates to cookies**
 You must call [CookieEngine.Invalidate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Invalidate) to refresh the cookie list whenever cookies might be updated. If you're using the cURLClient class then this is done automatically after each transfer.
 1. **Transfers complete with one of these [curl error codes](https://curl.haxx.se/libcurl/c/libcurl-errors.html)**:
+     * **CURLE_HTTP_RETURNED_ERROR** (22) The server returned an error, such as `404 Not Found`, and [EasyHandle.FailOnServerError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError) is set to `True`.
      * **CURLE_WRITE_ERROR** (23) Downloaded data could not be written. Ensure that either `EasyHandle.DataAvailable` is being handled or that `EasyHandle.DownloadStream` is a valid `Writeable` stream.
      * **CURLE_READ_ERROR** (26) Upload data could not be read. Ensure that either `EasyHandle.DataNeeded` is being handled or that `EasyHandle.UploadStream` is a valid `Readable` stream.
      * **CURLE_ABORTED_BY_CALLBACK** (42) An unhandled exception was raised in a callback, causing the transfer to abort.
