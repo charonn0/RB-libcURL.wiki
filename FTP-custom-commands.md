@@ -11,7 +11,7 @@ Commands are formatted as a linked list of strings which will be passed verbatim
   Call lst.Append("RNTO old/index.html")
 ```
 
-You then pass the list to [`EasyHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[`SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) with option numbers [`libcURL.Opts.QUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_QUOTE.html), [`libcURL.Opts.PREQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_PREQUOTE.html), or [`libcURL.Opts.POSTQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_POSTQUOTE.html).
+You then pass the list to [`EasyHandle.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) with option numbers [`libcURL.Opts.QUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_QUOTE.html), [`libcURL.Opts.PREQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_PREQUOTE.html), or [`libcURL.Opts.POSTQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_POSTQUOTE.html).
 
 ## Examples
 ### FTP delete
