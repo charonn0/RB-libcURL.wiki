@@ -1,5 +1,5 @@
 ## Synchronous
-This example [_synchronously_](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) performs an HTTP HEAD request. 
+This example synchronously performs an HTTP HEAD request. 
 
 ```xojo
   Dim curl As New cURLClient

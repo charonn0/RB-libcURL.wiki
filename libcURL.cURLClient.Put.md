@@ -26,7 +26,7 @@
 
 
 ## Return value
-The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) versions of this method return `True` on success..
+The synchronous versions of this method return `True` on success..
 
 ## Remarks
 Upload the stream represented by `ReadFrom` or the data represented by `Data` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 

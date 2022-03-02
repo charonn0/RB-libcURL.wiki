@@ -4,7 +4,7 @@ The [`file:`](https://en.wikipedia.org/wiki/File_URI_scheme) protocol is a URI s
 # Examples
 ## Reading a file
 ### Synchronous read
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file read on the calling thread.
+This example performs a synchronous file read on the calling thread.
 
 ```xojo
   Dim curl As New cURLClient
@@ -33,7 +33,7 @@ This example performs an asynchronous file read in a console application, and pr
 
 ## Writing a file
 ### Synchronous write
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) file write on the calling thread.
+This example performs a synchronous file write on the calling thread.
 
 ```xojo  
   Dim curl As New cURLClient

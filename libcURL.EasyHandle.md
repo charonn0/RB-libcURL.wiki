@@ -32,7 +32,7 @@ During a transfer, libcURL will communicate through the `EasyHandle` by invoking
 The `DownloadStream` and/or `UploadStream` properties supersede the `DataAvailable` and/or `DataNeeded` events, respectively. If you define a stream you **must** remember to set it back to `Nil` (or overwrite with a new stream reference) when the stream is closed.
 
 ## Example
-This example [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) downloads a URL directly into a file on the user's desktop: 
+This example synchronously downloads a URL directly into a file on the user's desktop: 
 
 ```xojo
   Dim c As New libcURL.EasyHandle

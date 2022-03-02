@@ -11,7 +11,7 @@
 |URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get headers for.|
 
 ## Return value
-The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns `True` on success..
+The synchronous version of this method returns `True` on success..
 
 ## Remarks
 Performs a header-only operation using protocol-appropriate semantics (http `HEAD`, etc.) Once the transfer completes, you may access the headers by calling [cURLClient.GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.GetResponseHeaders).

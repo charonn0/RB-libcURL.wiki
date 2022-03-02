@@ -3,7 +3,7 @@ The [DICT](https://en.wikipedia.org/wiki/DICT) protocol is for requesting the de
 
 ## Examples
 ### Synchronous
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) DICT request on the calling thread for the word "antediluvian":
+This example performs a synchronous DICT request on the calling thread for the word "antediluvian":
 
 ```xojo
   Dim curl As New cURLClient

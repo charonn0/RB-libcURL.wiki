@@ -7,7 +7,7 @@ To POST other kinds of data, for example a JSON payload, [use upload semantics (
 
 # Using a multipart form
 ## Synchronous
-This example sends a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP `POST` request containing a multipart form with two string elements and one file element.
+This example sends a synchronous HTTP `POST` request containing a multipart form with two string elements and one file element.
 
 ```xojo
   Dim curl As New cURLClient

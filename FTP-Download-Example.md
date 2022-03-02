@@ -1,6 +1,6 @@
 ## Single file
 
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) FTP download on the calling thread.
+This example performs a synchronous FTP download on the calling thread.
 
 ```xojo
 Dim c As New cURLClient

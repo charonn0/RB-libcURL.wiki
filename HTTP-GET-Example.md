@@ -4,7 +4,7 @@ HTTP/1.1 GET semantics are the default for all requests made through libcURL. Co
 ## Examples
 
 ### Synchronous
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) HTTP GET request on the calling thread.
+This example performs a synchronous HTTP GET request on the calling thread.
 
 ```xojo
   Dim curl As New cURLClient

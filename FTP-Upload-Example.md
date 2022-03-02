@@ -1,5 +1,5 @@
 ## Upload a single file
-This example performs a [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) FTP upload request on the calling thread.
+This example performs a synchronous FTP upload request on the calling thread.
 
 ```xojo
 Dim curl As New cURLClient
@@ -16,7 +16,7 @@ upload.Close
 ```
 
 ## Upload a directory tree
-This recursive function [synchronously](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) uploads a directory using FTP. Remote sub-directories will be created automatically thanks to the [`libcURL.Opts.FTP_CREATE_MISSING_DIRS`](http://curl.haxx.se/libcurl/c/CURLOPT_FTP_CREATE_MISSING_DIRS.html) option.
+This recursive function synchronously uploads a directory using FTP. Remote sub-directories will be created automatically thanks to the [`libcURL.Opts.FTP_CREATE_MISSING_DIRS`](http://curl.haxx.se/libcurl/c/CURLOPT_FTP_CREATE_MISSING_DIRS.html) option.
 
 ```xojo
 Function FTPUpload(cURL As cURLClient, Directory As FolderItem, FTPURL As String) As Integer

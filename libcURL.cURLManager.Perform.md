@@ -14,7 +14,7 @@
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object.|
 
 ## Return value
-The [synchronous](https://github.com/charonn0/RB-libcURL/wiki/Synchronous-vs.-Asynchronous-methods) version of this method returns `True` on success.
+The synchronous version of this method returns `True` on success.
 
 ## Remarks
 This method initiates a generic request against the specified `URL`. Details such as the request method, headers, etc. must already have been set. Retrieval semantics will be inferred unless the transfer has been configured otherwise. Synchronous transfers are performed on the calling thread; asynchronous transfers run on the event loop/main thread. 
