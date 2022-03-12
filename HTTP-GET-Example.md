@@ -29,7 +29,7 @@ This example performs a synchronous HTTP GET request on the calling thread, and 
 
 
 ### Asynchronous
-This example performs an asynchronous HTTP GET in a console application, and prints the output directly to `stdout`. The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
+This example performs an asynchronous HTTP GET in a console application, and prints the output directly to `stdout`. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
 ```xojo
   Dim curl As New cURLClient
