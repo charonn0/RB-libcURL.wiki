@@ -1,8 +1,8 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).RequestHeaders
 
-## Method signature
+## Property declaration
 ```xojo
- Function RequestHeaders() As libcURL.RequestHeaderEngine
+ Dim RequestHeaders As libcURL.RequestHeaderEngine
 ```
 
 ## Remarks
