@@ -1,8 +1,8 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).LastError
 
-## Method Signature
-```xojo 
- Function LastError() As Integer
+## Property declaration
+```xojo
+ Dim LastError As Integer
 ```
 
 ## Remarks
