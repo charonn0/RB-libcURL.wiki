@@ -1,8 +1,8 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager).Cookies
 
-## Method signature
+## Property declaration
 ```xojo
- Function Cookies() As libcURL.CookieEngine
+ Dim Cookies As libcURL.CookieEngine
 ```
 
 ## Remarks
