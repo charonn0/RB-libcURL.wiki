@@ -17,7 +17,7 @@ Since this class is a subclass of [EasyHandle](https://github.com/charonn0/RB-li
   Dim w As New libcURL.Protocols.FTPWildCard
   w.LocalRoot = outputdir
 
-  Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
+  Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLSession.Constructor(EasyHandle)
 
   If Not c.Get("ftp://ftp.example.com/pub/*.htm*") Then ' use a pattern in the URL
     MsgBox("Error: " + Str(c.LastError))

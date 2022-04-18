@@ -1,13 +1,13 @@
 ## Remarks
 This table lists the various curl command line options and their equivalents in this libcurl binding. Not all command line options have libcurl equivalents, and not all features exposed by libcurl can be expressed in terms of a command line.
 
-Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager.SetOption` methods. For these features the binding equivalent gives a sample call.
+Many features are accessed by calling the `EasyHandle.SetOption` or `cURLSession.SetOption` methods. For these features the binding equivalent gives a sample call.
 
 |Command line option|Binding equivalent|
 |-----------|------------|
 |`--abstract-unix-socket`|`SetOption(libcURL.Opts.ABSTRACT_UNIX_SOCKET, "/tmp/foo.sock")`| | 
 |`--alt-svc`|N/A| 
-|`--anyauth`, `--basic`, `--digest`, `--negotiate`, `--ntlm`, `--ntlm-wb`|[cURLManager.HTTPAuthenticationMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.HTTPAuthenticationMethod)|
+|`--anyauth`, `--basic`, `--digest`, `--negotiate`, `--ntlm`, `--ntlm-wb`|[cURLSession.HTTPAuthenticationMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.HTTPAuthenticationMethod)|
 |`-a`, `--append`|`SetOption(libcURL.Opts.APPEND, True)`|
 |`--aws-sigv4`|`SetOption(libcURL.Opts.AWS_SIGV4, "provider1:provider2")`|
 |`--cacert`, `--capath`|[EasyHandle.CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)|
@@ -58,7 +58,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--ftp-pret`|`SetOption(libcURL.Opts.FTP_USE_PRET, True)`|
 |`--ftp-skip-pasv-ip`|`SetOption(libcURL.Opts.FTP_SKIP_PASV_IP, True)`|
 |`--ftp-ssl-ccc-mode`, `--ftp-ssl-ccc`|`SetOption(libcURL.Opts.FTP_SSL_CCC, 2)`|
-|`-G`, `--get`, `-X`, `--request`|[cURLManager.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.SetRequestMethod)|
+|`-G`, `--get`, `-X`, `--request`|[cURLSession.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetRequestMethod)|
 |`-g, --globoff`|N/A| 
 |`--happy-eyeballs-timeout-ms`|`SetOption(libcURL.Opts.HAPPY_EYEBALLS_TIMEOUT_MS, 300)`|
 |`--haproxy-protocol`|`SetOption(libcURL.Opts.HAPROXYPROTOCOL, True)`|
@@ -184,7 +184,7 @@ Many features are accessed by calling the `EasyHandle.SetOption` or `cURLManager
 |`--url`|[EasyHandle.URL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL), et al.|
 |`-B`, `--use-ascii`|TBD|
 |`-A`, `--user-agent`|[EasyHandle.UserAgent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserAgent)|
-|`-u`, `--user`|[EasyHandle.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName); [cURLManager.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Username); [EasyHandle.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password); [cURLManager.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Password)|
+|`-u`, `--user`|[EasyHandle.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UserName); [cURLSession.Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Username); [EasyHandle.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Password); [cURLSession.Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Password)|
 |`-v`, `--verbose`|[EasyHandle.Verbose](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)|
 |`-V`, `--version`|[libcURL.Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version)|
 |`-w`, `--write-out`|N/A| 

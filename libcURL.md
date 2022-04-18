@@ -11,7 +11,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 
 ## Classes
 
-* [cURLManager](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager)
+* [cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession)
   * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)
   * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)

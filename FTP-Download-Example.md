@@ -23,7 +23,7 @@ This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/
   Dim w As New libcURL.Protocols.FTPWildCard
   w.LocalRoot = outputdir
 
-  Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLManager.Constructor(EasyHandle)
+  Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLSession.Constructor(EasyHandle)
   c.Username = "username"
   c.Password = "seekrit"
   If Not c.Get("ftp://ftp.example.com/bin/*.zip") Then ' use a pattern in the URL

@@ -40,5 +40,5 @@ To exclude a specific domain or IP address from proxying call the `ExcludeHost` 
 
 ## See also
 * [EasyHandle.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
-* [cURLManager.Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLManager.Proxy)
+* [cURLSession.Proxy](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Proxy)
 * [Proxy example](https://github.com/charonn0/RB-libcURL/wiki/Proxying-Example)
