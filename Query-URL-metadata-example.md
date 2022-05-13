@@ -31,4 +31,5 @@ This example queries the size of a file on a HTTP server.
 
 ## See also
 * [cURLClient.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetInfo)
+* [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)
 * [EasyHandle.GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo)
