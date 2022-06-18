@@ -52,6 +52,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.IsSSLCertOK)
 * [IsTransferComplete As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.IsTransferComplete)
 * [LastError As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastError)
+* [LastErrorMessage As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastErrorMessage)
 * [LastStatusCode As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastStatusCode)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Password)
 * [Proxy As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Proxy)
