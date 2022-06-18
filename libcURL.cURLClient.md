@@ -56,6 +56,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [IsSSLCertOK As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.IsSSLCertOK)
 * [IsTransferComplete As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.IsTransferComplete)
 * [LastError As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastError)
+* [LastErrorMessage As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastErrorMessage)
 * [LastStatusCode As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastStatusCode)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Password)
 * [Proxy As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Proxy)
