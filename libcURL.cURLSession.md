@@ -20,6 +20,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [AutoReferer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoReferer) is set to `True`
 * [CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile) is set to [libcURL.Default_CA_File](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Default_CA_File)
 * If zlib is available then HTTP requests will [request compression](http://curl.haxx.se/libcurl/c/CURLOPT_ACCEPT_ENCODING.html).
+* [UseErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseErrorBuffer) is set to `True`.
 
 ## Event Definitions
 * [DebugMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.DebugMessage)
