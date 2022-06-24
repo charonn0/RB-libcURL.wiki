@@ -17,7 +17,7 @@
 A serialized representation of the form.
 
 ### `Serialize(Writeable)`
-If `True` the operation succeeded. Otherwise, check [MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).[LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for details.
+If `True` the operation succeeded. Otherwise, check [MultipartForm.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for details.
 
 ## Remarks
 Serializes the form structure into a multipart/form-data string. The serialized form may be used with other HTTP libraries, including the built-in HTTPSocket. Serialization can be a slow operation, so it should be done sparingly.
