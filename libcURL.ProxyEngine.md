@@ -14,7 +14,7 @@ Generally, you should not create your own instances of this class. Instead use t
 
 Set (at least) the proxy `Address` property to enable proxying; set the `Address` to the empty string (`""`) to disable. Once enabled, all subsequent requests will be sent through the proxy. 
 
-To exclude a specific domain or IP address from proxying call the `ExcludeHost` method. To stop excluding a host call the `IncludeHost` method. To determine whether requests to a particular will be proxied call the `IsProxied` method.
+To exclude a specific domain or IP address from proxying call the `ExcludeHost` method. To stop excluding a host call the `IncludeHost` method. To determine whether requests to a particular host will be proxied call the `IsProxied` method.
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Constructor)
