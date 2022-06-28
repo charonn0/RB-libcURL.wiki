@@ -37,7 +37,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetCookie)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetInfo)
-* [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetResponseHeaders)
+* [~~GetResponseHeaders~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetResponseHeaders)
 * [Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Perform)
 * [Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)
@@ -61,6 +61,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Password)
 * [Proxy As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Proxy)
 * [RequestHeaders As libcURL.RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.RequestHeaders)
+* [ResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Username)
 * [Yield As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Yield)
 
