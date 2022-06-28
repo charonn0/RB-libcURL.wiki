@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Owner|EasyHandle|The EasyHandle whose proxy settings are to be manipulated|
+|Owner|EasyHandle|The EasyHandle which owns the header.|
 |Header|curl_header|The header struct.|
 
 ## Remarks
