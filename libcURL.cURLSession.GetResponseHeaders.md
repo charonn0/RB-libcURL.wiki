@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetResponseHeaders
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetResponseHeaders ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders))
 
 ## Method Signature
 ```xojo
@@ -6,4 +6,6 @@
 ```
 
 ## Return value
+Note: This method has been deprecated in favor of [cURLSession.ResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders).
+
 An [InternetHeaders](http://docs.xojo.com/InternetHeaders) object containing the headers from the most recent transfer, or `Nil` if no headers were received.
