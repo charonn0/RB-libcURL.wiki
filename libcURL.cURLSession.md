@@ -35,7 +35,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetCookie)
 * [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData)
 * [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetInfo)
-* [GetResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetResponseHeaders)
+* [~~GetResponseHeaders~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetResponseHeaders)
 * [~~GetStatusCode~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetStatusCode)
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Perform)
 * [Reset](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Reset)
@@ -58,6 +58,7 @@ The EasyHandle is configured with options that are not the defaults for EasyHand
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Password)
 * [Proxy As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Proxy)
 * [RequestHeaders As libcURL.RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.RequestHeaders)
+* [ResponseHeaders As libcURL.ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Username)
 * [Yield As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Yield)
 
