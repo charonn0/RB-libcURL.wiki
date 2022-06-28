@@ -5,7 +5,7 @@ This example synchronously performs an HTTP HEAD request.
   Dim curl As New cURLClient
   Dim headers As InternetHeaders
   If curl.Head("http://www.example.com/") Then
-    headers = curl.GetResponseHeaders
+    headers = curl.ResponseHeaders
   End If
 ```
 
@@ -18,5 +18,5 @@ This example asynchronously performs an HTTP HEAD request.
   Do
     App.DoEvents() ' async transfers require an event loop!
   Loop Until curl.IsTransferComplete
-  headers = curl.GetResponseHeaders
+  headers = curl.ResponseHeaders
 ```
