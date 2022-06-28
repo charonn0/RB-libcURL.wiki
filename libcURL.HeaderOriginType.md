@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CWDMethod
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).HeaderOriginType
 
 ## Enumeration
 ```xojo
