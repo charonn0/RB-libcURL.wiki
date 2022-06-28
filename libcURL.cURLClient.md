@@ -61,7 +61,7 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Password)
 * [Proxy As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Proxy)
 * [RequestHeaders As libcURL.RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.RequestHeaders)
-* [ResponseHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders)
+* [ResponseHeaders As libcURL.ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders)
 * [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Username)
 * [Yield As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Yield)
 
