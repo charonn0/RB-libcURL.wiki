@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Name|String|Optional. The name of the header to get.|
+|Name|String|The name of the header to get.|
 |Index|Integer|Optional. There may be more than one header of the same name for a given transfer. This parameter specifies the index of the named header, 0 or higher.|
 |Origin|[HeaderOriginType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HeaderOriginType)|Optional. The origin type of the header to get.|
 |RequestIndex|Integer|Optional. The request index of the header to get.|
