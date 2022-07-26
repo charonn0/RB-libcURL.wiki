@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).LastStatusCode
 
-## Method Signature
+## Property declaration
 ```xojo
  Dim LastStatusCode As Integer
 ```
