@@ -6,7 +6,7 @@
 ```
 
 ## Return value
-An InternetHeaders object
+An [InternetHeaders](https://documentation.xojo.com/versions/2022r2/api/networking/internetheaders.html#internetheaders) object.
 
 ## Remarks
-Converts the headers into an InternetHeaders object.
+Converts the headers into an `InternetHeaders` object.
