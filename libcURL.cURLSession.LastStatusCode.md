@@ -5,5 +5,5 @@
  Dim LastStatusCode As Integer
 ```
 
-## Return value
+## Remarks
 The last status code from the most recent transfer. This may or may not be useful depending on the protocol.
