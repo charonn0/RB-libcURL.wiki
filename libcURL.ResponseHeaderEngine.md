@@ -6,7 +6,13 @@
 ```
 
 ## Remarks
-This class presents an interface to libcURL's response headers API (the "response header engine"). Each instance of `EasyHandle` has its own proxy engine. Use this class to query the response headers from the most recent transfer. 
+This class presents an interface to libcURL's response headers API (the "response header engine"). Each instance of `EasyHandle` has its own response header engine. Use this class to query the response headers from the most recent transfer. 
+
+A given header name may be used more than once. If more than one instance of a name is present then you may refer to them individually by specifying their index when querying the request headers. You can determine how many headers are using a name by passing the name to the `Count()` method.
+
+Response headers may originate from several different stages in an HTTP(S) operation depending on circumstances such as proxying, HTTP version, redirection, etc. When querying the request headers you may restrict the query only to headers of a certain origin by specifying a member of the [HeaderOriginType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HeaderOriginType) enumeration.
+
+A single transfer might consist of a series of HTTP requests, for example redirects or multi-stage authentication. You can specify the request index when querying the request headers. `0` being the first request, `1` being the next, and so on. `-1` refers to the most recent request in the series.
 
 Generally, you should not create your own instances of this class. Instead use the [ResponseHeaderEngine reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ResponseHeaderEngine) belonging to the EasyHandle whose response headers you want to query.
 
