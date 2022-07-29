@@ -14,3 +14,7 @@
 
 ## Remarks
 Returns True if at least one header exists which matches all of the parameters. If a parameter is unspecified then all headers match it.
+
+Response headers may originate from several different stages in an HTTP(S) operation depending on circumstances such as proxying, HTTP version, redirection, etc. The `Origin` parameter restricts the query to headers originating only during a particular stage.
+
+A single transfer might consist of a series of HTTP requests, for example redirects or multi-stage authentication. The `RequestIndex` parameter lets you specify which request you want. `0` being the first request, `1` being the next, and so on. `-1` refers to the most recent request in the series. 
