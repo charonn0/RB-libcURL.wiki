@@ -8,7 +8,7 @@ Protected Enum HeaderOriginType
   Connect=4
   Intermediate_1XX=8
   Pseudo=16
-  Any=31
+  Any=15
 ```
 
 ## Remarks
