@@ -24,6 +24,7 @@ Generally, you should not create your own instances of this class. Instead use t
 * [HasHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine.HasHeader)
 * [Operator_Convert](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine.Operator_Convert)
 * [Owner](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine.Owner)
+* [RequestCount](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine.RequestCount)
 
 ## See also
 * [ResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader) class
