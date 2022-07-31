@@ -16,6 +16,18 @@ A single transfer might consist of a series of HTTP requests, for example redire
 
 Generally, you should not create your own instances of this class. Instead use the [ResponseHeaderEngine reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ResponseHeaderEngine) belonging to the EasyHandle whose response headers you want to query.
 
+## Example
+```xojo
+  Dim c As New cURLClient
+  If c.Get("https://www.google.co.nz/") Then
+    ' get single header
+    Dim header As libcURL.ResponseHeader = c.ResponseHeaders.GetHeader("Content-Type") 
+
+    ' get multiple headers
+    Dim headers() As libcURL.ResponseHeader = c.ResponseHeaders.GetHeaders("", libcURL.HeaderOriginType.Header)
+  End If
+```
+
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine.Constructor)
 * [Count](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine.Count)
