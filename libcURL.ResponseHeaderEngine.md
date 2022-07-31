@@ -18,14 +18,14 @@ Generally, you should not create your own instances of this class. Instead use t
 
 ## Example
 ```xojo
-  Dim c As New cURLClient
-  If c.Get("https://www.google.co.nz/") Then
-    ' get single header
-    Dim header As libcURL.ResponseHeader = c.ResponseHeaders.GetHeader("Content-Type") 
+ Dim c As New cURLClient
+ If c.Get("https://www.google.co.nz/") Then
+   ' get single header
+   Dim header As libcURL.ResponseHeader = c.ResponseHeaders.GetHeader("Content-Type") 
 
-    ' get multiple headers
-    Dim headers() As libcURL.ResponseHeader = c.ResponseHeaders.GetHeaders("", libcURL.HeaderOriginType.Header)
-  End If
+   ' get multiple headers
+   Dim headers() As libcURL.ResponseHeader = c.ResponseHeaders.GetHeaders("", libcURL.HeaderOriginType.Header)
+ End If
 ```
 
 ## Methods
