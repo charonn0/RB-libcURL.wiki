@@ -27,6 +27,8 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods)
 * [ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine)
 * [RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine)
+* [ResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader)
+* [ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine)
 
 ## Methods
 
