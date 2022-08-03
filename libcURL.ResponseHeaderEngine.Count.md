@@ -16,7 +16,7 @@
 The number of headers that match the parameters.
 
 ## Remarks
-Counts the number of response headers that match all of the parameters. If a parameter is unspecified then all headers match it. Hence, with no parameters specified this method counts the total number of all response headers.
+Counts the number of response headers that match all of the parameters. If a parameter is unspecified then all headers match it. Hence, with no parameters specified this method counts the total number of response headers for the specified `RequestIndex`.
 
 Response headers may originate from several different stages in an HTTP(S) operation depending on circumstances such as proxying, HTTP version, redirection, etc. The `Origin` parameter restricts the count to headers originating only during a particular stage.
 
