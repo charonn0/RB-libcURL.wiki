@@ -10,7 +10,7 @@
 |----|----|-------|
 |Name|String|Optional. The name of the headers to count instances of.|
 |Origin|[HeaderOriginType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HeaderOriginType)|Optional. The origin type of the headers to count instances of.|
-|RequestIndex|Integer|Optional. The request index to count the headers of.|
+|RequestIndex|Integer|Optional. The request index to count the headers of. By default, only the final request's headers are counted.|
 
 ## Return value
 The number of headers that match the parameters.
