@@ -17,3 +17,7 @@ Return `True` to **abort** the transfer.
 
 ## Remarks
 This event may be raised at a varying but frequent interval.
+
+
+## See also
+* [EasyHandle.UseProgressEvent](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseProgressEvent)
