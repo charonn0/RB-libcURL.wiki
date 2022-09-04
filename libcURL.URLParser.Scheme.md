@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Gets and sets the scheme (`http:`, `ftp:`, etc.) of the URL.
+Gets and sets the scheme (the part before `://`) of the URL.
