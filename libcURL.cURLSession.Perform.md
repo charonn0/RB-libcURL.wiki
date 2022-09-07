@@ -3,13 +3,15 @@
 ## Method Signatures
 ```xojo
  Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
+ Sub Perform(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable)
  Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean
+ Function Perform(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable) As Boolean
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate upon.|
+|URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate upon. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
 |ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)| Uploaded data (if any) will be [read](http://docs.xojo.com/index.php/Readable.Read) from this object.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object.|
 
