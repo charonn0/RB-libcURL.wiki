@@ -3,12 +3,14 @@
 ## Method Signatures
 ```xojo
  Function Get(URL As String, WriteTo As Writeable = Nil) As Boolean
+ Function Get(URL As libcURL.URLParser, WriteTo As Writeable = Nil) As Boolean
  Sub Get(URL As String, WriteTo As Writeable = Nil)
+ Sub Get(URL As libcURL.URLParser, WriteTo As Writeable = Nil)
 ```
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get.|
+|URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
 ## Return value
