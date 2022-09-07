@@ -3,12 +3,14 @@
 ## Method Signatures
 ```xojo
  Function Head(URL As String) As Boolean
+ Function Head(URL As libcURL.URLParser) As Boolean
  Sub Head(URL As String)
+ Sub Head(URL As libcURL.URLParser)
 ```
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get headers for.|
+|URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get headers for. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
 
 ## Return value
 The synchronous version of this method returns `True` on success..
