@@ -4,15 +4,19 @@
 ```xojo
  Function Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean 
  Function Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
+ Function Put(URL As libcURL.URLParser, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean
+ Function Put(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
  Sub Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil)
  Sub Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil)
+ Sub Put(URL As libcURL.URLParser, Data As MemoryBlock, WriteTo As Writeable = Nil)
+ Sub Put(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable = Nil)
 ```
 
 ## Parameters
 ### `Put(String, MemoryBlock, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put.|
+|URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
@@ -20,7 +24,7 @@
 ### `Put(String, Readable, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|URL|`String`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put.|
+|URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
 |ReadFrom|[`Readable`](http://docs.xojo.com/index.php/Readable)| Uploaded data will be [read](http://docs.xojo.com/index.php/Readable.Read) from this object.|
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
