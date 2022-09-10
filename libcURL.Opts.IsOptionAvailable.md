@@ -14,7 +14,7 @@
 ### `IsOptionAvailable(String)`
 |Name|Type|Comment|
 |----|----|-------|
-|OptionName|String|The name or alias of option number to check.|
+|OptionName|String|The name or alias of the option number to check.|
 
 
 ## Return value
