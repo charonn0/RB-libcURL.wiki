@@ -32,7 +32,7 @@ You may pass an instance of this class directly to `EasyHandle.GetInfo` as the `
 * [Name As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.Name)
 * [Number As Int32](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.Number)
 * [Replacement As InfoType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.Replacement)
-* [Type As OptionType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.Type)
+* [Type As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType.Type)
 
 ## See also
 * [InfoTypeIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoTypeIterator) class
