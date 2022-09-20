@@ -118,7 +118,7 @@ This example synchronously downloads a URL directly into a file on the user's de
 ***
 
 # Internal API
-The following methods and properties are internal to the EasyHandle and its subclasses. You don't need to worry about these unless you're modifying the EasyHandle class.
+The following methods and properties are internal to the EasyHandle and its subclasses. You don't need to worry about these unless you're modifying or subclassing the EasyHandle class.
 
 ## Methods
 * [Destructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Destructor)
