@@ -13,6 +13,7 @@ Protected Enum URLPart
   Path
   Query
   Fragment
+  ZoneID ' libcurl 7.65.0 and later
 ```
 
 
