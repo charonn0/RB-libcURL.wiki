@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).AddElement
 
 ## Method Signatures
-```xojo
+```realbasic
  Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
  Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
@@ -61,7 +61,7 @@ You may add custom MIME headers in the form element by specifying the `Additiona
 ## Example
 This example POSTs an HTTP form containing a string part, a file part with additional MIME headers, a MemoryBlock part, and a Readable part:
 
-```xojo
+```realbasic
   Dim form As New libcURL.MultipartForm
   Call form.AddElement("Username", "Bob")
   

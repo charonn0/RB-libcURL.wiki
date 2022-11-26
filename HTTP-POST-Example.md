@@ -9,7 +9,7 @@ To POST other kinds of data, for example a JSON payload, [use upload semantics (
 ## Synchronous
 This example sends a synchronous HTTP `POST` request containing a multipart form with two string elements and one file element.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Dim form As New Dictionary
   form.Value("Test1") = "Test Value 1"
@@ -22,7 +22,7 @@ This example sends a synchronous HTTP `POST` request containing a multipart form
 ## Asynchronous
 This example sends an asynchronous HTTP `POST` request containing a multipart form  with two string elements and one file element.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Dim form As New Dictionary
   form.Value("Test1") = "Test Value 1"
@@ -43,7 +43,7 @@ This example sends an asynchronous HTTP `POST` request containing a multipart fo
 ## Synchronous
 This example sends a synchronous HTTP `POST` request containing a URL encoded form with two elements.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Dim form() As String
   form.Append("Test1=Test%20Value%201")
@@ -55,7 +55,7 @@ This example sends a synchronous HTTP `POST` request containing a URL encoded fo
 ## Asynchronous
 This example sends an asynchronous HTTP `POST` request containing a URL encoded form with two elements.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Dim form() As String
   form.Append("Test1=Test%20Value%201")

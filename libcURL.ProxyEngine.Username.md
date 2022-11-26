@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).Username
 ## Property Declaration
-```xojo
+```realbasic
  Dim Username As String
 ```
 

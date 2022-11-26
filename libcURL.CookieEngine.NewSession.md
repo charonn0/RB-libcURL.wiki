@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).NewSession
 
 ## Method Signature
-```xojo
+```realbasic
  Function NewSession() As Boolean
 ```
 

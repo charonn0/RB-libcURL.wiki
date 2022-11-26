@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).SSLVersion
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum SSLVersion
   Default
   TLSv1

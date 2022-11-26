@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).Error
 
 ## Event Signature
-```xojo
+```realbasic
  Event Sub Error(cURLCode As Integer)
 ```
 ## Parameters

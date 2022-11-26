@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).SetRequestMethod
 
 ## Method Signature
-```xojo
+```realbasic
  Function SetRequestMethod(RequestMethod As String) As Boolean
 ```
 

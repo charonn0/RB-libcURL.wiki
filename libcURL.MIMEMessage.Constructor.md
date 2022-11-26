@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).Constructor
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Constructor(Owner As libcURL.EasyHandle, Optional FromDict As Dictionary)
 ```
 

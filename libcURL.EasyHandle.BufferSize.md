@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).BufferSize
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim BufferSize As Integer
 ```
 

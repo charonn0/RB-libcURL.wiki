@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).KERBEROS5 ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsFeatureAvailable))
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim KERBEROS5 As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).PipeWait
 
 ## Property declaration
-```xojo
+```realbasic
  Dim PipeWait As Boolean
 ```
 ## Remarks

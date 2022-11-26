@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).CookieEngine
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class CookieEngine
 ```
 

@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader).Amount
 ## Property Declaration
-```xojo
+```realbasic
  Dim Amount As Integer
 ```
 

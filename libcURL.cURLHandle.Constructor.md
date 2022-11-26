@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Constructor
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub Constructor()
  'Protected Sub Constructor(GlobalInitFlags As Integer)
 ```

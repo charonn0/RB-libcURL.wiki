@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).OptionInfo
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class OptionInfo
 ```
 
@@ -10,7 +10,7 @@ This class represents a libcURL option number. Currently, only `EasyHandle` opti
 
 This class cannot be instantiated using the `New` keyword. You must assign a name, alias, or number to a reference to create a new instance:
 
-```xojo
+```realbasic
   Dim opt As libcURL.Opts.OptionInfo = "COPYPOSTFIELDS"
 ```
 

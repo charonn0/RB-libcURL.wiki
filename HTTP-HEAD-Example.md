@@ -1,7 +1,7 @@
 ## Synchronous
 This example synchronously performs an HTTP HEAD request. 
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Dim headers As InternetHeaders
   If curl.Head("http://www.example.com/") Then
@@ -11,7 +11,7 @@ This example synchronously performs an HTTP HEAD request.
 
 ## Asynchronous
 This example asynchronously performs an HTTP HEAD request. 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   curl.Head("http://www.google.com/")
   Dim headers As InternetHeaders

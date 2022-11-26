@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).FormAdd
 
 ## Method Signatures
-```xojo
+```realbasic
  Function FormAdd(Option As Integer, Value As Variant, Option1 As Integer = CURLFORM_END, Value1 As Variant = Nil, Option2 As Integer = CURLFORM_END, Value2 As Variant = Nil, Option3 As Integer = CURLFORM_END, Value3 As Variant = Nil, Option4 As Integer = CURLFORM_END, Value4 As Variant = Nil, Option5 As Integer = CURLFORM_END, Value5 As Variant = Nil, Option6 As Integer = CURLFORM_END, Value6 As Variant = Nil, Option7 As Integer = CURLFORM_END, Value7 As Variant = Nil, Option8 As Integer = CURLFORM_END, Value8 As Variant = Nil, Option9 As Integer = CURLFORM_END, Value9 As Variant = Nil, Option10 As Integer = CURLFORM_END, Value10 As Variant = Nil) As Boolean
  Protected Function FormAdd(Options() As Integer, Values() As Variant) As Boolean
 ```
@@ -22,7 +22,7 @@ This helper function is a wrapper for the [variadic](https://en.wikipedia.org/wi
 
 Each form field is passed as (at least) four arguments: two Option/Value arguments each for the name and contents of the form field. For example, a form with a username field and password field:
 
-```xojo
+```realbasic
  Call FormAdd( _
     CURLFORM_COPYNAME, "username", CURLFORM_COPYCONTENTS, "Bob", _
     CURLFORM_COPYNAME, "password", CURLFORM_COPYCONTENTS, "seekrit")

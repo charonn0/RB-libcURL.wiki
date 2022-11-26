@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader).Constructor
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub Constructor(Owner As libcURL.EasyHandle, Header As curl_header)
 ```
 

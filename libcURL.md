@@ -1,7 +1,7 @@
 # libcURL
 
 ## Module declaration
-```xojo
+```realbasic
  Module libcURL
 ```
 

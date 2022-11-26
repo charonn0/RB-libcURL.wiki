@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).CA_ListFile
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim CA_ListFile As FolderItem
 ```
 

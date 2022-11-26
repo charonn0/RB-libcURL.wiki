@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).DebugMessage
 
 ## Event Signature
-```xojo
+```realbasic
  Event Sub DebugMessage(MessageType As curl_infotype, Data As String)
 ```
 

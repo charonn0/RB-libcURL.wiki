@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Handle
 
 ## Method Signature
-```xojo
+```realbasic
  Function Handle() As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).DataNeeded
 
 ## Event Signature
-```xojo
+```realbasic
  Event Function DataNeeded(Buffer As MemoryBlock, MaxLength As Integer) As Integer
 ```
 ## Parameters
@@ -20,7 +20,7 @@ Fill the `Buffer` with _no more_ than `MaxLength` bytes of data, and return the 
 
 ## A neat trick
 On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically read uploaded data from. For example:
-```xojo
+```realbasic
 Function UploadFromFile(URL As String, SourceFile As FolderItem) As Boolean
   #If TargetWin32 Then
     Return False

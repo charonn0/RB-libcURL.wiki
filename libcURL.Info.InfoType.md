@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info).InfoType
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class InfoType
 ```
 
@@ -10,7 +10,7 @@ This class represents a libcURL infotype number.
 
 This class cannot be instantiated using the `New` keyword. You must assign a name, alias, or number to a reference to create a new instance:
 
-```xojo
+```realbasic
   Dim info As libcURL.Info.InfoType = "EFFECTIVE_METHOD"
 ```
 

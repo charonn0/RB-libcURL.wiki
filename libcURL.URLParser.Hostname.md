@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Hostname
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim Hostname As String
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Path
 
 ## Method Signature
-```xojo
+```realbasic
  Function Path(Index As Integer) As String
 ```
 ## Parameters

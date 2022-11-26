@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlDebug
 
 ## Method Signature
-```xojo
+```realbasic
  Private Function curlDebug(info As curl_infotype, data As Ptr, Size As Integer) As Integer
 ```
 

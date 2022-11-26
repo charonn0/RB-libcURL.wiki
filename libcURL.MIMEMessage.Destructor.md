@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).Destructor
 
 ## Method Signature
-```xojo
+```realbasic
  Private Sub Destructor()
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SetOptionPtr
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function SetOptionPtr(OptionNumber As Integer, NewValue As Ptr) As Boolean
 ```
 

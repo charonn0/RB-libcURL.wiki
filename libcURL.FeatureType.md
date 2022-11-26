@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FeatureType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum FeatureType
   AsyncDNS=128
   CharsetConversion=4096

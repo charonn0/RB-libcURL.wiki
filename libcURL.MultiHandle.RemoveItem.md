@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).RemoveItem ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveTransfer))
 
 ## Method Signature
-```xojo
+```realbasic
  Function RemoveItem(Item As EasyHandle) As Boolean
 ```
 

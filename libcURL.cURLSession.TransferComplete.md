@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).TransferComplete
 
 ## Event Signature
-```xojo
+```realbasic
  Event Sub TransferComplete(BytesRead As Integer, BytesWritten As Integer)
 ```
 ## Parameters

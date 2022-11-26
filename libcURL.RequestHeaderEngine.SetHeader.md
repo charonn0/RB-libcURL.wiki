@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine).SetHeader
 
 ## Method Signature
-```xojo
+```realbasic
  Sub SetHeader(Name As String, Value As String)
 ```
 ## Parameters

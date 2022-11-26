@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Constructor()
  Sub Constructor(ExistingEasy As libcURL.EasyHandle) 
 ```

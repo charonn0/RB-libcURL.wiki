@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ResponseHeaderEngine
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ResponseHeaderEngine
 ```
 
@@ -17,7 +17,7 @@ A single transfer might consist of a series of HTTP responses, for example redir
 Generally, you should not create your own instances of this class. Instead use the [ResponseHeaderEngine reference](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ResponseHeaderEngine) belonging to the EasyHandle whose response headers you want to query.
 
 ## Example
-```xojo
+```realbasic
  Dim c As New cURLClient
  If c.Get("https://www.example.com/") Then
    ' get single header

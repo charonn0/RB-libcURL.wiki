@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetCookie
 
 ## Method Signature
-```xojo
+```realbasic
  Function GetCookie(Name As String, Domain As String) As String
 ```
 ## Parameters

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ResponseHeader
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ResponseHeader
 ```
 

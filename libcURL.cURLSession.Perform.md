@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).Perform
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable)
  Sub Perform(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable)
  Function Perform(URL As String, ReadFrom As Readable, WriteTo As Writeable) As Boolean

@@ -1,6 +1,6 @@
 This method sends a text email using SMTP.
 
-```xojo
+```realbasic
 Function SendEmail(ToAddress As String, FromAddress As String, Subject As String, MessageBody As String, SMTPURL As String) As Integer
   Dim CRLF As String = EndOfLine.Windows
   Dim curl As New cURLClient
@@ -20,7 +20,7 @@ End Function
 ```
 
 Using the method:
-```xojo
+```realbasic
   Dim URL As String = "smtp://SMTPUSERNAME:SMTPPASSWORD@mail.example.net:587"
   Dim i As Integer = SendEmail("root@example.net", "user@example.org", "Test Message", "Hello, world!", URL)
   If i <> 0 Then

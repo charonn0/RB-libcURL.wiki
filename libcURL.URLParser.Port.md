@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Port
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim Port As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols).[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard).PatternMatch
 
 ## Event Signature
-```xojo
+```realbasic
   Event Function PatternMatch(Pattern As String, Filename As String) As Boolean
 ```
 

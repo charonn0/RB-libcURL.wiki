@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).DataSize
 ## Property Declaration
-```xojo
+```realbasic
  Dim DataSize As Integer
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ConnectionType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum ConnectionType
   NoSSL
   AttemptSSL

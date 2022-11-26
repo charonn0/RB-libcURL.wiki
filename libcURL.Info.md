@@ -10,7 +10,7 @@ Contains Info number constants for [EasyHandle.GetInfo](https://github.com/charo
 * [InfoTypeIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoTypeIterator)
 
 ## Constants
-```xojo
+```realbasic
        Protected Const ACTIVESOCKET = 5242924
        Protected Const APPCONNECT_TIME = 3145761
        Protected Const APPCONNECT_TIME_T = 6291512

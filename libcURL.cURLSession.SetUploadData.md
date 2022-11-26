@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).SetUploadData
 
 ## Method Signature
-```xojo
+```realbasic
  Sub SetUploadData(UploadData As MemoryBlock)
 ```
 

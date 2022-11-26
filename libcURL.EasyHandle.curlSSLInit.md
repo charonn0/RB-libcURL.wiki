@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlSSLInit
 
 ## Method Signature
-```xojo
+```realbasic
  Private Function curlSSLInit(SSLCTX As Ptr) As Integer
 ```
 

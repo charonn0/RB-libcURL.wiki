@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).ShareDNSCache
 
 ## Property declaration
-```xojo
+```realbasic
  Dim ShareDNSCache As Boolean
 ```
 

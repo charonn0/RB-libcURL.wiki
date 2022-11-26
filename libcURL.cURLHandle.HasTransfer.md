@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).HasTransfer
 
 ## Method Signature
-```xojo
+```realbasic
  Function HasTransfer(Transfer As EasyHandle) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLPart
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum URLPart
   All=0
   Scheme

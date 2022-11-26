@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).IsExactly
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function IsExactly(Major As Integer, Minor As Integer, Patch As Integer) As Boolean
 ```
 

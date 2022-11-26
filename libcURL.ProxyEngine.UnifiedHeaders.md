@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).UnifiedHeaders
 ## Property Declaration
-```xojo
+```realbasic
  Dim UnifiedHeaders As Boolean
 ```
 

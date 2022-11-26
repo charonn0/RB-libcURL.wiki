@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info).InfoTypeIterator
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class InfoTypeIterator
 ```
 
@@ -21,7 +21,7 @@ This class iterates over a list of all known types of [InfoType](https://github.
 ## Example
 This example collects all known info types into an array of `InfoType` objects:
 
-```xojo
+```realbasic
   Dim iter As New libcURL.Info.InfoTypeIterator()
   Dim info() As libcURL.Info.InfoType
   Do

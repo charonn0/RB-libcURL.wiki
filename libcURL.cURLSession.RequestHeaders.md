@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).RequestHeaders
 
 ## Property declaration
-```xojo
+```realbasic
  Dim RequestHeaders As libcURL.RequestHeaderEngine
 ```
 
@@ -9,7 +9,7 @@
 Returns a reference to a [RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine) instance.
 
 ## Syntax example
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Call curl.RequestHeaders.SetHeader("X-Example-Header", "Example Value") ' sets a header
   Call curl.RequestHeaders.SetHeader("Accept", "text/html") ' overrides the default Accept header

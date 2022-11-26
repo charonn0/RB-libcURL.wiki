@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MIMEMessage
 
 ## Class Declaration
-```xojo 
+```realbasic 
  Protected Class MIMEMessage
  Inherits libcURL.cURLHandle
 ```
@@ -16,7 +16,7 @@ Once the MIMEMessage is constructed you can pass it to the [EasyHandle.SetFormDa
 
 e.g.
 
-```xojo
+```realbasic
 Dim curl As New libcURL.EasyHandle
 Dim frm As New libcURL.MIMEMessage(curl)
 Call frm.AddElement("username", "Bob")

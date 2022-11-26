@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).[OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo).Operator_Convert
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Operator_Convert() As Int32
  Sub Operator_Convert(OptionID As Int32)
  Sub Operator_Convert(Name As String)
@@ -24,7 +24,7 @@ A literal option number.
 These methods overload the conversion operator (`=`). Using them you can convert a number, name, or alias to a new instance of `OptionInfo` and back into a number again.
 
 ## Syntax example
-```xojo
+```realbasic
 Dim opt As libcURL.Opts.OptionInfo = "COPYPOSTFIELDS"
 Dim number As Int32 = opt
 ```

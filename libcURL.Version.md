@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Version
 
 ## Module declaration
-```xojo
+```realbasic
  Protected Module libcURL.Version
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).TimeOut
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim TimeOut As Integer
 ```
 

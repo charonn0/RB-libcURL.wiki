@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Protocols
 
 ## Module declaration
-```xojo
+```realbasic
  Public Module Protocols
 ```
 

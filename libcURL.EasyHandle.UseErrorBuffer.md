@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).UseErrorBuffer
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim UseErrorBuffer As Boolean
 ```
 

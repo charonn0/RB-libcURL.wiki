@@ -1,7 +1,7 @@
 ## Synchronous
 This example performs a synchronous HTTP TRACE request on the calling thread. TRACE is semantically a download operation, so we use download semantics while overriding the default method (GET) by using [cURLClient.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetRequestMethod).
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Call curl.SetRequestMethod("TRACE")
   If curl.Get("http://www.example.com/") Then ' download semantics
@@ -13,7 +13,7 @@ This example performs a synchronous HTTP TRACE request on the calling thread. TR
 ## Asynchronous
 This example performs an asynchronous HTTP TRACE request in a console application, and prints the output directly to `stdout`. TRACE is semantically a download operation, so we use download semantics while overriding the default method (GET) by using [cURLClient.SetRequestMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetRequestMethod). The `Get` method accepts an optional `Writeable` object to which downloaded data should be written. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Call curl.SetRequestMethod("TRACE")
   curl.Get("http://www.example.com/", stdout) ' stdout implements Writeable

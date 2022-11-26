@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).NextPart
 ## Property Declaration
-```xojo
+```realbasic
  Dim NextPart As MIMEMessagePart
 ```
 
@@ -10,7 +10,7 @@ Message parts are stored as a linked list. This property allows you to traverse 
 ## Example
 This example copies all the parts in a message to an array:
 
-```xojo
+```realbasic
   Dim parts() As libcURL.MIMEMessagePart
   Dim form As libcURL.MIMEMessage ' assume a valid form object
   Dim e As libcURL.MIMEMessagePart = form.GetElement(0) ' get the first element

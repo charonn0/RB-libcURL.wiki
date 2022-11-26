@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).Reset
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Reset()
 ```
 

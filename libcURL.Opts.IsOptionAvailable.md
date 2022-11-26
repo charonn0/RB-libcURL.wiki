@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).IsOptionAvailable
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function IsOptionAvailable(OptionNumber As Integer) As Boolean
  Protected Function IsOptionAvailable(OptionName As String) As Boolean
 ```

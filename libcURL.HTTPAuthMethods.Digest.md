@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Digest
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Digest As Boolean
 ```
 

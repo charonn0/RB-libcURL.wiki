@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).Secure
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim Secure As Boolean
 ```
 

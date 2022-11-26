@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).HeaderOriginType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum HeaderOriginType
   Header=1
   Trailer=2

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum ProxyType
   HTTP
   HTTP1_0

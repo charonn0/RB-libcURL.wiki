@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetOption
 
 ## Method Signature
-```xojo
+```realbasic
  Function GetOption(OptionNumber As Integer, DefaultValue As Variant = Nil) As Variant
  ```
 

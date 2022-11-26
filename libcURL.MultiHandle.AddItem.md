@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).AddItem ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddTransfer))
 
 ## Method Signature
-```xojo
+```realbasic
  Function AddItem(Item As EasyHandle) As Boolean
 ```
 

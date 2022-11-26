@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyErrorType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum ProxyErrorType
   None=0
   BAD_ADDRESS_TYPE=1

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).[LibZ](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.LibZ).Name (Deprecated)
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Name() As String
 ```
 

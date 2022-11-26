@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine).Owner
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Owner() As libcURL.EasyHandle
 ```
 

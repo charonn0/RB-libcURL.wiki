@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).Operator_Compare
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Operator_Compare(OtherHandle As cURLHandle) As Integer
 ```
 

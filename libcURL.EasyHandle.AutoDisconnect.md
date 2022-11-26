@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).AutoDisconnect
 ## Property Declaration
-```xojo
+```realbasic
  Dim AutoDisconnect As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetStatusCode ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastStatusCode))
 
 ## Method Signature
-```xojo
+```realbasic
  Function GetStatusCode() As Integer
 ```
 

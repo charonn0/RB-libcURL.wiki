@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage).GetElement
 
 ## Method Signatures
-```xojo
+```realbasic
  Function GetElement(Index As Integer) As libcURL.MIMEMessagePart
  Function GetElement(Name As String) As Integer
 ```

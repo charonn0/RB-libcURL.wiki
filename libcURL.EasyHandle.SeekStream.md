@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).SeekStream
 
 ## Event Signature
-```xojo
+```realbasic
  Event Function SeekStream(Offset As Integer, Origin As Integer) As Boolean
 ```
 

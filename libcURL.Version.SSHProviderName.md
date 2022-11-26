@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).SSHProviderName
 
 ## Property declaration
-```xojo
+```realbasic
  Dim SSHProviderName As String
 ```
 ## Return value

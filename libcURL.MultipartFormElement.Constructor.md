@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement).Constructor
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub Constructor(ItemStruct As Ptr, Owner As libcURL.MultipartForm)
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info).[InfoType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType).Operator_Convert
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Operator_Convert() As Int32
  Sub Operator_Convert(InfoID As Int32)
  Sub Operator_Convert(Name As String)
@@ -24,7 +24,7 @@ A literal infotype number.
 These methods overload the conversion operator (`=`). Using them you can convert a number, name, or alias to a new instance of `InfoType` and back into a number again.
 
 ## Syntax example
-```xojo
+```realbasic
 Dim info As libcURL.Info.InfoType = "EFFECTIVE_METHOD"
 Dim number As Int32 = info
 ```

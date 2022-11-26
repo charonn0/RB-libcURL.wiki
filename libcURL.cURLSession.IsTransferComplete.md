@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).IsTransferComplete
 
 ## Property declaration
-```xojo
+```realbasic
  Dim IsTransferComplete As Boolean
 ```
 

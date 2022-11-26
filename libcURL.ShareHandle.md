@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ShareHandle
 
 ## Class Declaration
-```xojo 
+```realbasic 
  Protected Class ShareHandle
  Inherits libcURL.cURLHandle
 ```
@@ -33,7 +33,7 @@ This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-shar
 ## Example
 This example creates two instances of EasyHandle and then adds both of them to a ShareHandle that is configured to share cookies only:
 
-```xojo
+```realbasic
   Dim share As New libcURL.ShareHandle
   Dim easy1 As New libcURL.EasyHandle
   Dim easy2 As New libcURL.EasyHandle

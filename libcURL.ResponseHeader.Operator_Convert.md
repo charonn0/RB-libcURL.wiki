@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader).Operator_Convert
 
 ## Method Signature
-```xojo
+```realbasic
  Function Operator_Convert() As Pair
 ```
 

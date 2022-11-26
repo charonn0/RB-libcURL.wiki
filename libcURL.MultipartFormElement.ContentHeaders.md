@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartFormElement](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartFormElement).ContentHeaders
 ## Property Declaration
-```xojo
+```realbasic
  Dim ContentHeaders As ListPtr
 ```
 

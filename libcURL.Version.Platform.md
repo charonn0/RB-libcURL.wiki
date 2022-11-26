@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).Platform
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Platform() As String
 ```
 ## Return value

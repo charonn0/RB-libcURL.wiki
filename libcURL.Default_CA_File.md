@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).Default_CA_File
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function Default_CA_File() As FolderItem
 ```
 
@@ -19,7 +19,7 @@ To generate an updated Mozilla CA file use one of these two scripts:
 The default CA file is subject to the terms of the [Mozilla Public License 2.0](https://www.mozilla.org/MPL/2.0/)
 
 ## Example
-```xojo
+```realbasic
  Dim curl As New libcURL.EasyHandle
  curl.CA_ListFile = libcURL.Default_CA_File
 ```

@@ -4,7 +4,7 @@ libcURL can be used to query the remote server for metadata about a resource wit
 ## Examples
 This example queries the modification time of a file on a FTP server.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Call curl.SetOption(libcURL.Opts.FILETIME, True) ' request file time
   If curl.Head("ftp://ftp.example.com/directory/subdirectory/file.bin") Then ' Perform a headers-only operation
@@ -18,7 +18,7 @@ This example queries the modification time of a file on a FTP server.
 
 This example queries the size of a file on a HTTP server.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   If curl.Head("http://www.example.com/directory/subdirectory/file.bin") Then ' Perform a headers-only operation
     ' Get the length of the download

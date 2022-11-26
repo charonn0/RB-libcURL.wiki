@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Expiry
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Expiry(Index As Integer) As Date
  Sub Expiry(Index As Integer, Assigns NewExpiry As Date)
 ```

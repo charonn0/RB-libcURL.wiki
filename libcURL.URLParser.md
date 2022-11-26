@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLParser
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class URLParser
  Inherits libcURL.cURLHandle
 ```
@@ -12,7 +12,7 @@
 This class provides access to libcurl's URL parser. 
 
 ## Example
-```xojo
+```realbasic
   Dim u As New libcURL.URLParser("http://www.example.net/")
   u.Hostname = "www.example.com"
   u.Scheme = "https"

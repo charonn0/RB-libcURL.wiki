@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Constructor(InitialURL As String = "")
  Sub Constructor(CopyURL As libcURL.URLParser)
  'Sub Constructor(InitialURL As String = "", GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)

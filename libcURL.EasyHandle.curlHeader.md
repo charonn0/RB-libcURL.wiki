@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).curlHeader
 
 ## Method Signature
-```xojo
+```realbasic
  Private Function curlHeader(char As Ptr, size As Integer, nmemb As Integer) As Integer
 ```
 

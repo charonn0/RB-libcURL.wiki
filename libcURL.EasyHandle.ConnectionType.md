@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).ConnectionType
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim ConnectionType As libcURL.ConnectionType
 ```
 
@@ -23,7 +23,7 @@ If SSL was required but is not available, the transfer will fail with error numb
 
 ## Example
 This example sets the EasyHandle to use SSL for all connections:
-```xojo
+```realbasic
  Dim curl As New libcURL.EasyHandle
  curl.ConnectionType = libcURL.ConnectionType.SSLForceAll
 ```

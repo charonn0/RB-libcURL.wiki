@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info).[InfoType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoType).StringValue
 
 ## Method Signature
-```xojo
+```realbasic
  Function StringValue(Session As libcURL.EasyHandle) As String
 ```
 

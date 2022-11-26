@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Append
 
 ## Method Signature
-```xojo
+```realbasic
  Function Append(Data As String) As Boolean
 ```
 
@@ -15,7 +15,7 @@ Returns `True` if the operation succeeded. This method does not update [`LastErr
 
 ## Remarks
 Adds a string to the list of strings. For example, the HTTP header `Connection: close` would be added like this:
-```xojo
+```realbasic
    Dim lst As New libcURL.ListPtr
    Call lst.Append("Connection: close")
 ```

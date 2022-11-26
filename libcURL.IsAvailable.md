@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IsAvailable
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function IsAvailable() As Boolean
 ```
 

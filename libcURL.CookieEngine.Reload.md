@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Reload
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Reload() As Boolean
 ```
 ## Return value

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Digest_IE
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Digest_IE As Boolean
 ```
 

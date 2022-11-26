@@ -1,6 +1,6 @@
 libcURL can [pipeline](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.HTTPPipelining) several HTTP requests over a single connection. This example downloads three files over HTTP. If the server supports pipelining then they will all use the same connection.
 
-```xojo
+```realbasic
   Dim transfer1 As New libcURL.EasyHandle
   Dim transfer2 As New libcURL.EasyHandle
   Dim transfer3 As New libcURL.EasyHandle

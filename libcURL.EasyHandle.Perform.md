@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).Perform
 
 ## Method Signature
-```xojo
+```realbasic
  Function Perform(URL As String = "", Timeout As Integer = 0) As Boolean
 ```
 

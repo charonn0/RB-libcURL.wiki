@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version).GSSNEGOTIATE ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.IsFeatureAvailable))
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim GSSNEGOTIATE As Boolean
 ```
 

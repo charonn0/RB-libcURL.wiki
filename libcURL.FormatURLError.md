@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).FormatURLError
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function FormatURLError(cURLURLError As Integer, Encoding As TextEncoding = Nil) As String
 ```
 ## Parameters

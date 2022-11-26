@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).UploadMode
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim UploadMode As Boolean
 ```
 

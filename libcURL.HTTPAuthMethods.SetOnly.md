@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).SetOnly
 
 ## Method Signature
-```xojo
+```realbasic
  Sub SetOnly(AuthMethod As libcURL.CURLAUTH)
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).QueryInterval
 
 ## Method Signature
-```xojo
+```realbasic
  Function QueryInterval() As Double
 ```
 ## Return Value

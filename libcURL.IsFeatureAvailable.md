@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).IsProtocolAvailable
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function IsFeatureAvailable(Feature As libcURL.FeatureType) As Boolean
 ```
 
@@ -16,7 +16,7 @@ Returns `True` if libcURL is available and the requested feature is available.
 ## Example
 This example checks to see whether libcURL was built with SSL/TLS support:
 
-```xojo
+```realbasic
  Dim available As Boolean = libcURL.IsFeatureAvailable(libcURL.FeatureType.SSL)
 ```
 

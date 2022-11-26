@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).SetProxyHeader ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetHeader))
 
 ## Method Signature
-```xojo
+```realbasic
  Function SetProxyHeader(HeaderName As String, HeaderValue As String) As Boolean
 ```
 

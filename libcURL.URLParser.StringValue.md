@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).StringValue
 
 ## Method Signatures
-```xojo
+```realbasic
  Function StringValue() As String
  Sub StringValue(Assigns FromString As String)
 ```

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).ExcludeHost
 
 ## Method Signature
-```xojo
+```realbasic
  Function ExcludeHost(Hostname As String) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MultiHandle
 
 ## Class Declaration
-```xojo 
+```realbasic 
  Protected Class MultiHandle
  Inherits libcURL.cURLHandle
 ```
@@ -47,7 +47,7 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 
 ## Example
 This example creates two instances of EasyHandle and then adds both of them to a MultiHandle:
-```xojo
+```realbasic
   Dim multi As New libcURL.MultiHandle
   Dim easy1 As New libcURL.EasyHandle
   Dim easy2 As New libcURL.EasyHandle

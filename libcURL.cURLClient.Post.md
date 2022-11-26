@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Post
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil) As Boolean
@@ -56,7 +56,7 @@ When using HTTP/1.1, libcURL will send a `Expect: 100-Continue` header and then 
 
 To POST other kinds of data use the [Put() method](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Put) and [override the request method](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetRequestMethod) with `"POST"`:
 
-```xojo
+```realbasic
 Dim curl As New cURLClient
 Call curl.SetRequestMethod("POST")
 curl.RequestHeaders.SetHeader("Content-Type", "text/plain") ' set the data type

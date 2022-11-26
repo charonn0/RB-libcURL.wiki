@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).Get
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Get(URL As String, WriteTo As Writeable = Nil) As Boolean
  Function Get(URL As libcURL.URLParser, WriteTo As Writeable = Nil) As Boolean
  Sub Get(URL As String, WriteTo As Writeable = Nil)

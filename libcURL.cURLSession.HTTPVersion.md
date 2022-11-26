@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).HTTPVersion
 
 ## Property Declaration
-```xojo
+```realbasic
  Dim HTTPVersion As libcURL.HTTPVersion
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetResponseHeaders ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.ResponseHeaders))
 
 ## Method Signature
-```xojo
+```realbasic
  Function GetResponseHeaders() As InternetHeaders
 ```
 

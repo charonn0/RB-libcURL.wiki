@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MIMEMessagePart](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessagePart).Operator_Compare
 
 ## Method Signature
-```xojo
+```realbasic
  Function Operator_Compare(OtherMIMEPart As libcURL.MIMEMessagePart) As Integer
 ```
 

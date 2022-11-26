@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).Domain
 
 ## Method Signature
-```xojo
+```realbasic
  Function Domain(Index As Integer) As String
 ```
 ## Parameters

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Operator_Convert
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Operator_Convert(From() As String)
  Function Operator_Convert() As String()
 ```
@@ -20,7 +20,7 @@ This method [overloads the conversion operator](http://docs.xojo.com/index.php/O
 String elements are _copied_ from the source to the destination. When converting from a string array the ListPtr will be emptied first.
 
 ## Syntax example
-```xojo
+```realbasic
  Dim lst As libcURL.ListPtr = Array("PWD", "CWD Foo", "DELE bar.bat")
  Dim contents() As String = lst
 ```

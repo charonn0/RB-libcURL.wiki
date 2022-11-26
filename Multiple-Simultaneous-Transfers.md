@@ -2,7 +2,7 @@ The [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)
 
 This example downloads one file each over HTTP, HTTPS, and FTP. Notice how the [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class is used to manage the individual transfers (represented by the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class):
 
-```xojo
+```realbasic
   Dim transfer1 As New libcURL.EasyHandle
   Dim transfer2 As New libcURL.EasyHandle
   Dim transfer3 As New libcURL.EasyHandle

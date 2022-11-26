@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ProxyEngine
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ProxyEngine
 ```
 

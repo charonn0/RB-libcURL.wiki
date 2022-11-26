@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).URLDecode
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function URLDecode(Data As String, Optional EasyItem As libcURL.EasyHandle) As String
 ```
 

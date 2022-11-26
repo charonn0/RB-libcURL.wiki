@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info).[InfoTypeIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoTypeIterator).MoveNext
 
 ## Method Signature
-```xojo
+```realbasic
  Function MoveNext() As Boolean
 ```
 

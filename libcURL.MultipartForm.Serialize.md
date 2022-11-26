@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultipartForm](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm).Serialize
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Serialize() As String
  Function Serialize(WriteTo As Writeable) As Boolean
 ```
@@ -27,7 +27,7 @@ Serialized forms can be reconstituted by using the [Deserialize](https://github.
 Form elements whose value is a reference to a `Readable` object will only be read when the form is actually about to be sent to the server. As such, these elements will be _empty_ if you call `Serialize` before the form is sent to a server.
 
 ## Example
-```xojo
+```realbasic
   Dim form As New libcURL.MultipartForm
   Call form.AddElement("username", "Bob")
   Call form.AddElement("password", "seekrit")

@@ -1,6 +1,6 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ResponseHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader).Origin
 ## Property Declaration
-```xojo
+```realbasic
  Origin As libcURL.HeaderOriginType
 ```
 

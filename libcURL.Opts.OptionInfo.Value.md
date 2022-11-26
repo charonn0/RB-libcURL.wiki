@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Opts](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts).[OptionInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Opts.OptionInfo).Value
 
 ## Method Signatures
-```xojo
+```realbasic
  Function Value(Session As libcURL.EasyHandle) As Variant
  Sub Value(Session As libcURL.EasyHandle, Assigns NewValue As Variant)
 ```

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle).Destructor
 
 ## Method Signature
-```xojo
+```realbasic
  Private Sub Destructor()
 ```
 ## Remarks

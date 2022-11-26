@@ -6,7 +6,7 @@ HTTP/1.1 GET semantics are the default for all requests made through libcURL. Co
 ### Synchronous
 This example performs a synchronous HTTP GET request on the calling thread.
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   If curl.Get("http://www.example.com/") Then
     Dim page As String = curl.GetDownloadedData()
@@ -17,7 +17,7 @@ This example performs a synchronous HTTP GET request on the calling thread.
 
 This example performs a synchronous HTTP GET request on the calling thread, and writes downloaded data directly to a file on the user's desktop:
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   Dim output As FolderItem = SpecialFolder.Desktop.Child("file.txt")
   Dim download As BinaryStream = BinaryStream.Create(output)
@@ -31,7 +31,7 @@ This example performs a synchronous HTTP GET request on the calling thread, and 
 ### Asynchronous
 This example performs an asynchronous HTTP GET in a console application, and prints the output directly to `stdout`. Because this is a console application an event loop must be supplied for the asynchronous transfers to run on:
 
-```xojo
+```realbasic
   Dim curl As New cURLClient
   curl.Get("http://www.example.com/", stdout) ' stdout implements Writeable
   Do

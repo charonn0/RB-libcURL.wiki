@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine).SetAuthMethods
 
 ## Method Signature
-```xojo
+```realbasic
  Function SetAuthMethods(NewAuthMask As libcURL.HTTPAuthMethods) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](httpsithub.com/charonn0/RB-libcURL/wiki/libcURL).[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr).Item
 
 ## Method Signature
-```xojo
+```realbasic
  Function Item(Index As Integer) As String
 ```
 
@@ -20,7 +20,7 @@ If the list does not contain a string at `Index` (or the list is empty,) an **Ou
 Each invocation traverses the list from `0` to `Index`. As such, the execution time to scan the entire list rises exponentially with the number of items. It is much, much faster to [convert the list into a string array](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr.Operator_Convert), and then use Xojo's built-in array manipulation methods to scan the list.
 
 ## Syntax example
-```xojo
+```realbasic
   Dim lst As libcURL.ListPtr = Array("Hello", "world", "!")
   For i As Integer = 0 To lst.Count - 1
     MsgBox(lst.Item(i))

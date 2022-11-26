@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).curl_infotype
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum curl_infotype
    text
    header_in

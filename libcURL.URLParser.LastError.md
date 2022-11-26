@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).LastError
 
 ## Method Signature
-```xojo
+```realbasic
  Function LastError() As Integer
 ```
 

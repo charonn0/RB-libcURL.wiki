@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).LastStatusCode
 
 ## Property declaration
-```xojo
+```realbasic
  Dim LastStatusCode As Integer
 ```
 

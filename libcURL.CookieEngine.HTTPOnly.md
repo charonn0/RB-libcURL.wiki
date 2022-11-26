@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).HTTPOnly
 
 ## Method Signature
-```xojo
+```realbasic
  Function HTTPOnly(Index As Integer) As Boolean
 ```
 ## Parameters

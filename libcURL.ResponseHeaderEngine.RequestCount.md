@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine).RequestCount
 
 ## Method Signature
-```xojo
+```realbasic
  Function RequestCount() As Integer
 ```
 

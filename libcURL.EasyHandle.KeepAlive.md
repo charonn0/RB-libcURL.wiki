@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).KeepAlive
 
 ## Method Signature
-```xojo
+```realbasic
  Sub KeepAlive()
 ```
 

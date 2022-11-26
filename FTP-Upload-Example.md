@@ -1,7 +1,7 @@
 ## Upload a single file
 This example performs a synchronous FTP upload request on the calling thread.
 
-```xojo
+```realbasic
 Dim curl As New cURLClient
 Dim file As FolderItem = GetOpenFolderItem("")
 Dim upload As BinaryStream = BinaryStream.Open(file)
@@ -18,7 +18,7 @@ upload.Close
 ## Upload a directory tree
 This recursive function synchronously uploads a directory using FTP. Remote sub-directories will be created automatically thanks to the [`libcURL.Opts.FTP_CREATE_MISSING_DIRS`](http://curl.haxx.se/libcurl/c/CURLOPT_FTP_CREATE_MISSING_DIRS.html) option.
 
-```xojo
+```realbasic
 Function FTPUpload(cURL As cURLClient, Directory As FolderItem, FTPURL As String) As Integer
   If Right(FTPURL, 1) <> "/" Then FTPURL = FTPURL + "/"
   Dim c As Integer = Directory.Count
@@ -48,7 +48,7 @@ End Function
 ```
 
 Usage:
-```xojo
+```realbasic
 Dim c As New cURLClient
 c.Username = "username"
 c.Password = "seekrit"

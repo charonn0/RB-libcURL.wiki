@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).MIMEPartType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum MIMEPartType
   None
   Data

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[ShareHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle).AddTransfer
 
 ## Method Signature
-```xojo
+```realbasic
  Function AddTransfer(Transfer As EasyHandle) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Info](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info).[InfoTypeIterator](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoTypeIterator).CurrentInfoType
 
 ## Property declaration
-```xojo
+```realbasic
  Dim CurrentInfoType As libcURL.Info.InfoType
 ```
 

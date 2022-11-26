@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).GetDownloadedData
 
 ## Method Signature
-```xojo
+```realbasic
  Function GetDownloadedData() As String
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).Username
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Username As String
 ```
 ## Remarks

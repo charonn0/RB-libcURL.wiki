@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).SetSSLBackend
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub SetSSLBackend(BackEnd As libcURL.SSLBackEnd)
 ```
 

@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[HTTPAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods).Mask
 
 ## Method Signature
-```xojo
+```realbasic
  Function Mask() As Integer
 ```
 

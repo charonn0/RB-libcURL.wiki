@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine).ReadCookies
 
 ## Method signature
-```xojo
+```realbasic
  Sub ReadCookies(CookieFile As FolderItem)
 ```
 

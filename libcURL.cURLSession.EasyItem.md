@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient).[cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession).EasyItem ([Deprecated](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.EasyHandle))
 
 ## Property declaration
-```xojo
+```realbasic
  Dim EasyItem As libcURL.EasyHandle
 ```
 ## Return value

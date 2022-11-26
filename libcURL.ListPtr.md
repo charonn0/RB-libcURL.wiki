@@ -1,7 +1,7 @@
 # [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).ListPtr
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ListPtr
  Inherits libcURL.cURLHandle
 ```
@@ -12,7 +12,7 @@ This class represents a singly-linked list of strings that is managed by libcURL
 Once the list is constructed you can pass it to the [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) method.
 
 e.g. this sets some HTTP headers for an EasyHandle:
-```xojo
+```realbasic
 Dim headers As New libcURL.ListPtr
 Call headers.Append("X-Hello: World")
 Call headers.Append("X-Goodbye: Cruel World")
