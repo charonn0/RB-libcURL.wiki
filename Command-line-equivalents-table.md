@@ -1,7 +1,7 @@
 ## Remarks
 This table lists the various curl command line options and their equivalents in this libcurl binding. Not all command line options have libcurl equivalents, and not all features exposed by libcurl can be expressed in terms of a command line.
 
-Many features are accessed by calling the `EasyHandle.SetOption` or `cURLSession.SetOption` methods. For these features the binding equivalent gives a sample call.
+Many features are accessed by calling the [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) or [cURLSession.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetOption) methods. For these features the binding equivalent gives a sample call.
 
 |Command line option|Binding equivalent|
 |-----------|------------|
