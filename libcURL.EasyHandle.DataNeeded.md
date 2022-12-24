@@ -18,26 +18,6 @@ This event handles the [CURLOPT_READFUNCTION](http://curl.haxx.se/libcurl/c/CURL
 
 Fill the `Buffer` with _no more_ than `MaxLength` bytes of data, and return the _actual_ number of bytes provided.
 
-## A neat trick
-On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically read uploaded data from. For example:
-```realbasic
-Function UploadFromFile(URL As String, SourceFile As FolderItem) As Boolean
-  #If TargetWin32 Then
-    Return False
-  #endif
-  
-  Dim curl As New libcURL.EasyHandle
-  Dim filestream As BinaryStream = BinaryStream.Open(SourceFile)
-  Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
-  Call curl.SetOption(libcURL.Opts.READDATA, fstream)
-  Call curl.SetOption(libcURL.Opts.READFUNCTION, Nil)
-  If Not curl.Perform(URL) Then MsgBox(libcURL.FormatError(curl.LastError))
-  filestream.Close
-  Return True
-End Function
-```
-Attempting to do this under Win32 will cause libcURL to crash hard.
-
 ## See also
 * [EasyHandle.UploadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream)
 * [EasyHandle.curlRead](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlRead)
