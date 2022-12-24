@@ -16,28 +16,7 @@ The number of bytes successfully consumed which should be equal to the number of
 ## Remarks
 This event handles the [CURLOPT_WRITEFUNCTION](http://curl.haxx.se/libcurl/c/CURLOPT_WRITEFUNCTION.html) callback if no [DownloadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DownloadStream) is specified. The new data is **discarded** once this event returns. 
 
-You must return the number of bytes that were successfully handled; if the number of bytes handled is different from the number of bytes provided then libcURL will assume that [an error](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEWRITEERROR) has occurred.
-
-## A neat trick
-
-On Linux and Mac OS X, you may optionally replace this callback with a file pointer which libcURL will automatically write downloaded data to. For example:
-```realbasic
-Function DownloadToFile(URL As String, ToFile As FolderItem) As Boolean
-  #If TargetWin32 Then
-    Return False
-  #endif
-  Dim curl As New libcURL.EasyHandle
-  Dim filestream As BinaryStream = BinaryStream.Create(ToFile)
-  Dim fstream As Integer = filestream.Handle(BinaryStream.HandleTypeFilePointer)
-  Call curl.SetOption(libcURL.Opts.WRITEDATA, fstream)
-  Call curl.SetOption(libcURL.Opts.WRITEFUNCTION, Nil)
-  If Not curl.Perform(URL) Then MsgBox(libcURL.FormatError(curl.LastError))
-  filestream.Close
-  Return True
-End Function
-
-```
-Attempting to do this under Win32 will cause libcURL to crash hard.
+You must return the number of bytes that were successfully handled; if the number of bytes handled is different from the number of bytes provided then libcURL will assume that [an error](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEWRITEERROR) has occurred. You may also return the special values `CURL_WRITEFUNC_PAUSE` or `CURL_WRITEFUNC_ERROR`(libcurl >=7.87.0) to pause or cancel the download, respectively.
 
 ## See also
 * [EasyHandle.DownloadStream](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DownloadStream)
