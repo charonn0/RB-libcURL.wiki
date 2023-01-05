@@ -39,6 +39,6 @@ This example performs an asynchronous HTTP GET in a console application, and pri
   Loop Until curl.IsTransferComplete
 
   If curl.GetStatusCode <> 200 Then 
-    Print("HTTP Status: " + Str(curl.GetStatusCode))
+    Print("HTTP Status: " + Str(curl.LastStatusCode))
   End If
 ```
