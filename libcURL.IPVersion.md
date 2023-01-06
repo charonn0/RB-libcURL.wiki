@@ -11,7 +11,7 @@ Protected Enum IPVersion
 ## Remarks
 Used in the [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle) class to control the Internet Protocol version to use.
 
-|ConnectionType|Comment|
+|IPVersion|Comment|
 |--------------|-------|
 |`Whatever`|Let libcURL decide (default)|
 |`V4`|IPv4|
