@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Gets and sets the [SSL/TLS version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLVersion) to use.
+Gets and sets the [SSL/TLS version](https://github.com/charonn0/RB-libcURL/wiki/libcURL.SSLVersion) to use. The default is to let libcurl decide.
 
 
 
