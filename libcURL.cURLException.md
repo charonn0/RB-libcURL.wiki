@@ -25,7 +25,7 @@ This exception type will be raised if a required libcURL function call returns a
 |REQUEST_INDEX_OUT_OF_BOUNDS|`-14`|There was no such request number.|
 |NO_SUCH_HEADER|`-16`|No such response header exists.|
 |NO_HEADERS|`-17`|No response headers have been received at all.|
-|INCONCEIVABLE|`-15`|The unlikely event that an unlikely event would occur, even being as unlikely as it was as previously mentioned, has, in fact, occurred. Please report all occurrences of this occurring.|
+|INCONCEIVABLE|`-15`|The unlikely event that an unlikely event would occur, even being as unlikely as it was as previously mentioned, has, in fact, occurred. Please report all occurrences of this occurrence.|
 
 If an `EasyHandle` with [UseErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UseErrorBuffer) set to `True` is passed to the `Constructor` then the contents of the error buffer are copied to the `Message` property.
 
