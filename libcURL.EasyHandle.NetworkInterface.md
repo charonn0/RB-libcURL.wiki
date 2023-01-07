@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-[Gets](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo) and [sets](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) the local [network interface](http://docs.xojo.com/index.php/NetworkInterface) to be used for connections.
+[Gets](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo) and [sets](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) the local [network interface](https://documentation.xojo.com/api/networking/networkinterface.html#networkinterface) to be used for connections.
 
 ## See also
 * [CURLOPT_INTERFACE](http://curl.haxx.se/libcurl/c/CURLOPT_INTERFACE.html) in the libcURL documentation.
