@@ -15,7 +15,7 @@ By default, libcURL will decide when to use SSL based on the URL and other heuri
 |`SSLControlConnectionOnly`|Force FTP control connections to use SSL|
 |`SSLForceAll`|Force all connections to use SSL|
 
-This property does not control whether libcURL validates SSL certificates. For that, use [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure).
+This property does not control whether libcURL validates SSL certificates. For that, use [EasyHandle.Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure).
 
 Not all supported protocols, notably HTTP, can upgrade existing sessions. For these protocols use the protocol-specific SSL scheme in the URI (i.e. HTTP**S** instead of HTTP)
 
@@ -29,5 +29,6 @@ This example sets the EasyHandle to use SSL for all connections:
 ```
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
+* [EasyHandle.CA_List](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_List)
+* [EasyHandle.CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)
 * [CURLOPT_USE_SSL](http://curl.haxx.se/libcurl/c/CURLOPT_USE_SSL.html) in the libcURL documentation.
