@@ -10,7 +10,7 @@ Many features are accessed by calling the [EasyHandle.SetOption](https://github.
 |`--anyauth`, `--basic`, `--digest`, `--negotiate`, `--ntlm`, `--ntlm-wb`|[cURLSession.HTTPAuthenticationMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.HTTPAuthenticationMethod)|
 |`-a`, `--append`|`SetOption(libcURL.Opts.APPEND, True)`|
 |`--aws-sigv4`|`SetOption(libcURL.Opts.AWS_SIGV4, "provider1:provider2")`|
-|`--cacert`, `--capath`|[EasyHandle.CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)|
+|`--cacert`, `--capath`|[EasyHandle.CA_List](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_List), [EasyHandle.CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CA_ListFile)|
 |`--cert-status`|`SetOption(libcURL.Opts.SSL_VERIFYSTATUS, True)`|
 |`--cert-type`|`SetOption(libcURL.Opts.SSLCERTTYPE, "PEM")`|
 |`-E`, `--cert`|`SetOption(libcURL.Opts.SSLCERT, ClientCertFile)`|
