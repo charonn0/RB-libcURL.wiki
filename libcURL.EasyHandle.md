@@ -101,7 +101,7 @@ This example synchronously downloads a URL directly into a file on the user's de
 * [ProxyEngine As libcURL.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
 * [RemoteIP As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.RemoteIP)
 * [RequestHeaderEngine As libcURL.RequestHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.RequestHeaderEngine)
-* [ResponeHeaderEngine As libcURL.ResponeHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ResponeHeaderEngine)
+* [ResponseHeaderEngine As libcURL.ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ResponseHeaderEngine)
 * [Secure As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
 * [SSLVersion As libcURL.SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLVersion)
 * [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Timeout)
