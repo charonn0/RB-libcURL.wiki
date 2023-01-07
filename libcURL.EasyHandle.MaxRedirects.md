@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Gets and sets the maximum number of redirects to follow.
+Gets and sets the maximum number of redirects to follow. The default is `-1`, which means unlimited.
 
 ## See also
 * [CURLOPT_MAXREDIRS](http://curl.haxx.se/libcurl/c/CURLOPT_MAXREDIRS.html) in the libcURL documentation.
