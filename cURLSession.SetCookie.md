@@ -10,7 +10,7 @@
 |----|----|-------|
 |Name|String|The name of the cookie.|
 |Value|String|The value of the cookie.|
-|Domain|String|The [domain](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-Cookies#domain-name-matching) of the cookie.|
+|Domain|String|The [domain](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) of the cookie.|
 |Expires|Date|Optional. If specified, the expiration date of the cookie.|
 |Path|String|Optional. If specified, the path of the cookie.|
 |HTTPOnly|Boolean|Optional. If specified, whether the cookie shall have the `httpOnly` flag.|

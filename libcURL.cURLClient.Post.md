@@ -66,7 +66,7 @@ End If
 ```
 
 ## See also
-* [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-POST)
+* [HTTP POST Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
 * [EasyHandle.SetFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetFormData)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)
 * [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)

@@ -40,7 +40,7 @@ The protocol is inferred by libcURL; explicitly specify the protocol in the `URL
 If the `URL` parameter is empty (`""`) then the previous URL is reused; if there is no previous URL then the transfer will fail with error code [`CURLE_URL_MALFORMAT`](http://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLEURLMALFORMAT)(3). If the previous transfer involved any sort of redirection then the "previous URL" is the URL enclosed in the final redirect.
 
 ## See also
-* [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/FTP-Upload)
+* [FTP upload example](https://github.com/charonn0/RB-libcURL/wiki/FTP-Upload-Example)
 * [cURLClient.Get](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Get)
 * [cURLClient.Head](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Head)
 * [cURLClient.Post](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient.Post)

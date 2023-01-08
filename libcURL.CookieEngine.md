@@ -12,7 +12,7 @@ The cookie engine works much like that in a web browser: automatically collectin
 
 You may add/update cookies by calling the [SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.SetCookie) method. Existing cookies with the same name and domain are overwritten.
 
-You should always specify a [domain name](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-Cookies#domain-name-matching) when setting cookies, especially if you are connecting to multiple domains. Cookies without a domain (`""`) will be sent to **all** hosts, will **not** be updated if a website uses the `Set-Cookie:` header, and will be sent **in addition** to any same-named cookies which _do_ specify a domain.
+You should always specify a [domain name](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) when setting cookies, especially if you are connecting to multiple domains. Cookies without a domain (`""`) will be sent to **all** hosts, will **not** be updated if a website uses the `Set-Cookie:` header, and will be sent **in addition** to any same-named cookies which _do_ specify a domain.
 
 Cookies may have an explicit expiration date; those without one expire at the end of the session. Expired cookies are discarded by the cookie engine; to delete a specific cookie you may [change its expiration date](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Expiry) to a point in the past (Note: 1/1/1970 00:00:00 GMT is the earliest valid expiration date.)
 
@@ -45,4 +45,4 @@ The cookie engine can optionally load and store cookies in a text file (Netscape
 * [cURLSession.SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetCookie)
 * [cURLSession.GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetCookie)
 * [HTTP Cookie specification](http://curl.haxx.se/rfc/cookie_spec.html) in the libcURL documentation.
-* [HTTP Cookies Example](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-Cookies)
+* [HTTP Cookies Example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example)

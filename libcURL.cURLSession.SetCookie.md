@@ -23,4 +23,4 @@ Calls [CookieEngine.SetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcU
 ## See also
 * [cURLSession.GetCookie](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetCookie)
 * [cURLSession.Cookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Cookies)
-* [HTTP Cookies example](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-Cookies#read-a-cookie)
+* [HTTP Cookies example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#read-a-cookie)
