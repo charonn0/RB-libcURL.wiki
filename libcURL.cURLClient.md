@@ -68,10 +68,10 @@ Each instance of cURLClient can process one transfer at a time. Attempting to in
 * [Yield As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Yield)
 
 ## Examples
-* [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/HTTP-GET-Example)
-* [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/HTTP-POST-Example)
-* [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/FTP-Download-Example)
-* [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/FTP-Upload-Example)
+* [HTTP GET](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-GET)
+* [HTTP POST](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-POST)
+* [FTP Download](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/FTP-Download)
+* [FTP Upload](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/FTP-Upload)
 
 ## See also
 * [cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession)

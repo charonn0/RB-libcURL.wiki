@@ -16,7 +16,7 @@ Protected Function CompareDomains(Hostname1 As String, Hostname2 As String, Opti
 Returns `True` if the domains match, otherwise returns False.
 
 ## Remarks
-Compares `Hostname1` and `Hostname2` to determine whether they belong to the same subdomain. Refer to the [HTTP cookies example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-Cookies-Example#domain-name-matching) for a discussion of how domains are compared.
+Compares `Hostname1` and `Hostname2` to determine whether they belong to the same subdomain. Refer to the [HTTP cookies example](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-Cookies#domain-name-matching) for a discussion of how domains are compared.
 
 libcurl needs a `curl_easy` handle to URLdecode data. If `EasyItem` is not `Nil`, then the `EasyItem` is used; otherwise a new `EasyHandle` is constructed.
 

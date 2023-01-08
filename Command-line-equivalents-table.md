@@ -95,7 +95,7 @@ Many features are accessed by calling the [EasyHandle.SetOption](https://github.
 |`--metalink`|N/A| 
 |`--netrc-file`, `--netrc-optional`|`SetOption(libcURL.Opts.NETRC_FILE, "/tmp/magic-netrc")`|
 |`-n`, `--netrc`|`SetOption(libcURL.Opts.NETRC, 1)`|
-|`-:`, `--next`|See: [multiple simultaneous transfers example](https://github.com/charonn0/RB-libcURL/wiki/Multiple-Simultaneous-Transfers).| 
+|`-:`, `--next`|See: [multiple simultaneous transfers example](https://github.com/charonn0/RB-libcURL/wiki/examples/Multiple-Simultaneous-Transfers).| 
 |`--no-alpn`|`SetOption(libcURL.Opts.SSL_ENABLE_ALPN, False)`|
 |`-N`, `--no-buffer`|N/A| 
 |`--no-keepalive`|`SetOption(libcURL.Opts.TCP_KEEPALIVE, False)`|

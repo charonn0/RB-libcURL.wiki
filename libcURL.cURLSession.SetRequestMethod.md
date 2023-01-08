@@ -19,4 +19,4 @@ Overrides the request method used by libcurl. The behavior of this feature depen
 To reset the default method, pass the empty string (`""`).
 
 ## See also
-* [HTTP TRACE example](https://github.com/charonn0/RB-libcURL/wiki/HTTP-TRACE-Example)
+* [HTTP TRACE example](https://github.com/charonn0/RB-libcURL/wiki/examples/protocols/HTTP-TRACE)
