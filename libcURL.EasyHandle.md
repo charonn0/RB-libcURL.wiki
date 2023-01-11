@@ -105,6 +105,7 @@ This example synchronously downloads a URL directly into a file on the user's de
 * [Secure As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Secure)
 * [SSLVersion As libcURL.SSLVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SSLVersion)
 * [Timeout As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Timeout)
+* [UploadLength As Int64](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadLength)
 * [UploadMode As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadMode)
 * [UploadStream As Readable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.UploadStream)
 * [URL As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.URL)
