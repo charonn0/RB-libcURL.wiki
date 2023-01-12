@@ -18,6 +18,4 @@ Passing no parameters will create a brand-new instance with default values.
 ## Remarks
 Creates a new instance of a cURLSession. If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
-If you pass an instance of EasyHandle then the new instance will take ownership of the EasyHandle and use it to conduct transfers.
-
-In every case the cURManager will add handlers to all EasyHandle events except `DataAvailable`, `DataNeeded`, and `SeekStream`.
+If you pass an instance of EasyHandle then the new instance will take ownership of the EasyHandle and use it to conduct transfers. The EasyHandle will be reset before being used. To use a specific instance of EasyHandle without resetting its options, assign the instance to the [EasyHandle property](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.EasyHandle). 
