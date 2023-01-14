@@ -38,7 +38,7 @@ The cookie engine can optionally load and store cookies in a text file (Netscape
 * [WriteCookies](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.WriteCookies)
 
 ## Properties
-* [Enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
+* [Enabled As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine.Enabled)
 
 ## See also
 * [EasyHandle.CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CookieEngine)
