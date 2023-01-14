@@ -14,11 +14,11 @@ This class represents a single response header.
 * [Owner](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Owner)
 
 ## Properties
-* [Amount](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Amount)
-* [Index](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Index)
-* [Name](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Name)
-* [Origin](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Origin)
-* [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Value)
+* [Amount As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Amount)
+* [Index As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Index)
+* [Name As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Name)
+* [Origin As libcURL.HeaderOriginType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Origin)
+* [Value As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeader.Value)
 
 ## See also
 * [ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine) class
