@@ -58,7 +58,7 @@ To POST other kinds of data use the [Put() method](https://github.com/charonn0/R
 
 ```realbasic
 Dim curl As New cURLClient
-Call curl.SetRequestMethod("POST")
+curl.SetRequestMethod("POST")
 curl.RequestHeaders.SetHeader("Content-Type", "text/plain") ' set the data type
 If Not curl.Put("http://api.example.com", TheDataAsMemoryBlock) Then ' use the Put() method instead of Post()
   MsgBox("Error")

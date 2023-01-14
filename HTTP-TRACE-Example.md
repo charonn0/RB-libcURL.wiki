@@ -3,7 +3,7 @@ This example performs a synchronous HTTP TRACE request on the calling thread. TR
 
 ```realbasic
   Dim curl As New cURLClient
-  Call curl.SetRequestMethod("TRACE")
+  curl.SetRequestMethod("TRACE")
   If curl.Get("http://www.example.com/") Then ' download semantics
     Dim tracereply As String = curl.GetDownloadedData()
   Else
@@ -15,7 +15,7 @@ This example performs an asynchronous HTTP TRACE request in a console applicatio
 
 ```realbasic
   Dim curl As New cURLClient
-  Call curl.SetRequestMethod("TRACE")
+  curl.SetRequestMethod("TRACE")
   curl.Get("http://www.example.com/", stdout) ' stdout implements Writeable
   Do
     App.DoEvents() ' async transfers require an event loop!

@@ -18,7 +18,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
-  Call c.SetRequestMethod("TOP 1 0")
+  c.SetRequestMethod("TOP 1 0")
   If c.Get("pop3://pop.example.com") Then
     Dim emailheader As String = c.GetDownloadedData
     MsgBox("Email headers retrieved successfully.")
@@ -44,7 +44,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
-  Call c.SetRequestMethod("DELE")
+  c.SetRequestMethod("DELE")
   If c.Head("pop3://pop.example.com/1") Then
     MsgBox("Message deleted successfully.")
   Else
@@ -57,7 +57,7 @@ These examples demonstrate libcurl's basic support for listing, retrieving, and 
   Dim c As New cURLClient
   c.Username = "Bob"
   c.Password = "seekrit"
-  Call c.SetRequestMethod("NOOP")
+  c.SetRequestMethod("NOOP")
   If c.Head("pop3://pop.example.com/1") Then
     MsgBox("POP3 no-operation sent successfully.")
   Else

@@ -54,7 +54,7 @@ This example sets a cookie named `foo` with the value `bar` for all domain names
 ```realbasic
 Dim curl As New cURLClient
 curl.Cookies.Enabled = True
-Call curl.SetCookie("foo", "bar", ".example.com") ' set a cookie
+curl.SetCookie("foo", "bar", ".example.com") ' set a cookie
 If Not curl.Get("http://www.example.com/") Then
   MsgBox(libcURL.FormatError(curl.LastError))
 End If
