@@ -12,7 +12,6 @@ This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-shar
 `EasyHandles` that are added to a `ShareHandle` instance may share SSL session data, DNS caches, connection pools, and/or HTTP cookies. By default nothing is shared. You must enable the share options you want **before** adding any EasyHandles to the share. Doing so after will raise an error (`CURLSHE_IN_USE` (2))
 
 ## Methods
-* [~~AddItem~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddItem)
 * [AddTransfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.AddTransfer)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.Constructor)
@@ -20,7 +19,6 @@ This class wraps the [curl_share API](http://curl.haxx.se/libcurl/c/libcurl-shar
 * [Handle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Handle)
 * [HasTransfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.HasTransfer)
 * [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError)
-* [~~RemoveItem~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveItem)
 * [RemoveTransfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.RemoveTransfer)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle.SetOption)
 
