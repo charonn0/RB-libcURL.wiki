@@ -24,7 +24,6 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [TransferComplete](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.TransferComplete)
 
 ## Methods
-* [~~AddItem~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddItem)
 * [AddTransfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.AddTransfer)
 * [Close](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Close)
 * [Constructor](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Constructor)
@@ -37,7 +36,6 @@ Using a multistack allows single-threaded apps (like RB apps) to use libcURL in 
 * [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.Perform)
 * [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce)
 * [QueryInterval](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.QueryInterval)
-* [~~RemoveItem~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveItem)
 * [RemoveTransfer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveTransfer)
 * [SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.SetOption)
 
