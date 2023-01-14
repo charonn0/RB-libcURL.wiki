@@ -24,13 +24,13 @@ You may pass this class directly to EasyHandle.SetOption.
 * [SetSafe](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.SetSafe)
 
 ## Properties
-* [Basic](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Basic)
-* [Bearer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Bearer)
-* [Digest](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Digest)
-* [Digest_IE](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Digest_IE)
-* [Negotiate](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Negotiate)
-* [NTLM](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.NTLM)
-* [NTLM_WB](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.NTLM_WB)
+* [Basic As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Basic)
+* [Bearer As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Bearer)
+* [Digest As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Digest)
+* [Digest_IE As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Digest_IE)
+* [Negotiate As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Negotiate)
+* [NTLM As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.NTLM)
+* [NTLM_WB As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.NTLM_WB)
 
 ## See also
 * [EasyHandle.GetAuthMethods](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetAuthMethods)
