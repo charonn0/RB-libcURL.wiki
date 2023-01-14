@@ -29,8 +29,8 @@ Form elements whose value is a reference to a `Readable` object will only be rea
 ## Example
 ```realbasic
   Dim form As New libcURL.MultipartForm
-  Call form.AddElement("username", "Bob")
-  Call form.AddElement("password", "seekrit")
+  form.AddElement("username", "Bob")
+  form.AddElement("password", "seekrit")
   Dim formdata As String = form.Serialize
 ```
 After running, the contents of the `formdata` String will be:

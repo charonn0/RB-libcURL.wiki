@@ -41,8 +41,8 @@ This example creates two instances of EasyHandle and then adds both of them to a
   easy2.CookieEngine.Enabled = True
   
   share.ShareCookies = True ' must enable the share type before adding EasyHandles
-  Call share.AddTransfer(easy1)
-  Call share.AddTransfer(easy2)
+  share.AddTransfer(easy1)
+  share.AddTransfer(easy2)
   
   easy1.URL = "www.example.com/file.html"
   easy2.URL = "www.example.com/image.png"
@@ -60,8 +60,8 @@ This example creates two instances of EasyHandle and then adds both of them to a
   b1.Close
   b2.Close
   
-  Call share.RemoveTransfer(easy1)
-  Call share.RemoveTransfer(easy2)
+  share.RemoveTransfer(easy1)
+  share.RemoveTransfer(easy2)
 ```
 
 ## See also

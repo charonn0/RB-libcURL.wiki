@@ -18,8 +18,8 @@ e.g.
 
 ```realbasic
 Dim frm As New libcURL.MultipartForm
-Call frm.AddElement("username", "Bob")
-Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
+frm.AddElement("username", "Bob")
+frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
 Dim curl As New libcURL.EasyHandle
 Call curl.SetOption(libcURL.Opts.HTTPPOST, frm)
 Call curl.Perform("http://www.example.com/submit.php", 5)

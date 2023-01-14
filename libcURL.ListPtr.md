@@ -14,8 +14,8 @@ Once the list is constructed you can pass it to the [EasyHandle.SetOption](https
 e.g. this sets some HTTP headers for an EasyHandle:
 ```realbasic
 Dim headers As New libcURL.ListPtr
-Call headers.Append("X-Hello: World")
-Call headers.Append("X-Goodbye: Cruel World")
+headers.Append("X-Hello: World")
+headers.Append("X-Goodbye: Cruel World")
 Dim curlget As New libcURL.EasyHandle
 Call curlget.SetOption(libcURL.Opts.HTTPHEADER, headers)
 Call curlget.Perform("http://www.example.com/", 5)

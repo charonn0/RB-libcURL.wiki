@@ -2,10 +2,10 @@
 
 ## Method Signatures
 ```realbasic
- Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
- Function AddElement(Name As String, Value As FolderItem, FileName As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
- Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary) As Boolean
- Function AddElement(Name As String, Value As libcURL.MIMEMessage, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
+ Sub AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary)
+ Sub AddElement(Name As String, Value As FolderItem, FileName As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary)
+ Sub AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil, Encoding As libcURL.TransferEncoding = libcURL.TransferEncoding.Binary)
+ Sub AddElement(Name As String, Value As libcURL.MIMEMessage, AdditionalHeaders As libcURL.ListPtr = Nil)
  ```
 
 ## Parameters
@@ -45,9 +45,6 @@
 |Value|MIMEMessage|Another `MIMEMessage` to be used as a sub-part.|
 |AdditionalHeaders|[ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)|Optional. Additional MIME headers to include in the part.|
 
-## Return value
-Returns `True` if the operation succeeded. Check `MIMEMessage.LastError` for the error number if this method returns `False`.
-
 ## Remarks
 Pass a string to set a string part or a folderitem to set a file upload part. You may also pass a `Readable` object to have libcURL read from when the message part contents are needed, or a subordinate `MIMEMessage` to be encoded as a sub-part.
 
@@ -59,16 +56,16 @@ This example POSTs an HTTP form containing a string part, a file part with addit
 ```realbasic
   Dim c As New cURLClient
   Dim form As New libcURL.MIMEMessage(c.EasyHandle)
-  Call form.AddElement("Username", "Bob")
+  form.AddElement("Username", "Bob")
   
   Dim mimeheaders As New libcURL.ListPtr
-  Call mimeheaders.Append("X-Custom-Header: CustomValue")
+  mimeheaders.Append("X-Custom-Header: CustomValue")
   Dim file As FolderItem = GetOpenFolderItem("")
-  Call form.AddElement("Upload", file, "", "", mimeheaders)
+  form.AddElement("Upload", file, "", "", mimeheaders)
   
   Dim testdata As MemoryBlock = "This is a test buffer."
   Dim stream As New BinaryStream(testdata)
-  Call form.AddElement("Stream", stream, stream.Length)
+  form.AddElement("Stream", stream, stream.Length)
   
   If c.Post("http://www.example.com/submit.php", form) Then
     MsgBox("Success!")

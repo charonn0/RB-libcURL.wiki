@@ -5,7 +5,7 @@ Function SendEmail(ToAddress As String, FromAddress As String, Subject As String
   Dim CRLF As String = EndOfLine.Windows
   Dim curl As New cURLClient
   Dim r As New libcURL.ListPtr
-  Call r.Append("<" + ToAddress + ">")
+  r.Append("<" + ToAddress + ">")
   If Not curl.SetOption(libcURL.Opts.MAIL_RCPT, r) Then Return curl.LastError
   If Not curl.SetOption(libcURL.Opts.MAIL_FROM, FromAddress) Then Return curl.LastError
   Dim Data As String = _

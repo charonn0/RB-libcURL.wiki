@@ -2,11 +2,11 @@
 
 ## Method Signatures
 ```realbasic
- Function AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
- Function AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
- Function AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
- Function AddElement(Name As String, ByRef Value As MemoryBlock, Filename As String, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil) As Boolean
- Function AddElement(Name As String, Values() As FolderItem) As Boolean
+ Sub AddElement(Name As String, Value As String, AdditionalHeaders As libcURL.ListPtr = Nil)
+ Sub AddElement(Name As String, Value As FolderItem, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil)
+ Sub AddElement(Name As String, ValueStream As Readable, ValueSize As Integer, Filename As String = "", ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil)
+ Sub AddElement(Name As String, ByRef Value As MemoryBlock, Filename As String, ContentType As String = "", AdditionalHeaders As libcURL.ListPtr = Nil)
+ Sub AddElement(Name As String, Values() As FolderItem) As Boolean
 ```
 
 ## Parameters
@@ -50,9 +50,6 @@
 |Name|String|The name of the form element (i.e. the `name` attribute of the HTML `<input>` tag)|
 |Values|FolderItem array|An array of FolderItems which will be encoded as a nested form.|
 
-## Return value
-Returns `True` if the operation succeeded. Check `MultipartForm.LastError` for the error number if this method returns `False`.
-
 ## Remarks
 Pass a string to set a string element or a folderitem to set a file upload element. You may also pass a `Readable` object to have libcURL read from when the form element contents are needed, a pointer to a memory buffer that already contains file data, or an array of FolderItems to be encoded as MIME attachments in a nested form.
 
@@ -63,18 +60,18 @@ This example POSTs an HTTP form containing a string part, a file part with addit
 
 ```realbasic
   Dim form As New libcURL.MultipartForm
-  Call form.AddElement("Username", "Bob")
+  form.AddElement("Username", "Bob")
   
   Dim mimeheaders As New libcURL.ListPtr
-  Call mimeheaders.Append("X-Custom-Header: CustomValue")
+  mimeheaders.Append("X-Custom-Header: CustomValue")
   Dim file As FolderItem = GetOpenFolderItem("")
-  Call form.AddElement("Upload", file, "", mimeheaders)
+  form.AddElement("Upload", file, "", mimeheaders)
   
   Dim testdata As MemoryBlock = "This is a test buffer."
-  Call form.AddElement("Buffer", testdata, "buffer.txt", "text/plain")
+  form.AddElement("Buffer", testdata, "buffer.txt", "text/plain")
   
   Dim stream As New BinaryStream(testdata)
-  Call form.AddElement("Stream", stream, stream.Length)
+  form.AddElement("Stream", stream, stream.Length)
   
   Dim c As New cURLClient
   If c.Post("http://www.example.com/submit.php", form) Then

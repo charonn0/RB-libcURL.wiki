@@ -19,8 +19,8 @@ e.g.
 ```realbasic
 Dim curl As New libcURL.EasyHandle
 Dim frm As New libcURL.MIMEMessage(curl)
-Call frm.AddElement("username", "Bob")
-Call frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
+frm.AddElement("username", "Bob")
+frm.AddElement("fileupload", SpecialFolder.Desktop.Child("foo.bin"))
 Call curl.SetOption(libcURL.Opts.MIMEPOST, frm)
 Call curl.Perform("http://www.example.com/submit.php", 5)
 ```

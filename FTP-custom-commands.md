@@ -5,10 +5,10 @@ Commands are formatted as a linked list of strings which will be passed verbatim
 
 ```realbasic
   Dim lst As New libcURL.ListPtr
-  Call lst.Append("CWD public_html")
-  Call lst.Append("MKD old")
-  Call lst.Append("RNFR index.html")
-  Call lst.Append("RNTO old/index.html")
+  lst.Append("CWD public_html")
+  lst.Append("MKD old")
+  lst.Append("RNFR index.html")
+  lst.Append("RNTO old/index.html")
 ```
 
 You then pass the list to [`EasyHandle.SetOption`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) with option numbers [`libcURL.Opts.QUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_QUOTE.html), [`libcURL.Opts.PREQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_PREQUOTE.html), or [`libcURL.Opts.POSTQUOTE`](http://curl.haxx.se/libcurl/c/CURLOPT_POSTQUOTE.html).
@@ -22,7 +22,7 @@ This example deletes a file from a FTP server by sending the `DELE` verb.
   Dim RemoteFile As String = "file.bin"
   Dim curl As New cURLClient
   Dim cmds As New libcURL.ListPtr
-  Call cmds.Append("DELE " + RemoteFile)
+  cmds.Append("DELE " + RemoteFile)
   Call curl.SetOption(libcURL.Opts.POSTQUOTE, cmds)
   If Not curl.Head(Server) Then ' HEAD a directory = CWD directory
     MsgBox(libcURL.FormatError(curl.LastError))
@@ -37,8 +37,8 @@ This example renames the remote file by sending the `RNFR` and `RNTO` FTP verbs.
   Dim NewName As String = "file2.bin"
   Dim curl As New cURLClient
   Dim cmds As New libcURL.ListPtr
-  Call cmds.Append("RNFR " + RemoteFile) ' Rename-From
-  Call cmds.Append("RNTO " + NewName) ' Rename-To
+  cmds.Append("RNFR " + RemoteFile) ' Rename-From
+  cmds.Append("RNTO " + NewName) ' Rename-To
   Call curl.SetOption(libcURL.Opts.POSTQUOTE, cmds)
   If Not curl.Head(Server) Then ' HEAD a directory = CWD directory
     MsgBox(libcURL.FormatError(curl.LastError))

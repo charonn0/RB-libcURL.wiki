@@ -2,16 +2,13 @@
 
 ## Method Signature
 ```realbasic
- Function ExcludeHost(Hostname As String) As Boolean
+ Sub ExcludeHost(Hostname As String)
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Hostname|String|A hostname which should be excluded from proxying|
-
-## Return value
-Returns `True` if the operation succeeded. 
 
 ## Remarks
 Specify the hostname only; i.e. if the URL is `http://www.example.com/index.html` then `www.example.com` is the hostname.
