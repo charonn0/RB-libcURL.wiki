@@ -17,10 +17,10 @@
 Return `True` to abort the transfer.
 
 ## Remarks
-This event is raised in response to libcURL invoking [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). 
+This event is raised in response to libcURL invoking [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback). 
 
 ## See also
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
-* [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle).[ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback)
+* [EasyHandle.curlProgress](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.curlProgress)
+* [EasyHandle.ProgressCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProgressCallback)
 * [`CURLOPT_XFERINFOFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/CURLOPT_XFERINFOFUNCTION.html)
 * [`CURLOPT_PROGRESSFUNCTION` in the libcURL documentation](http://curl.haxx.se/libcurl/c/CURLOPT_PROGRESSFUNCTION.html) (older versions)
