@@ -2,16 +2,13 @@
 
 ## Method Signature
 ```realbasic
- Function AddTransfer(Transfer As EasyHandle) As Boolean
+ Sub AddTransfer(Transfer As EasyHandle)
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |Transfer|[EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)|The `EasyHandle` to be added|
-
-## Return value
-Returns `True` if the operation succeeded. Check the [LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) property of the `Item` for the error number if this method returns `False`.
 
 ## Remarks
 Adds the `Transfer` to the share.
