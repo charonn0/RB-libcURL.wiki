@@ -27,17 +27,17 @@ To exclude a specific domain or IP address from proxying call the `ExcludeHost` 
 * [~~SetProxyHeader~~](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.SetProxyHeader)
 
 ## Properties
-* [Address](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Address)
-* [CA_List](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.CA_List)
-* [CA_ListFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.CA_ListFile)
-* [HTTPTunnel](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.HTTPTunnel)
-* [Password](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Password)
-* [Port](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Port)
-* [Secure](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Secure)
-* [ServiceName](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ServiceName)
-* [Type](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)
-* [UnifiedHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.UnifiedHeaders)
-* [Username](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Username)
+* [Address As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Address)
+* [CA_List As MemoryBlock](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.CA_List)
+* [CA_ListFile As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.CA_ListFile)
+* [HTTPTunnel As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.HTTPTunnel)
+* [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Password)
+* [Port As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Port)
+* [Secure As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Secure)
+* [ServiceName As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.ServiceName)
+* [Type As libcURL.ProxyType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Type)
+* [UnifiedHeaders As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.UnifiedHeaders)
+* [Username As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ProxyEngine.Username)
 
 ## See also
 * [EasyHandle.ProxyEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ProxyEngine)
