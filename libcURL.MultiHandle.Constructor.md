@@ -8,5 +8,5 @@
 ## Remarks
 Creates a new, empty `MultiHandle`.
 
-If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised
+If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised.
 
