@@ -5,4 +5,6 @@
  Sub Close()
 ```
 ## Remarks
-Removes all remaining EasyHandles from the multi stack but does not destroy the stack. Calling this method will not automatically Close the individual EasyHandles in the stack unless removing the item removes the last reference to the EasyHandle, in which case the EasyHandle is automatically closed by its Destructor.
+Removes all remaining `EasyHandles` from the `MultiHandle` but does not destroy the `MultiHandle`. You may add more `EasyHandles` after calling this method to continue using the `MultiHandle`.
+
+Calling this method does not destroy the individual `EasyHandles` either. They may be reused as well.
