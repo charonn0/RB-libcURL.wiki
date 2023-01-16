@@ -6,7 +6,7 @@
  'Sub Constructor(GlobalInitFlags As Integer = libcURL.CURL_GLOBAL_DEFAULT)
 ```
 ## Remarks
-Initializes libcURL and creates a new curl multi stack.
+Creates a new, empty `MultiHandle`.
 
 If libcURL is not available at runtime, a `PlatformNotSupportedException` will be raised
 
