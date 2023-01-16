@@ -6,8 +6,7 @@
 ```
 
 ## Remarks
-Calling `MultiHandle.Perform` will activate a timer which calls [MultiHandle.PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) on the multistack until
-the last item is Removed from the stack. If the stack is not being processed, calling Perform will begin processing the stack. If the stack is already being processed calling Perform will update the PerformTimer period with libcURL's best estimate of an optimum interval. 
+Calling this method will activate a timer which calls [PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce) on the `MultiHandle` until the last item is [removed](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.RemoveTransfer). If the timer is not already running then calling this method starts it, otherwise calling this method will update the timer's period with libcURL's best estimate of an optimum interval. 
 
 ## See also
 * [MultiHandle.PerformOnce](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle.PerformOnce)
