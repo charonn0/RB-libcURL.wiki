@@ -12,7 +12,7 @@
 |NewValue|Variant|The new value for the option number|
 
 ## Return value
-Returns `True` if the operation succeeded. Check [EasyHandle.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
+Returns `True` if the operation succeeded. Check [MultiHandle.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.LastError) for the error number if this method returns `False`.
 
 ## Remarks
 Calls [curl_multi_setopt](http://curl.haxx.se/libcurl/c/curl_multi_setopt.html). 
