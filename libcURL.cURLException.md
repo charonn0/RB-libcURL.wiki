@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```realbasic
- Protected Class libcURL.cURLException
+ Protected Class cURLException
  Inherits RuntimeException
 ```
 
