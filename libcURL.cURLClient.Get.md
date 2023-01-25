@@ -14,7 +14,7 @@
 |WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
 ## Return value
-The synchronous version of this method returns `True` on success.
+The synchronous version of this method returns `True` on success. Check [cURLClient.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastError) if this method returns `False`.
 
 ## Remarks
 Performs a download using protocol-appropriate semantics (http `GET`, ftp `RETR`, etc.) 
