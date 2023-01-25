@@ -30,7 +30,7 @@
 
 
 ## Return value
-The synchronous versions of this method return `True` on success..
+The synchronous versions of this method return `True` on success. Check [cURLClient.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastError) if this method returns `False`.
 
 ## Remarks
 Upload the stream represented by `ReadFrom` or the data represented by `Data` using protocol-appropriate semantics (http `PUT`, ftp `STOR`, etc.) 
