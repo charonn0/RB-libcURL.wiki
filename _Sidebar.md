@@ -1,4 +1,5 @@
 ## [Overview](https://github.com/charonn0/RB-libcURL/wiki)
+<sup>Entry-level points of interest denoted by "☜"</sup>
 * [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL)
     * [cURLSession](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession)
       * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)☜
