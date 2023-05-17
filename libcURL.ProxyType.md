@@ -3,12 +3,14 @@
 ## Enumeration
 ```realbasic
 Protected Enum ProxyType
-  HTTP
-  HTTP1_0
-  SOCKS4
-  SOCKS4A
-  SOCKS5
-  SOCKS5_HOSTNAME
+  HTTP=0
+  HTTP1_0=1
+  HTTPS=2
+  HTTPS2=3
+  SOCKS4=4
+  SOCKS5=5
+  SOCKS4A=6
+  SOCKS5_HOSTNAME=7
 ```
 
 
