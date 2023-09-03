@@ -19,7 +19,7 @@ Many features are accessed by calling the [EasyHandle.SetOption](https://github.
 |`--compressed`|[EasyHandle.HTTPCompression](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPCompression)|
 |`-K`, `--config`|N/A| 
 |`--connect-timeout`|[EasyHandle.ConnectionTimeout](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ConnectionTimeout)|
-|`--connect-to`|`SetOption(libcURL.Opts.CONNECT_TO, listOfConnectors)` (use the [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)) class to create the list)|
+|`--connect-to`|`SetOption(libcURL.Opts.CONNECT_TO, listOfConnectors)` (use the [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr) class to create the list)|
 |`-C`, `--continue-at`|`SetOption(libcURL.Opts.RESUME_FROM, 200)`|
 |`-c`, `--cookie-jar`, `-b`, `--cookie`, `-j`, `--junk-session-cookies`|[CookieEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CookieEngine)|
 |`--create-dirs`|N/A| 
