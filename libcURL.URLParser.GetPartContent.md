@@ -19,4 +19,4 @@ The contents of the requested URL part.
 ## Remarks
 This method allows you specify custom options when reading a URL part (as opposed to using the class properties.)
 
-`Flags` may be zero or more of the following class constants: `CURLU_DEFAULT_PORT`, `CURLU_DEFAULT_SCHEME`, `CURLU_NO_DEFAULT_PORT`, or `CURLU_URLDECODE`. Refer to the [libcurl documentation](https://curl.haxx.se/libcurl/c/curl_url_get.html#FLAGS) for a description of these flags.
+The `Flags` parameter can be a bitmask of one or more parser flags. Refer to the [libcurl documentation](https://curl.se/libcurl/c/curl_url_get.html#FLAGS) for information about what flags are available and what they do.
