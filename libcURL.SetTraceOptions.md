@@ -11,7 +11,9 @@
 |TraceOptions|String|The option string to use.|
 
 ## Remarks
-The `TraceOptions` parameter is a comma-delimited list of component names. Names are case-insensitive and unrecognized names are ignored. The special name `"all"` applies to all components. Names may be prefixed with `+` or `-` to enable or disable detailed logging for a component.
+This method is only available in libcURL 8.3.0 or newer.
+
+The `TraceOptions` parameter is a comma-delimited list of component names. Names are case-insensitive and unrecognized names are ignored. The special name `"all"` applies to all components. Names may be prefixed with `+` or `-` to enable or disable detailed logging for a component. 
 
 Trace options apply only to transfers where [debug logging is enabled](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose). 
 
