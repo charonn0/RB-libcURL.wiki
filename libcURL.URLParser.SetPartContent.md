@@ -20,4 +20,4 @@ If the URL part was set this method returns True. If it returns False then consu
 ## Remarks
 This method allows you specify custom options when modifying a URL part (as opposed to using the class properties.)
 
-`Flags` may be zero or more of the following class constants: `CURLU_NON_SUPPORT_SCHEME`, `CURLU_URLENCODE`, `CURLU_DEFAULT_SCHEME`, `CURLU_GUESS_SCHEME`, `CURLU_NO_AUTHORITY`(libcurl 7.67.0 and newer), `CURLU_PATH_AS_IS`, or `CURLU_ALLOW_SPACE`. Refer to the [libcurl documentation](https://curl.haxx.se/libcurl/c/curl_url_set.html#FLAGS) for a description of these flags.
+The `Flags` parameter can be a bitmask of one or more parser flags. Refer to the [libcurl documentation](https://curl.se/libcurl/c/curl_url_set.html#FLAGS) for information about what flags are available and what they do.
