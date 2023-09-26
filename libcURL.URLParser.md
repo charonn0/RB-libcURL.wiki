@@ -35,6 +35,7 @@ This class provides access to libcurl's URL parser.
 ## Properties
 * [AnyScheme As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.AnyScheme)
 * [Arguments As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Arguments)
+* [Filename As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Filename)
 * [Fragment As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Fragment)
 * [Hostname As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Hostname)
 * [Password As String](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser.Password)
