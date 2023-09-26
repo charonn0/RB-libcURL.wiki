@@ -5,7 +5,7 @@
       * [cURLClient](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient)☜
     * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle)
       * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
-        * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
+        * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard)
       * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
       * [MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage)
       * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)

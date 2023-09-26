@@ -14,7 +14,7 @@ In addition, this class provides read and write access to certain libcURL variab
 
 ## Subclasses
 * [EasyHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle)
-  * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
+  * [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard)
 * [ListPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ListPtr)
 * [MIMEMessage](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MIMEMessage)
 * [MultiHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle)

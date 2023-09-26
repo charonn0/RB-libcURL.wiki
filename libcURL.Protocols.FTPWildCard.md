@@ -14,7 +14,7 @@ Since this class is a subclass of [EasyHandle](https://github.com/charonn0/RB-li
 
 ```realbasic
   Dim outputdir As FolderItem = SelectFolder()
-  Dim w As New libcURL.Protocols.FTPWildCard
+  Dim w As New libcURL.FTPWildCard
   w.LocalRoot = outputdir
 
   Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLSession.Constructor(EasyHandle)
@@ -36,8 +36,8 @@ You may avoid writing downloaded data to disk by setting the `LocalRoot` propert
 
 ## Event Definitions
 * [DataAvailable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DataAvailable)
-* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.PatternMatch)
-* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.QueueFile)
+* [PatternMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.PatternMatch)
+* [QueueFile](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.QueueFile)
 
 ## Methods
 * [ClearFormData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ClearFormData)
@@ -54,8 +54,8 @@ You may avoid writing downloaded data to disk by setting the `LocalRoot` propert
 * [SetOptionPtr](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOptionPtr)
 
 ## Properties
-* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
+* [CustomMatch As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.CustomMatch)
 * [CWDMethod As libcURL.CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CWDMethod)
-* [LocalRoot As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.LocalRoot)
-* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.OverwriteLocalFiles)
-* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.Remaining)
+* [LocalRoot As FolderItem](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.LocalRoot)
+* [OverwriteLocalFiles As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.OverwriteLocalFiles)
+* [Remaining As Integer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.Remaining)

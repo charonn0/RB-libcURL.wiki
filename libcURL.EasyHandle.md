@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to manage the `EasyHandle` for you. You can implement protocol-specific subclasses of `EasyHandle` and still use the cURLClient class to manage them (e.g. the [`FTPWildCard`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class.)
+This class wraps the [curl_easy API](http://curl.haxx.se/libcurl/c/libcurl-easy.html). The "easy" moniker is more ironic than descriptive; for most transfers you probably want to use the [`cURLClient`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLClient) class to manage the `EasyHandle` for you. You can implement protocol-specific subclasses of `EasyHandle` and still use the cURLClient class to manage them (e.g. the [`FTPWildCard`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard) class.)
 
 An instance of `EasyHandle` is a self-contained "session". It maintains its own caches, options, connections, cookies, etc., and can operate on one URL at a time. To share SSL session data, DNS caches, connection pools, and/or HTTP cookies among several instances of `EasyHandle` refer to the [`ShareHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ShareHandle) class; to share connections refer to the [`MultiHandle`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultiHandle) class.
 
@@ -116,7 +116,7 @@ This example synchronously downloads a URL directly into a file on the user's de
 * [Verbose As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Verbose)
 
 ## See also
-* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard)
+* [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard)
 
 ***
 

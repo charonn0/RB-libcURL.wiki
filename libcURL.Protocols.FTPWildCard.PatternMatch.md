@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols).[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard).PatternMatch
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols).[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard).PatternMatch
 
 ## Event Signature
 ```realbasic
@@ -20,4 +20,4 @@ This event handles the [CURLOPT_FNMATCH_FUNCTION](http://curl.haxx.se/libcurl/c/
 This event is raised when `CustomMatch=True`. It allows you to provide your own pattern-matching code. 
 
 ## See also
-* [FTPWildCard.CustomMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard.CustomMatch)
+* [FTPWildCard.CustomMatch](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard.CustomMatch)

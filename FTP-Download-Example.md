@@ -16,11 +16,11 @@ outputstream.Close()
 
 ## Multiple files using wildcards
 
-This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols.FTPWildCard) class to download all zip files in the remote directory:
+This example uses the [FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard) class to download all zip files in the remote directory:
 
 ```realbasic
   Dim outputdir As FolderItem = SelectFolder()
-  Dim w As New libcURL.Protocols.FTPWildCard
+  Dim w As New libcURL.FTPWildCard
   w.LocalRoot = outputdir
 
   Dim c As New cURLClient(w) ' pass the FTPWildCard to cURLSession.Constructor(EasyHandle)
