@@ -1,4 +1,4 @@
-# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[Protocols](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Protocols).[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard).CustomMatch
+# [libcURL](https://github.com/charonn0/RB-libcURL/wiki/libcURL).[FTPWildCard](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FTPWildCard).CustomMatch
 
 ## Property Declaration
 ```realbasic
