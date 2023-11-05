@@ -20,10 +20,10 @@ libcURL can [pipeline](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Multi
   
   ' add the transfers to a MultiHandle
   Dim m As New libcURL.MultiHandle
-  If Not m.AddTransfer(transfer1) Then Raise New libcURL.cURLException(transfer1)
-  If Not m.AddTransfer(transfer2) Then Raise New libcURL.cURLException(transfer2)
-  If Not m.AddTransfer(transfer3) Then Raise New libcURL.cURLException(transfer3)
-
+  m.AddTransfer(transfer1)
+  m.AddTransfer(transfer2)
+  m.AddTransfer(transfer3)
+  
   ' enable pipelining
   m.HTTPPipelining = True ' or HTTPMultiplexing if using HTTP2
   
