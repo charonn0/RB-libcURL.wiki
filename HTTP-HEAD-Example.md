@@ -20,3 +20,6 @@ This example asynchronously performs an HTTP HEAD request.
   Loop Until curl.IsTransferComplete
   headers = curl.ResponseHeaders
 ```
+
+## See also
+* [ResponseHeaderEngine](https://github.com/charonn0/RB-libcURL/wiki/libcURL.ResponseHeaderEngine) class
