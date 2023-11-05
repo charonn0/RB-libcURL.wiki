@@ -21,8 +21,8 @@ This example performs an asynchronous HTTP TRACE request in a console applicatio
     App.DoEvents() ' async transfers require an event loop!
   Loop Until curl.IsTransferComplete
 
-  If curl.GetStatusCode <> 200 Then 
-    Print("HTTP Status: " + Str(curl.GetStatusCode))
+  If curl.LastStatusCode <> 200 Then 
+    Print("HTTP Status: " + Str(curl.LastStatusCode))
   End If
 ```
 
