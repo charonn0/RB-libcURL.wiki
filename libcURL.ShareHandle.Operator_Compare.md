@@ -17,7 +17,7 @@
 |`Non-zero`|`Self` and `OtherShare` refer to different handles|
 
 ## Remarks
-This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ShareHandle`. 
+This method [overloads the comparison operator](https://documentation.xojo.com/api/math/operator_compare.html)(`=`), permitting direct comparisons between instances of `ShareHandle`. 
 
 ## See also
 * [cURLHandle](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle).[Operator_Compare](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLHandle.Operator_Compare)

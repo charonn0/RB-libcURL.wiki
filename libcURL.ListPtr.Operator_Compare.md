@@ -17,7 +17,7 @@
 |`non-zero`|`Self` and `OtherList` refer to different lists|
 
 ## Remarks
-This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `ListPtr`. 
+This method [overloads the comparison operator](https://documentation.xojo.com/api/math/operator_compare.html)(`=`), permitting direct comparisons between instances of `ListPtr`. 
 
 Empty lists are equal to one another, but not equal to Nil.
 

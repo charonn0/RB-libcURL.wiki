@@ -17,7 +17,7 @@
 |`Non-zero`|`Self` and `OtherMulti` refer to different handles|
 
 ## Remarks
-This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MultiHandle`. 
+This method [overloads the comparison operator](https://documentation.xojo.com/api/math/operator_compare.html)(`=`), permitting direct comparisons between instances of `MultiHandle`. 
 
 
 ## See also

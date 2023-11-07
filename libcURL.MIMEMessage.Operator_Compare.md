@@ -17,7 +17,7 @@
 |`Non-zero`|Self and `OtherForm` refer to different messages|
 
 ## Remarks
-This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MIMEMessage`. 
+This method [overloads the comparison operator](https://documentation.xojo.com/api/math/operator_compare.html)(`=`), permitting direct comparisons between instances of `MIMEMessage`. 
 
 
 ## See also

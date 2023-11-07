@@ -11,12 +11,12 @@
 |Name|Type|Comment|
 |----|----|-------|
 |RawDate|String|The [date string](http://curl.haxx.se/libcurl/c/curl_getdate.html#EXAMPLES) to parse|
-|Parsed|[`Date`](http://docs.xojo.com/index.php/Date)|Passed by reference, the `Date` object to parse the `RawDate` into|
+|Parsed|[`Date`](https://documentation.xojo.com/api/deprecated/date.html)|Passed by reference, the `Date` object to parse the `RawDate` into|
 
 ### `ParseDate(Date)`
 |Name|Type|Comment|
 |----|----|-------|
-|DateItem|[`Date`](http://docs.xojo.com/index.php/Date)|A `Date` object to convert to a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#section-3.3)|
+|DateItem|[`Date`](https://documentation.xojo.com/api/deprecated/date.html)|A `Date` object to convert to a [RFC5322 timestamp](https://tools.ietf.org/html/rfc5322#section-3.3)|
 
 ## Return value
 ### `ParseDate(String, Date)`

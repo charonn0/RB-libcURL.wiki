@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Stores [WeakRefs](http://docs.xojo.com/index.php/WeakRef) to instances of `EasyHandle`, keyed to their handle value. Callback functions use this [`Dictionary`](http://docs.xojo.com/index.php/Dictionary) to locate the instance on which to raise callback events. 
+Stores [WeakRefs](https://documentation.xojo.com/api/language/weakref.html) to instances of `EasyHandle`, keyed to their handle value. Callback functions use this [`Dictionary`](https://documentation.xojo.com/api/language/dictionary.html) to locate the instance on which to raise callback events. 
 
 ## See also
 * [EasyHandle.InitCallbacks](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitCallbacks)

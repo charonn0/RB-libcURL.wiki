@@ -17,7 +17,7 @@
 |`non-zero`|`Self` and `OtherFormElement` refer to different form elements|
 
 ## Remarks
-This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MultipartFormElement`. 
+This method [overloads the comparison operator](https://documentation.xojo.com/api/math/operator_compare.html)(`=`), permitting direct comparisons between instances of `MultipartFormElement`. 
 
 Elements are considered equal if and only if they are owned by the same instance of `MultipartForm` and refer to the same element within the form.
 

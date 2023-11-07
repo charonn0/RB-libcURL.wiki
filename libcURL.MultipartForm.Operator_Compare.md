@@ -17,7 +17,7 @@
 |`Non-zero`|Self and `OtherForm` refer to different handles|
 
 ## Remarks
-This method [overloads the comparison operator](http://docs.xojo.com/index.php/Operator_Compare)(`=`), permitting direct comparisons between instances of `MultipartForm`. 
+This method [overloads the comparison operator](https://documentation.xojo.com/api/math/operator_compare.html)(`=`), permitting direct comparisons between instances of `MultipartForm`. 
 
 
 ## See also

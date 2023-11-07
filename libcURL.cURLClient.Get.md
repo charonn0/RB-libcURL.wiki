@@ -11,7 +11,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String` or [`URLParser`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser)|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to get. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|Optional. Downloaded data (if any) will be [written](http://docs.xojo.com/index.php/Writeable.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
+|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Optional. Downloaded data (if any) will be [written](https://documentation.xojo.com/api/language/writeable.html.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
 ## Return value
 The synchronous version of this method returns `True` on success. Check [cURLClient.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastError) if this method returns `False`.

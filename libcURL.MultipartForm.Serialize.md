@@ -10,7 +10,7 @@
 ### `Serialize(Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
-|WriteTo|[`Writeable`](http://docs.xojo.com/index.php/Writeable)|A serialized representation of the form will be written to this object. Pass `Nil` to raise the [`SerializePart`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.SerializePart) event instead.|
+|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|A serialized representation of the form will be written to this object. Pass `Nil` to raise the [`SerializePart`](https://github.com/charonn0/RB-libcURL/wiki/libcURL.MultipartForm.SerializePart) event instead.|
 
 ## Return value
 ### `Serialize()`
