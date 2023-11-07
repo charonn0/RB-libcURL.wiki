@@ -17,9 +17,10 @@ This class provides access to libcurl's URL parser.
   u.Hostname = "www.example.com"
   u.Scheme = "https"
   u.Path = "/foo/bar.bin"
-  u.Arguments = "1=2&a=b"
+  u.Arguments = "arg1=1&arg2=2"
+  u.AppendArgument("arg3", "3")
   u.Fragment = "top"
-  MsgBox(u.StringValue)
+  MsgBox(u.StringValue) ' https://www.example.com/foo/bar.bin?arg1=1&arg2=2&arg3=3#top
 ```
 
 ## Methods
