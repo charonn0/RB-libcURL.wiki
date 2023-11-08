@@ -18,15 +18,15 @@
 |----|----|-------|
 |URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
 |Data|`MemoryBlock`|A MemoryBlock containing the entire upload.|
-|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Optional. Downloaded data (if any) will be [written](https://documentation.xojo.com/api/language/writeable.html.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
+|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
 
 ### `Put(String, Readable, Writeable)`
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to put. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
-|ReadFrom|[`Readable`](https://documentation.xojo.com/api/language/readable.html)| Uploaded data will be [read](https://documentation.xojo.com/api/language/readable.html.Read) from this object.|
-|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Optional. Downloaded data (if any) will be [written](https://documentation.xojo.com/api/language/writeable.html.Write) to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
+|ReadFrom|[`Readable`](https://documentation.xojo.com/api/language/readable.html)| Uploaded data will be read from this object.|
+|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Optional. Downloaded data (if any) will be written to this object. If this parameter is `Nil` then use [GetDownloadedData](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.GetDownloadedData).|
 
 
 ## Return value

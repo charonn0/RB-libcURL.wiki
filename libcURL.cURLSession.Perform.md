@@ -12,8 +12,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |URL|`String` or `URLParser`|The [RFC 3986](http://tools.ietf.org/html/rfc3986) URI to operate upon. In libcurl 7.62.0 and newer, you may also pass an instance of [URLParser](https://github.com/charonn0/RB-libcURL/wiki/libcURL.URLParser).|
-|ReadFrom|[`Readable`](https://documentation.xojo.com/api/language/readable.html)| Uploaded data (if any) will be [read](https://documentation.xojo.com/api/language/readable.html.Read) from this object.|
-|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Downloaded data (if any) will be [written](https://documentation.xojo.com/api/language/writeable.html.Write) to this object.|
+|ReadFrom|[`Readable`](https://documentation.xojo.com/api/language/readable.html)| Uploaded data (if any) will be read from this object.|
+|WriteTo|[`Writeable`](https://documentation.xojo.com/api/language/writeable.html)|Downloaded data (if any) will be written to this object.|
 
 ## Return value
 The synchronous version of this method returns `True` on success. Check [cURLSession.LastError](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.LastError) if this method returns `False`.
