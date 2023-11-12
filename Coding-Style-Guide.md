@@ -11,13 +11,13 @@
 
 1. Callback methods must explicitly declare their calling convention, even if it's not necessary. 
 
-1. Callback methods must not raise or propagate runtime exceptions (more specifically, exceptions must not cross foreign stack frames.) Instead callbacks should return an appropriate libcURL error code to signal an unhandled exception.
+1. Callback methods must not raise or propagate runtime exceptions. Instead callbacks should return an appropriate libcURL error code to signal an unhandled exception.
 
 1. All classes have at least one Constructor method (which need not be Public.) `Foo.Constructor()` always creates a brand new instance of `Foo`. `Foo.Constructor(Foo)` always creates a new instance of `Foo` that duplicates the characteristics of the instance of `Foo` that is passed as an argument. Any other Constructors create a new instance of `Foo` using the characteristics specified by the arguments.
 
-1. The visibility of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` scope requires a damned good reason. Destructor methods are always private.
+1. The visibility of any method, variable, constant, etc. shall default to `private`. It can only be promoted to `protected` if you have a reason, and to `public` if your reason is good. `Global` visibility requires a damned good reason. Destructor methods are always private.
 
-1. Introspection shall not be used to violate lexical scope, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
+1. Introspection shall not be used to violate visibility rules, for example modifying a private variable from outside its class. In general do not use Introspection when alternatives exist.
 
 1. If a class has many Constructor methods, you should consider changing some of them into shared methods with more meaningful names. 
 
