@@ -6,9 +6,9 @@
 ```
 
 ## Remarks
-Gets and sets whether HTTP error codes, for example `404 Not Found`, constitute a failure condition. The libcURL error code for such a failed transfer will be `CURLE_HTTP_RETURNED_ERROR` (22). Use `libcURL.Info.RESPONSE_CODE` as the `Infotype` parameter to the [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo) method to retrieve the HTTP status code. Refer to the [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer) for extended error details.
+When this property is set to `True`, transfers will be aborted if the server responds with a status code that is `>=400` (for example, `404 Not Found`). Any downloaded data (such as an HTML error page) is discarded and the connection is terminated.
 
-When this is set to `True`, the [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform) method will return `False` on HTTP requests that return a status code that is `>=400`. In addition, any downloaded data (such as an HTML error page) is discarded and the connection is terminated. 
+The libcURL error code for such a failed transfer will be `CURLE_HTTP_RETURNED_ERROR` (22). You may retrieve the HTTP status code by passing `libcURL.Info.RESPONSE_CODE` as the `Infotype` parameter to the [GetInfo](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.GetInfo) method. For extended error details refer to the [ErrorBuffer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.ErrorBuffer) property.  
 
 This property is `False` by default.
 
