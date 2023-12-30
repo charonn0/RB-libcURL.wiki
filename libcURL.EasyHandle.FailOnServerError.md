@@ -10,7 +10,7 @@ Gets and sets whether HTTP error codes, for example `404 Not Found`, constitute 
 
 When this is set to `True`, the [Perform](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Perform) method will return `False` on HTTP requests that return a status code that is `>=400`. In addition, any downloaded data (such as an HTML error page) is discarded and the connection is terminated. 
 
-This property is `False` by default, but be aware that the `cURLClient` class initializes it to `True`.
+This property is `False` by default.
 
 ## See also
 * [CURLOPT_FAILONERROR](http://curl.haxx.se/libcurl/c/CURLOPT_FAILONERROR.html) in the libcURL documentation.
