@@ -19,12 +19,17 @@ This class iterates over a list of all known types of [InfoType](https://github.
 * [CurrentInfoType As InfoType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Info.InfoTypeIterator.CurrentInfoType)
 
 ## Example
-This example collects all known info types into an array of `InfoType` objects:
+This example performs a request and then collects all the available metadata into a Dictionary:
 
 ```realbasic
-  Dim iter As New libcURL.Info.InfoTypeIterator()
-  Dim info() As libcURL.Info.InfoType
-  Do
-    info.Append(iter.CurrentInfoType)
-  Loop Until Not iter.MoveNext()
+  Dim curl As New cURLClient
+  If curl.Get("https://www.example.com/") Then
+    Dim iter As New libcURL.Info.InfoTypeIterator
+    Dim info As New Dictionary
+    Do
+      Dim name As String = iter.CurrentInfoType.Name
+      Dim value As Variant = curl.GetInfo(iter.CurrentInfoType)
+      info.Value(name) = value
+    Loop Until Not iter.MoveNext()
+  End If
 ```
