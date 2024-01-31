@@ -6,15 +6,28 @@
 ```
 
 ## Remarks
-This class represents a bitmask of available or permitted HTTP and proxy authentication methods. Enabling or disabling an authentication method sets or clears the corresponding bit in the value returned from the Mask method.
+This class represents a bitmask of available or permitted HTTP and proxy authentication methods. You can enable and disable individual authentication methods by assigning True or False to the corresponding class property. Enabling or disabling an authentication method sets or clears the corresponding bit in the value returned from the Mask() method.
 
-This class cannot be instantiated using the `New` keyword. You must assign an integer or [CURLAUTH](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CURLAUTH) value to a reference to create a new instance:
+This class cannot be instantiated using the New keyword. You must assign an integer or [CURLAUTH](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CURLAUTH) value to a reference to create a new instance.
+
+Set the authentication method before a request:
 
 ```realbasic
-  Dim auth As libcURL.HTTPAuthMethods = 0
+  Dim curl As New cURLClient
+  curl.HTTPAuthenticationMethod = libcURL.CURLAUTH.BEARER
+  curl.HTTPAuthenticationMethod.Digest = True
 ```
 
-You may pass this class directly to EasyHandle.SetOption.
+Or, get the available authentication methods after a failed request:
+
+```realbasic
+  Dim curl As New cURLClient
+  If Not curl.Get("https://private.example.com/file.txt") Then
+    Dim availmethods As libcURL.HTTPAuthMethods = curl.HTTPAuthenticationMethod
+  End If
+```
+
+You may also pass this class directly to [EasyHandle.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetOption) or [cURLSession.SetOption](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetOption).
 
 ## Methods
 * [Mask](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPAuthMethods.Mask)
