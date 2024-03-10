@@ -138,7 +138,6 @@ The following methods and properties are internal to the EasyHandle and its subc
 * [Instances As Dictionary](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.Instances)
 
 ## Shared Methods
-* [CloseCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CloseCallback)
 * [DebugCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DebugCallback)
 * [HeaderCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HeaderCallback)
 * [InitRequestCallback](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.InitRequestCallback)
