@@ -5,15 +5,18 @@
  Function Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
  Function Post(URL As String, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil) As Boolean
- Function Post(URL As libcURL.URLParser, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil) As Boolean
- Function Post(URL As libcURL.URLParser, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
+
  Function Post(URL As libcURL.URLParser, PostFields() As String, WriteTo As Writeable = Nil) As Boolean
+ Function Post(URL As libcURL.URLParser, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil) As Boolean
+ Function Post(URL As libcURL.URLParser, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil) As Boolean
+
  Sub Post(URL As String, PostFields() As String, WriteTo As Writeable = Nil)
  Sub Post(URL As String, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil)
  Sub Post(URL As String, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil)
- Sub Post(URL As libcURL.URLParser, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil)
- Sub Post(URL As libcURL.URLParser, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil)
+
  Sub Post(URL As libcURL.URLParser, PostFields() As String, WriteTo As Writeable = Nil)
+ Sub Post(URL As libcURL.URLParser, FormData As libcurl.MultipartForm, WriteTo As Writeable = Nil)
+ Sub Post(URL As libcURL.URLParser, FormData As libcurl.MIMEMessage, WriteTo As Writeable = Nil)
 ```
 ## Parameters
 ### `Post(String, String(), Writeable)`
