@@ -4,10 +4,13 @@
 ```realbasic
  Function Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean 
  Function Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
+
  Function Put(URL As libcURL.URLParser, Data As MemoryBlock, WriteTo As Writeable = Nil) As Boolean
  Function Put(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable = Nil) As Boolean
+
  Sub Put(URL As String, Data As MemoryBlock, WriteTo As Writeable = Nil)
  Sub Put(URL As String, ReadFrom As Readable, WriteTo As Writeable = Nil)
+
  Sub Put(URL As libcURL.URLParser, Data As MemoryBlock, WriteTo As Writeable = Nil)
  Sub Put(URL As libcURL.URLParser, ReadFrom As Readable, WriteTo As Writeable = Nil)
 ```
