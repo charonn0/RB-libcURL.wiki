@@ -19,7 +19,7 @@ The names of these methods are borrowed from HTTP but do not imply HTTP as the p
 
 This class can perform both synchronous and asynchronous transfers, depending on which version of a method is called: synchronous versions return `True` on success; asynchronous versions do not return a value.
 
-Synchronous requests will be performed on the calling thread and will occasionally explicitly [yield to allow other threads to run](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Yield). Asynchronous requests will be performed on the main event loop; in console applications this means you must [pump the event loop manually](https://docs.xojo.com/index.php/ConsoleApplication.DoEvents).
+Synchronous requests will be performed on the calling thread and will occasionally explicitly [yield to allow other threads to run](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.Yield). Asynchronous requests will be performed on the main event loop; in console applications this means you must [pump the event loop manually](https://documentation.xojo.com/api/language/consoleapplication.html#consoleapplication-doevents).
 
 Each instance of cURLClient can process one transfer at a time. Attempting to initiate a new transfer before the previous transfer completes will raise a [cURLException](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLException) with error number [`CURLM_ADDED_ALREADY` (7)](https://curl.haxx.se/libcurl/c/libcurl-errors.html#CURLMADDEDALREADY).
 
