@@ -37,5 +37,5 @@ The memory backing the `ListPtr` is allocated and owned by libcURL, but tied to 
 ## See also
 * [FTP custom commands example](https://github.com/charonn0/RB-libcURL/wiki/FTP-custom-commands)
 * [EasyHandle.SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
-* [cURLSession.SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.SetRequestHeader)
+* [cURLSession.RequestHeaders](https://github.com/charonn0/RB-libcURL/wiki/libcURL.cURLSession.RequestHeaders)
 * [`curl_slist_append`](http://curl.haxx.se/libcurl/c/curl_slist_append.html) in the libcURL documentation.
