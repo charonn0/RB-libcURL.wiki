@@ -24,5 +24,14 @@ Generally, you should not create your own instances of this class. Instead use t
 * [SetHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.SetHeader)
 * [Value](https://github.com/charonn0/RB-libcURL/wiki/libcURL.RequestHeaderEngine.Value)
 
+## Syntax example
+```realbasic
+  Dim curl As New cURLClient
+  curl.RequestHeaders.SetHeader("X-Example-Header", "Example Value") ' sets a header
+  curl.RequestHeaders.SetHeader("Accept", "text/html") ' overrides the default Accept header
+  curl.RequestHeaders.RemoveHeader("X-Example-Header") ' clears a header by name
+  curl.RequestHeaders.Reset() ' clears all headers and resets defaults
+```
+
 ## See also
 * [EasyHandle.SetRequestHeader](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.SetRequestHeader)
