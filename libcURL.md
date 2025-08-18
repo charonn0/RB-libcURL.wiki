@@ -59,6 +59,7 @@ Contains all methods, properties, classes, etc. relating to libcURL.
 * [curl_infotype](https://github.com/charonn0/RB-libcURL/wiki/libcURL.curl_infotype)
 * [CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.CWDMethod)
 * [FeatureType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FeatureType)
+* [FollowMode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FollowMode)
 * [FormElementType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FormElementType)
 * [HeaderOriginType](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HeaderOriginType)
 * [HTTPVersion](https://github.com/charonn0/RB-libcURL/wiki/libcURL.HTTPVersion)
