@@ -21,4 +21,5 @@ This example checks to see whether libcURL was built with SSL/TLS support:
 ```
 
 ## See also
+* [libcURL.Version.FeatureList](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.FeatureList)
 * [libcURL.Version.Features](https://github.com/charonn0/RB-libcURL/wiki/libcURL.Version.Features)
