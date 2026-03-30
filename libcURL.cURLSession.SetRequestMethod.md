@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|RequestMethod|String|The literal method name to use in lieu of the default (e.g. `TRACE`)|
+|RequestMethod|String|The literal method name to use in lieu of the default (e.g. `"TRACE"`)|
 
 ## Remarks
 Overrides the request method used by libcurl. The behavior of this feature depends on which protocol is being used, and not all protocols are supported. Refer to the [libcurl documentation](http://curl.haxx.se/libcurl/c/CURLOPT_CUSTOMREQUEST.html#DESCRIPTION) for details. 
