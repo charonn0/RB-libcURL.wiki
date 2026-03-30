@@ -87,6 +87,7 @@ This example synchronously downloads a URL directly into a file on the user's de
 * [CWDMethod As libcURL.CWDMethod](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.CWDMethod)
 * [DownloadStream As Writeable](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.DownloadStream)
 * [FailOnServerError As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FailOnServerError)
+* [FollowMode As libcURL.FollowMode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowMode)
 * [FollowRedirects As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowRedirects)
 * [HTTPCompression As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPCompression)
 * [HTTPPreserveMethod As Boolean](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.HTTPPreserveMethod)
