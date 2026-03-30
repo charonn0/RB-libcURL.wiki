@@ -20,4 +20,5 @@ The FollowMode controls how libcurl follows HTTP redirection.
 |`FirstOnly`|Follow all redirects. If a custom request method was used for the initial request then it will be used for the first redirect as well. Subsequent redirects will obey the status code.|
 
 ## See also
+* [EasyHandle.FollowMode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.FollowMode) option
 * [CURLOPT_FOLLOWLOCATION in the libcURL documentation](https://curl.se/libcurl/c/CURLOPT_FOLLOWLOCATION.html)
