@@ -10,4 +10,5 @@ Gets and sets whether and how libcURL will follow HTTP redirection. This propert
 
 ## See also
 * [FollowMode](https://github.com/charonn0/RB-libcURL/wiki/libcURL.FollowMode) enumeration
-* [CURLOPT_FOLLOWLOCATION](http://curl.haxx.se/libcurl/c/CURLOPT_FOLLOWLOCATION.html) in the libcURL documentation.
+* [AutoReferer](https://github.com/charonn0/RB-libcURL/wiki/libcURL.EasyHandle.AutoReferer) option
+* [CURLOPT_FOLLOWLOCATION](http://curl.haxx.se/libcurl/c/CURLOPT_FOLLOWLOCATION.html) in the libcURL documentation
